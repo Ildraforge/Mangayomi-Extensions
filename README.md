@@ -13,7 +13,7 @@ Community-maintained JavaScript extensions for [Mangayomi](https://github.com/ko
 | [WEBTOON Español](https://www.webtoons.com/es) | Manga | Spanish (`es`) | `0.3.1` | Experimental |
 | [Olympus Scans](https://olympusxyz.com) | Manga | Spanish (`es`) | `0.1.4` | Experimental |
 | [MangaOni](https://manga-oni.com) | Manga | Spanish (`es`) | `0.1.0` | Functional |
-| [JKAnime](https://jkanime.net) | Anime | Spanish (`es`) | `0.1.0` | Experimental / Untested in-app |
+| [JKAnime](https://jkanime.net) | Anime | Spanish (`es`) | `0.1.2` | Experimental / Untested in-app |
 
 All five extensions are listed in this repository's `index.json`.
 
@@ -161,7 +161,7 @@ A JavaScript extension integrating the MangaOni catalog (manga, manhwa, manhua, 
 
 #### Tested Functionality
 
-Installation, catalog, search, filters, series details, chapter lists, and chapter reading have been tested in the Mangayomi app.
+Installation, catalog, search, filters, series details, chapter lists, and chapter reading have been tested on Mangayomi 0.9.97 for Android and Windows (beta).
 
 Also verified with a Node.js test harness against the live site, including series with 1,200+ chapters and manga, manhwa, manhua, and one-shot readers.
 
@@ -176,7 +176,7 @@ Also verified with a Node.js test harness against the live site, including serie
 
 ### JKAnime
 
-**Version:** `0.1.0`  
+**Version:** `0.1.2`  
 **Language:** Spanish (`es`)  
 **Status:** Experimental / Awaiting in-app testing
 
@@ -191,6 +191,12 @@ A JavaScript anime extension for Mangayomi that integrates the JKAnime catalog a
 - Request episode lists through JKAnime's AJAX API.
 - Support multi-page episode retrieval for long-running series.
 - Extract HLS (`.m3u8`) streaming links through the Magi player.
+
+#### Changelog
+
+- `0.1.2`: Fixed the episode-list POST body (form-encoded `_token` with a UTF-8 content type).
+- `0.1.1`: Forwards the anime page's session cookies to the episode AJAX request and sends a full browser User-Agent.
+- `0.1.0`: Initial experimental implementation.
 
 #### Development Status
 
@@ -212,14 +218,14 @@ A JavaScript anime extension for Mangayomi that integrates the JKAnime catalog a
 
 #### Known Limitations
 
-- Episode retrieval may require additional session cookie handling.
+- Session cookie handling for episode retrieval (added in `0.1.1`) has not yet been confirmed inside Mangayomi.
 - The homepage catalog is limited and does not represent the complete JKAnime library.
 - The popular and latest sections currently share the same initial catalog implementation.
 - Streaming URLs are temporary and must be extracted again when playback starts.
 - Video availability depends on the source's external streaming providers.
 - Website changes may break episode retrieval or video extraction.
 
-**Important:** JKAnime `0.1.0` is an initial experimental implementation, not a confirmed working anime source.
+**Important:** JKAnime `0.1.2` is still experimental, not a confirmed working anime source.
 
 ## Compatibility
 
@@ -234,9 +240,11 @@ A JavaScript anime extension for Mangayomi that integrates the JKAnime catalog a
 | WEBTOON Español | `0.3.1` |
 | Olympus Scans | `0.1.4` |
 | MangaOni | `0.1.0` |
-| JKAnime | `0.1.0` |
+| JKAnime | `0.1.2` |
 
 ManhwaWeb and WEBTOON Español have been tested on Mangayomi 0.9.8 for Android.
+
+MangaOni has been tested on Mangayomi 0.9.97 for Android and Windows (beta).
 
 Compatibility testing for Olympus Scans and JKAnime is not fully documented here.
 
