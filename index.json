@@ -66,6 +66,28 @@
     "notes": "Fuente en español con búsqueda por nombre, portadas HD, capítulos y lector."
   },
   {
+    "name": "MangaOni",
+    "id": 355384232,
+    "baseUrl": "https://manga-oni.com",
+    "lang": "es",
+    "typeSource": "single",
+    "iconUrl": "https://manga-oni.com/public/favicon.ico",
+    "dateFormat": "",
+    "dateFormatLocale": "",
+    "isNsfw": true,
+    "hasCloudflare": false,
+    "sourceCodeUrl": "https://raw.githubusercontent.com/Ildraforge/Mangayomi-Extensions/main/javascript/manga/src/es/mangaoni.js",
+    "apiUrl": "",
+    "version": "0.1.0",
+    "isManga": true,
+    "itemType": 0,
+    "isFullData": false,
+    "appMinVerReq": "0.5.0",
+    "additionalParams": "",
+    "sourceCodeLanguage": 1,
+    "notes": "Manga, manhwa y manhua en español con filtros, búsqueda y lector. Incluye contenido +18 (oculto por defecto)."
+  },
+  {
     "name": "JKAnime",
     "id": 583927416,
     "baseUrl": "https://jkanime.net",

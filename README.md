@@ -12,9 +12,10 @@ Community-maintained JavaScript extensions for [Mangayomi](https://github.com/ko
 | [ManhwaWeb](https://manhwaweb.com) | Manga | Spanish (`es`) | `0.1.4` | Functional |
 | [WEBTOON Español](https://www.webtoons.com/es) | Manga | Spanish (`es`) | `0.3.1` | Experimental |
 | [Olympus Scans](https://olympusxyz.com) | Manga | Spanish (`es`) | `0.1.4` | Experimental |
+| [MangaOni](https://manga-oni.com) | Manga | Spanish (`es`) | `0.1.0` | Experimental / Untested in-app |
 | [JKAnime](https://jkanime.net) | Anime | Spanish (`es`) | `0.1.0` | Experimental / Untested in-app |
 
-All four extensions are listed in this repository's `index.json`.
+All five extensions are listed in this repository's `index.json`.
 
 ## Installation
 
@@ -30,7 +31,7 @@ All four extensions are listed in this repository's `index.json`.
 5. Find and install your preferred extension.
 6. Open manga extensions from the manga browsing section or anime extensions from the anime browsing section.
 
-**Note:** ManhwaWeb contains adult content. Enable NSFW / 18+ extensions in Mangayomi's settings if you want to use that source.
+**Note:** ManhwaWeb and MangaOni contain adult content. Enable NSFW / 18+ extensions in Mangayomi's settings if you want to use that source.
 
 ## Manga Extensions
 
@@ -140,6 +141,41 @@ A JavaScript extension integrating the Olympus Scans catalog into Mangayomi.
 - Changes to the website may affect search, chapter extraction, or image loading.
 - Compatibility and reading behavior should be verified on each supported platform.
 
+### MangaOni
+
+**Version:** `0.1.0`  
+**Language:** Spanish (`es`)  
+**Status:** Experimental / Awaiting in-app testing  
+**Content rating:** NSFW / 18+ (hidden by default in the catalog)
+
+A JavaScript extension integrating the MangaOni catalog (manga, manhwa, manhua, and one-shots) into Mangayomi.
+
+#### Implemented Features
+
+- Browse popular (by views) and recently added titles.
+- Search by title.
+- Filter by genre, status, type (Manga, Manhwa, One shot, Manhua), +18 content, sort order, and direction.
+- Display covers, alternative titles, authors, genres, status, and synopsis.
+- Load the complete chapter list, including dates and uploader names.
+- Read chapters, including long-strip ("cascada") chapters.
+
+#### Development Status
+
+**Verified outside Mangayomi** (Node.js test harness against the live site):
+
+- Catalog, pagination, search, and filters.
+- Details and chapter lists, including series with 1,200+ chapters.
+- Chapter image lists and image loading for manga, manhwa, manhua, and one-shots.
+
+**Not yet verified:** installation and behavior inside the Mangayomi app.
+
+#### Known Limitations
+
+- Novels are not supported: their chapters are text, not images.
+- Filters are ignored when searching by text (the site's search does not support them).
+- Only one genre can be selected at a time, matching the source website.
+- Website changes may affect catalog, details, or image extraction.
+
 ## Anime Extensions
 
 ### JKAnime
@@ -196,11 +232,12 @@ A JavaScript anime extension for Mangayomi that integrates the JKAnime catalog a
 | Application | Mangayomi |
 | Extension language | JavaScript |
 | Catalog language | Spanish (`es`) |
-| Manga sources | 3 |
+| Manga sources | 4 |
 | Anime sources | 1 |
 | ManhwaWeb | `0.1.4` |
 | WEBTOON Español | `0.3.1` |
 | Olympus Scans | `0.1.4` |
+| MangaOni | `0.1.0` |
 | JKAnime | `0.1.0` |
 
 ManhwaWeb and WEBTOON Español have been tested on Mangayomi 0.9.8 for Android.
@@ -222,7 +259,8 @@ Mangayomi-Extensions/
     │       └── es/
     │           ├── manhwaweb.js
     │           ├── webtoon.js
-    │           └── olympus.js
+    │           ├── olympus.js
+    │           └── mangaoni.js
     └── anime/
         └── src/
             └── es/
@@ -279,5 +317,6 @@ These extensions do not bypass paid access, DRM, or other content access restric
 - [ManhwaWeb](https://manhwaweb.com) — Manga and manhwa content website.
 - [WEBTOON](https://www.webtoons.com/es) — WEBTOON publishing platform.
 - [Olympus Scans](https://olympusxyz.com) — Manga and manhwa content website.
+- [MangaOni](https://manga-oni.com) — Manga, manhwa, and manhua content website.
 - [JKAnime](https://jkanime.net) — Anime catalog and streaming website.
 ```
