@@ -12,7 +12,7 @@ Community-maintained JavaScript extensions for [Mangayomi](https://github.com/ko
 | [ManhwaWeb](https://manhwaweb.com) | Manga | Spanish (`es`) | `0.1.4` | Functional |
 | [WEBTOON Español](https://www.webtoons.com/es) | Manga | Spanish (`es`) | `0.3.1` | Experimental |
 | [Olympus Scans](https://olympusxyz.com) | Manga | Spanish (`es`) | `0.1.4` | Experimental |
-| [MangaOni](https://manga-oni.com) | Manga | Spanish (`es`) | `0.1.0` | Experimental / Untested in-app |
+| [MangaOni](https://manga-oni.com) | Manga | Spanish (`es`) | `0.1.0` | Functional |
 | [JKAnime](https://jkanime.net) | Anime | Spanish (`es`) | `0.1.0` | Experimental / Untested in-app |
 
 All five extensions are listed in this repository's `index.json`.
@@ -145,7 +145,7 @@ A JavaScript extension integrating the Olympus Scans catalog into Mangayomi.
 
 **Version:** `0.1.0`  
 **Language:** Spanish (`es`)  
-**Status:** Experimental / Awaiting in-app testing  
+**Status:** Functional  
 **Content rating:** NSFW / 18+ (hidden by default in the catalog)
 
 A JavaScript extension integrating the MangaOni catalog (manga, manhwa, manhua, and one-shots) into Mangayomi.
@@ -159,15 +159,11 @@ A JavaScript extension integrating the MangaOni catalog (manga, manhwa, manhua, 
 - Load the complete chapter list, including dates and uploader names.
 - Read chapters, including long-strip ("cascada") chapters.
 
-#### Development Status
+#### Tested Functionality
 
-**Verified outside Mangayomi** (Node.js test harness against the live site):
+Installation, catalog, search, filters, series details, chapter lists, and chapter reading have been tested in the Mangayomi app.
 
-- Catalog, pagination, search, and filters.
-- Details and chapter lists, including series with 1,200+ chapters.
-- Chapter image lists and image loading for manga, manhwa, manhua, and one-shots.
-
-**Not yet verified:** installation and behavior inside the Mangayomi app.
+Also verified with a Node.js test harness against the live site, including series with 1,200+ chapters and manga, manhwa, manhua, and one-shot readers.
 
 #### Known Limitations
 
