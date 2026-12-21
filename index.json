@@ -132,6 +132,28 @@
     "notes": "Comics en inglés (Marvel, DC, Image y más) con filtros, búsqueda y lector."
   },
   {
+    "name": "XOXO Comics",
+    "id": 536871294,
+    "baseUrl": "https://xoxocomic.com",
+    "lang": "en",
+    "typeSource": "single",
+    "iconUrl": "https://xoxocomic.com/favicon.ico",
+    "dateFormat": "",
+    "dateFormatLocale": "",
+    "isNsfw": false,
+    "hasCloudflare": false,
+    "sourceCodeUrl": "https://raw.githubusercontent.com/Ildraforge/Mangayomi-Extensions/main/javascript/manga/src/en/xoxocomic.js",
+    "apiUrl": "",
+    "version": "0.1.0",
+    "isManga": true,
+    "itemType": 0,
+    "isFullData": false,
+    "appMinVerReq": "0.5.0",
+    "additionalParams": "",
+    "sourceCodeLanguage": 1,
+    "notes": "Comics en inglés con catálogo amplio, búsqueda, filtros y lector. Experimental: el sitio puede negar algunas páginas."
+  },
+  {
     "name": "JKAnime",
     "id": 583927416,
     "baseUrl": "https://jkanime.net",
