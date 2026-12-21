@@ -1,7 +1,7 @@
 
 # Mangayomi Extensions
 
-Community-maintained JavaScript extensions for [Mangayomi](https://github.com/kodjodevf/mangayomi), focused on Spanish-language manga, manhwa, manhua, webcomics, and anime.
+Community-maintained JavaScript extensions for [Mangayomi](https://github.com/kodjodevf/mangayomi), focused on Spanish-language manga, manhwa, manhua, webcomics, comics, and anime, plus an English comics source.
 
 > **Disclaimer:** This is an unofficial community project. It is not affiliated with Mangayomi or any of the content providers supported by these extensions.
 
@@ -13,9 +13,11 @@ Community-maintained JavaScript extensions for [Mangayomi](https://github.com/ko
 | [WEBTOON Español](https://www.webtoons.com/es) | Manga | Spanish (`es`) | `0.3.1` | Experimental |
 | [Olympus Scans](https://olympusxyz.com) | Manga | Spanish (`es`) | `0.1.4` | Experimental |
 | [MangaOni](https://manga-oni.com) | Manga | Spanish (`es`) | `0.1.0` | Functional |
+| [Marmota Comics](https://marmota.me) | Manga (comics) | Spanish (`es`) | `0.1.0` | Experimental / Untested in-app |
+| [ReadComicsOnline](https://readcomicsonline.lol) | Manga (comics) | English (`en`) | `0.1.0` | Experimental / Untested in-app |
 | [JKAnime](https://jkanime.net) | Anime | Spanish (`es`) | `0.1.2` | Experimental / Untested in-app |
 
-All five extensions are listed in this repository's `index.json`.
+All seven extensions are listed in this repository's `index.json`.
 
 ## Installation
 
@@ -31,7 +33,9 @@ All five extensions are listed in this repository's `index.json`.
 5. Find and install your preferred extension.
 6. Open manga extensions from the manga browsing section or anime extensions from the anime browsing section.
 
-**Note:** ManhwaWeb and MangaOni contain adult content. Enable NSFW / 18+ extensions in Mangayomi's settings if you want to use that source.
+**Note:** ManhwaWeb, MangaOni, and Marmota Comics contain adult content. Enable NSFW / 18+ extensions in Mangayomi's settings if you want to use those sources.
+
+ReadComicsOnline is an English source. Enable English in Mangayomi's extension language settings if it does not appear.
 
 ## Manga Extensions
 
@@ -172,6 +176,61 @@ Also verified with a Node.js test harness against the live site, including serie
 - Only one genre can be selected at a time, matching the source website.
 - Website changes may affect catalog, details, or image extraction.
 
+### Marmota Comics
+
+**Version:** `0.1.0`  
+**Language:** Spanish (`es`)  
+**Status:** Experimental / Awaiting in-app testing  
+**Content rating:** NSFW / 18+ (some titles are flagged as adult by the site; shown by default)
+
+A JavaScript extension integrating the Marmota Comics catalog (DC, Marvel, Image, and independent comics translated into Spanish) into Mangayomi.
+
+#### Implemented Features
+
+- Browse popular (by views) and recently updated comics.
+- Search by title, combined with any filter.
+- Filter by genre/publisher (one or several, matching any or all), status, author, artist, year, and adult content.
+- Sort by relevance, views, latest update, trending, rating, newest, or title.
+- Display covers, alternative titles, authors, artists, genres, status, and synopsis.
+- Load the complete chapter list with dates, and read chapters.
+
+#### Development Status
+
+Verified with a Node.js test harness against the live site: catalog, pagination, search, filters, details, chapter lists, and chapter images. **Not yet verified** inside the Mangayomi app.
+
+#### Known Limitations
+
+- The site's sort orders have a fixed direction.
+- Website changes may affect catalog, details, or image extraction.
+
+### ReadComicsOnline
+
+**Version:** `0.1.0`  
+**Language:** English (`en`)  
+**Status:** Experimental / Awaiting in-app testing
+
+A JavaScript extension integrating the ReadComicsOnline catalog (Marvel, DC, Image, and other publishers) into Mangayomi.
+
+#### Implemented Features
+
+- Browse the full catalog by popularity or latest update.
+- Search by title, combined with any filter.
+- Filter by genre (one or several, matching any or all), publisher, status, and first letter.
+- Sort by popularity, latest update, title, or number of issues, in either direction.
+- Display covers, authors, artists, publisher, genres, status, and synopsis.
+- Load the complete issue list with dates, including annuals and specials, and read issues.
+
+#### Development Status
+
+Verified with a Node.js test harness against the live site: full catalog, search, filters, details (including a series with 700+ issues), and issue images. **Not yet verified** inside the Mangayomi app.
+
+#### Known Limitations
+
+- Some issues, mostly one-shots whose web address contains `:` or `/` (for example *Wolverine: Old Man Logan*), return a "Page Not Found" error on the website itself and cannot be read.
+- Genre and publisher filter options are fixed in the extension; new ones added by the site require an update.
+- Some series have no genre assigned on the site and do not appear when filtering by genre.
+- Website changes may affect catalog, details, or image extraction.
+
 ## Anime Extensions
 
 ### JKAnime
@@ -233,20 +292,22 @@ A JavaScript anime extension for Mangayomi that integrates the JKAnime catalog a
 |---|---|
 | Application | Mangayomi |
 | Extension language | JavaScript |
-| Catalog language | Spanish (`es`) |
-| Manga sources | 4 |
+| Catalog languages | Spanish (`es`), English (`en`) |
+| Manga sources | 6 |
 | Anime sources | 1 |
 | ManhwaWeb | `0.1.4` |
 | WEBTOON Español | `0.3.1` |
 | Olympus Scans | `0.1.4` |
 | MangaOni | `0.1.0` |
+| Marmota Comics | `0.1.0` |
+| ReadComicsOnline | `0.1.0` |
 | JKAnime | `0.1.2` |
 
 ManhwaWeb and WEBTOON Español have been tested on Mangayomi 0.9.8 for Android.
 
 MangaOni has been tested on Mangayomi 0.9.97 for Android and Windows (beta).
 
-Compatibility testing for Olympus Scans and JKAnime is not fully documented here.
+Marmota Comics and ReadComicsOnline have not been tested in the app yet. Compatibility testing for Olympus Scans and JKAnime is not fully documented here.
 
 Functionality may vary depending on the Mangayomi version, device platform, and changes to third-party websites.
 
@@ -260,11 +321,14 @@ Mangayomi-Extensions/
 └── javascript/
     ├── manga/
     │   └── src/
+    │       ├── en/
+    │       │   └── readcomicsonline.js
     │       └── es/
     │           ├── manhwaweb.js
     │           ├── webtoon.js
     │           ├── olympus.js
-    │           └── mangaoni.js
+    │           ├── mangaoni.js
+    │           └── marmota.js
     └── anime/
         └── src/
             └── es/
@@ -322,5 +386,7 @@ These extensions do not bypass paid access, DRM, or other content access restric
 - [WEBTOON](https://www.webtoons.com/es) — WEBTOON publishing platform.
 - [Olympus Scans](https://olympusxyz.com) — Manga and manhwa content website.
 - [MangaOni](https://manga-oni.com) — Manga, manhwa, and manhua content website.
+- [Marmota Comics](https://marmota.me) — Spanish-translated comics website.
+- [ReadComicsOnline](https://readcomicsonline.lol) — English comics website.
 - [JKAnime](https://jkanime.net) — Anime catalog and streaming website.
 ```
