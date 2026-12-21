@@ -13,8 +13,8 @@ Community-maintained JavaScript extensions for [Mangayomi](https://github.com/ko
 | [WEBTOON Español](https://www.webtoons.com/es) | Manga | Spanish (`es`) | `0.3.1` | Experimental |
 | [Olympus Scans](https://olympusxyz.com) | Manga | Spanish (`es`) | `0.1.4` | Experimental |
 | [MangaOni](https://manga-oni.com) | Manga | Spanish (`es`) | `0.1.0` | Functional |
-| [Marmota Comics](https://marmota.me) | Manga (comics) | Spanish (`es`) | `0.1.0` | Experimental / Untested in-app |
-| [ReadComicsOnline](https://readcomicsonline.lol) | Manga (comics) | English (`en`) | `0.1.0` | Experimental / Untested in-app |
+| [Marmota Comics](https://marmota.me) | Manga (comics) | Spanish (`es`) | `0.1.0` | Functional |
+| [ReadComicsOnline](https://readcomicsonline.lol) | Manga (comics) | English (`en`) | `0.1.0` | Functional |
 | [JKAnime](https://jkanime.net) | Anime | Spanish (`es`) | `0.1.2` | Experimental / Untested in-app |
 
 All seven extensions are listed in this repository's `index.json`.
@@ -180,7 +180,7 @@ Also verified with a Node.js test harness against the live site, including serie
 
 **Version:** `0.1.0`  
 **Language:** Spanish (`es`)  
-**Status:** Experimental / Awaiting in-app testing  
+**Status:** Functional  
 **Content rating:** NSFW / 18+ (some titles are flagged as adult by the site; shown by default)
 
 A JavaScript extension integrating the Marmota Comics catalog (DC, Marvel, Image, and independent comics translated into Spanish) into Mangayomi.
@@ -194,9 +194,9 @@ A JavaScript extension integrating the Marmota Comics catalog (DC, Marvel, Image
 - Display covers, alternative titles, authors, artists, genres, status, and synopsis.
 - Load the complete chapter list with dates, and read chapters.
 
-#### Development Status
+#### Tested Functionality
 
-Verified with a Node.js test harness against the live site: catalog, pagination, search, filters, details, chapter lists, and chapter images. **Not yet verified** inside the Mangayomi app.
+Tested on Mangayomi 0.9.97 for Android and Windows (beta). Also verified with a Node.js test harness against the live site: catalog, pagination, search, filters, details, chapter lists, and chapter images.
 
 #### Known Limitations
 
@@ -207,7 +207,7 @@ Verified with a Node.js test harness against the live site: catalog, pagination,
 
 **Version:** `0.1.0`  
 **Language:** English (`en`)  
-**Status:** Experimental / Awaiting in-app testing
+**Status:** Functional
 
 A JavaScript extension integrating the ReadComicsOnline catalog (Marvel, DC, Image, and other publishers) into Mangayomi.
 
@@ -220,9 +220,9 @@ A JavaScript extension integrating the ReadComicsOnline catalog (Marvel, DC, Ima
 - Display covers, authors, artists, publisher, genres, status, and synopsis.
 - Load the complete issue list with dates, including annuals and specials, and read issues.
 
-#### Development Status
+#### Tested Functionality
 
-Verified with a Node.js test harness against the live site: full catalog, search, filters, details (including a series with 700+ issues), and issue images. **Not yet verified** inside the Mangayomi app.
+Tested on Mangayomi 0.9.97 for Android and Windows (beta). Also verified with a Node.js test harness against the live site: full catalog, search, filters, details (including a series with 700+ issues), and issue images.
 
 #### Known Limitations
 
@@ -305,9 +305,9 @@ A JavaScript anime extension for Mangayomi that integrates the JKAnime catalog a
 
 ManhwaWeb and WEBTOON Español have been tested on Mangayomi 0.9.8 for Android.
 
-MangaOni has been tested on Mangayomi 0.9.97 for Android and Windows (beta).
+MangaOni, Marmota Comics, and ReadComicsOnline have been tested on Mangayomi 0.9.97 for Android and Windows (beta).
 
-Marmota Comics and ReadComicsOnline have not been tested in the app yet. Compatibility testing for Olympus Scans and JKAnime is not fully documented here.
+Compatibility testing for Olympus Scans and JKAnime is not fully documented here.
 
 Functionality may vary depending on the Mangayomi version, device platform, and changes to third-party websites.
 
