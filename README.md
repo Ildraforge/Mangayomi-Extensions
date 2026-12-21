@@ -196,7 +196,7 @@ A JavaScript extension integrating the Marmota Comics catalog (DC, Marvel, Image
 
 #### Tested Functionality
 
-Tested in the Mangayomi app. Also verified with a Node.js test harness against the live site: catalog, pagination, search, filters, details, chapter lists, and chapter images.
+Tested on Mangayomi 0.9.97 for Android and Windows (beta). Also verified with a Node.js test harness against the live site: catalog, pagination, search, filters, details, chapter lists, and chapter images.
 
 #### Known Limitations
 
@@ -222,7 +222,7 @@ A JavaScript extension integrating the ReadComicsOnline catalog (Marvel, DC, Ima
 
 #### Tested Functionality
 
-Tested in the Mangayomi app. Also verified with a Node.js test harness against the live site: full catalog, search, filters, details (including a series with 700+ issues), and issue images.
+Tested on Mangayomi 0.9.97 for Android and Windows (beta). Also verified with a Node.js test harness against the live site: full catalog, search, filters, details (including a series with 700+ issues), and issue images.
 
 #### Known Limitations
 
@@ -305,9 +305,7 @@ A JavaScript anime extension for Mangayomi that integrates the JKAnime catalog a
 
 ManhwaWeb and WEBTOON Español have been tested on Mangayomi 0.9.8 for Android.
 
-MangaOni has been tested on Mangayomi 0.9.97 for Android and Windows (beta).
-
-Marmota Comics and ReadComicsOnline have been tested in the Mangayomi app.
+MangaOni, Marmota Comics, and ReadComicsOnline have been tested on Mangayomi 0.9.97 for Android and Windows (beta).
 
 Compatibility testing for Olympus Scans and JKAnime is not fully documented here.
 
