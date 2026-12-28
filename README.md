@@ -15,7 +15,7 @@ Community-maintained JavaScript extensions for [Mangayomi](https://github.com/ko
 | [MangaOni](https://manga-oni.com) | Manga | Spanish (`es`) | `0.2.0` | Functional |
 | [Marmota Comics](https://marmota.me) | Manga (comics) | Spanish (`es`) | `0.1.0` | Functional |
 | [ReadComicsOnline](https://readcomicsonline.lol) | Manga (comics) | English (`en`) | `0.1.0` | Functional |
-| [JKAnime](https://jkanime.net) | Anime | Spanish (`es`) | `0.3.0` | Experimental / Untested in-app |
+| [JKAnime](https://jkanime.net) | Anime | Spanish (`es`) | `0.3.0` | Working / Tested in-app |
 
 All seven extensions are listed in this repository's `index.json`.
 
@@ -173,7 +173,7 @@ A JavaScript extension integrating the MangaOni catalog (manga, manhwa, manhua, 
 
 Version `0.1.0`: installation, catalog, search, filters, series details, chapter lists, and chapter reading have been tested on Mangayomi 0.9.97 for Android and Windows (beta).
 
-The novels added in `0.2.0` have not been tested in the app yet.
+The novels added in `0.2.0` have also been tested in the app.
 
 Also verified with a Node.js test harness against the live site, including series with 1,200+ chapters and manga, manhwa, manhua, one-shot, and novel readers.
 
@@ -245,7 +245,7 @@ Tested on Mangayomi 0.9.97 for Android and Windows (beta). Also verified with a 
 
 **Version:** `0.3.0`  
 **Language:** Spanish (`es`)  
-**Status:** Experimental / Awaiting in-app testing
+**Status:** Working / Tested in-app
 
 A JavaScript anime extension for Mangayomi that integrates the JKAnime catalog and plays its HLS streams.
 
@@ -269,7 +269,6 @@ A JavaScript anime extension for Mangayomi that integrates the JKAnime catalog a
 
 #### Known Limitations
 
-- Playback inside Mangayomi has not been confirmed yet. The Magi server was checked outside the app with the video library (libmpv) that Mangayomi ships on Windows.
 - The site limits how many requests can be made in a short time. If it is exceeded, the extension asks the user to wait.
 - The Tengu server is not supported: it disguises its video segments and the player cannot open them.
 - Text search ignores the filters and returns at most 30 results, a limit of the site itself.
