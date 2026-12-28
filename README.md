@@ -15,7 +15,7 @@ Community-maintained JavaScript extensions for [Mangayomi](https://github.com/ko
 | [MangaOni](https://manga-oni.com) | Manga | Spanish (`es`) | `0.2.0` | Functional |
 | [Marmota Comics](https://marmota.me) | Manga (comics) | Spanish (`es`) | `0.1.0` | Functional |
 | [ReadComicsOnline](https://readcomicsonline.lol) | Manga (comics) | English (`en`) | `0.1.0` | Functional |
-| [JKAnime](https://jkanime.net) | Anime | Spanish (`es`) | `0.1.2` | Experimental / Untested in-app |
+| [JKAnime](https://jkanime.net) | Anime | Spanish (`es`) | `0.2.0` | Experimental / Untested in-app |
 
 All seven extensions are listed in this repository's `index.json`.
 
@@ -243,56 +243,33 @@ Tested on Mangayomi 0.9.97 for Android and Windows (beta). Also verified with a 
 
 ### JKAnime
 
-**Version:** `0.1.2`  
+**Version:** `0.2.0`  
 **Language:** Spanish (`es`)  
 **Status:** Experimental / Awaiting in-app testing
 
-A JavaScript anime extension for Mangayomi that integrates the JKAnime catalog and attempts to extract playable HLS streams.
+A JavaScript anime extension for Mangayomi that integrates the JKAnime catalog and plays its HLS streams.
 
 #### Implemented Features
 
-- Browse a selection of anime from the JKAnime homepage.
-- Display recently updated anime.
+- Browse recently updated anime from the JKAnime homepage.
 - Search for anime by title.
-- Extract anime titles, covers, and basic metadata.
-- Request episode lists through JKAnime's AJAX API.
-- Support multi-page episode retrieval for long-running series.
-- Extract HLS (`.m3u8`) streaming links through the Magi player.
+- Extract titles, covers, synopses, genres, and status.
+- Load complete episode lists, including long-running series.
+- Play episodes from the Magi server, with Desu as a fallback.
 
 #### Changelog
 
+- `0.2.0`: Fixed episode lists failing with HTTP 419 (Mangayomi's default client only exposes the last session cookie), added a cookie-free fallback, reduced the number of requests, and added genres and status.
 - `0.1.2`: Fixed the episode-list POST body (form-encoded `_token` with a UTF-8 content type).
 - `0.1.1`: Forwards the anime page's session cookies to the episode AJAX request and sends a full browser User-Agent.
 - `0.1.0`: Initial experimental implementation.
 
-#### Development Status
-
-**Verified outside Mangayomi:**
-
-- JKAnime homepage and anime detail pages are accessible.
-- The search endpoint returns anime results.
-- The episode AJAX endpoint returns episode data when supplied with the appropriate session and CSRF information.
-- The Magi player exposes HLS streaming links.
-- A sample HLS playlist and video segment were accessible during testing.
-- The JavaScript file passes `node --check`.
-
-**Not yet verified:**
-
-- Extension installation and recognition inside Mangayomi.
-- Anime catalog and search rendering inside Mangayomi.
-- Complete episode list loading through Mangayomi's HTTP client.
-- HLS playback using Mangayomi's video player.
-
 #### Known Limitations
 
-- Session cookie handling for episode retrieval (added in `0.1.1`) has not yet been confirmed inside Mangayomi.
+- Playback inside Mangayomi has not been confirmed yet. The Magi server was checked outside the app with the video library (libmpv) that Mangayomi ships on Windows.
+- The site limits how many requests can be made in a short time. If it is exceeded, the extension asks the user to wait.
+- The Tengu server is not supported: it disguises its video segments and the player cannot open them.
 - The homepage catalog is limited and does not represent the complete JKAnime library.
-- The popular and latest sections currently share the same initial catalog implementation.
-- Streaming URLs are temporary and must be extracted again when playback starts.
-- Video availability depends on the source's external streaming providers.
-- Website changes may break episode retrieval or video extraction.
-
-**Important:** JKAnime `0.1.2` is still experimental, not a confirmed working anime source.
 
 ## Compatibility
 
@@ -309,7 +286,7 @@ A JavaScript anime extension for Mangayomi that integrates the JKAnime catalog a
 | MangaOni | `0.2.0` |
 | Marmota Comics | `0.1.0` |
 | ReadComicsOnline | `0.1.0` |
-| JKAnime | `0.1.2` |
+| JKAnime | `0.2.0` |
 
 ManhwaWeb and WEBTOON Español have been tested on Mangayomi 0.9.8 for Android.
 
