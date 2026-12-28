@@ -11,11 +11,11 @@ const mangayomiSources = [
     itemType: 0,
     isManga: true,
     isNsfw: true,
-    version: "0.1.0",
+    version: "0.2.0",
     dateFormat: "",
     dateFormatLocale: "",
     pkgPath: "manga/src/es/mangaoni.js",
-    notes: "Catálogo con filtros, búsqueda, capítulos y lector de MangaOni. Incluye contenido +18 (oculto por defecto en el catálogo)."
+    notes: "Catálogo con filtros, búsqueda, capítulos y lector de MangaOni, incluidas sus novelas (páginas en imágenes). Incluye contenido +18 (oculto por defecto en el catálogo)."
   }
 ];
 
@@ -104,7 +104,7 @@ class DefaultExtension extends MProvider {
 
   // Cards are shared by /directorio and /buscar: a[itemprop=url] wrapping the cover <img>.
   // The path depends on the type: /manga/, /manhwa/, /manhua/, /oneshot/, /novela/.
-  // Novels are skipped: their chapters are text (/leer/), not images.
+  // Novels are included: their chapters are scanned pages, i.e. images.
   parseMangaList(doc) {
     const list = [];
     const seen = new Set();
@@ -113,7 +113,7 @@ class DefaultExtension extends MProvider {
       const link = this.absoluteUrl(anchor.attr("href"));
       const image = anchor.selectFirst("img");
 
-      if (!link || !image || seen.has(link) || link.includes("/novela/")) {
+      if (!link || !image || seen.has(link)) {
         continue;
       }
 
@@ -301,12 +301,17 @@ class DefaultExtension extends MProvider {
 
     const chapters = [];
 
-    for (const anchor of doc.select('#c_list a[href*="/lector/"]')) {
+    // Chapter links are /lector/<slug>/<id>/, or /leer/... for novels.
+    for (const anchor of doc.select("#c_list a")) {
+      const href = anchor.attr("href") || "";
+
+      if (!/\/(lector|leer)\//.test(href)) continue;
+
       const time = anchor.selectFirst(".timeago");
 
       chapters.push({
         name: this.cleanText(anchor.selectFirst("h3")?.text) || "Capítulo",
-        url: this.absoluteUrl(anchor.attr("href")),
+        url: this.absoluteUrl(href),
         dateUpload: this.parseDate(time?.attr("datetime")),
         scanlator: this.cleanText(time?.attr("data-user"))
       });
@@ -436,7 +441,8 @@ class DefaultExtension extends MProvider {
         ["Manga", "0"],
         ["Manhwa", "1"],
         ["One shot", "2"],
-        ["Manhua", "3"]
+        ["Manhua", "3"],
+        ["Novela", "4"]
       ]),
       select("Contenido +18", [
         ["Ocultar +18", "0"],
