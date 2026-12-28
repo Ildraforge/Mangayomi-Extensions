@@ -1,7 +1,7 @@
 
 # Mangayomi Extensions
 
-Community-maintained JavaScript extensions for [Mangayomi](https://github.com/kodjodevf/mangayomi), focused on Spanish-language manga, manhwa, manhua, webcomics, comics, and anime, plus English comics sources.
+Community-maintained JavaScript extensions for [Mangayomi](https://github.com/kodjodevf/mangayomi), focused on Spanish-language manga, manhwa, manhua, webcomics, comics, and anime, plus an English comics source.
 
 > **Disclaimer:** This is an unofficial community project. It is not affiliated with Mangayomi or any of the content providers supported by these extensions.
 
@@ -15,10 +15,9 @@ Community-maintained JavaScript extensions for [Mangayomi](https://github.com/ko
 | [MangaOni](https://manga-oni.com) | Manga | Spanish (`es`) | `0.1.0` | Functional |
 | [Marmota Comics](https://marmota.me) | Manga (comics) | Spanish (`es`) | `0.1.0` | Functional |
 | [ReadComicsOnline](https://readcomicsonline.lol) | Manga (comics) | English (`en`) | `0.1.0` | Functional |
-| [XOXO Comics](https://xoxocomic.com) | Manga (comics) | English (`en`) | `0.1.0` | Experimental / Untested in-app |
 | [JKAnime](https://jkanime.net) | Anime | Spanish (`es`) | `0.1.2` | Experimental / Untested in-app |
 
-All eight extensions are listed in this repository's `index.json`.
+All seven extensions are listed in this repository's `index.json`.
 
 ## Installation
 
@@ -36,7 +35,7 @@ All eight extensions are listed in this repository's `index.json`.
 
 **Note:** ManhwaWeb, MangaOni, and Marmota Comics contain adult content. Enable NSFW / 18+ extensions in Mangayomi's settings if you want to use those sources.
 
-ReadComicsOnline and XOXO Comics are English sources. Enable English in Mangayomi's extension language settings if they do not appear.
+ReadComicsOnline is an English source. Enable English in Mangayomi's extension language settings if it does not appear.
 
 ## Manga Extensions
 
@@ -232,33 +231,6 @@ Tested on Mangayomi 0.9.97 for Android and Windows (beta). Also verified with a 
 - Some series have no genre assigned on the site and do not appear when filtering by genre.
 - Website changes may affect catalog, details, or image extraction.
 
-### XOXO Comics
-
-**Version:** `0.1.0`  
-**Language:** English (`en`)  
-**Status:** Experimental / Awaiting in-app testing
-
-A JavaScript extension integrating the XOXO Comics catalog into Mangayomi.
-
-#### Implemented Features
-
-- Browse popular and recently updated comics.
-- Search by title.
-- Filter by genre, status, and first letter; sort by title, popularity, or latest update.
-- Display covers, authors, genres, status, and synopsis.
-- Load the complete issue list with dates, including annuals, and read issues.
-
-#### Development Status
-
-Verified with a Node.js test harness against the live site: catalog, pagination, search, filters, details, and issue lists. **Not yet verified** inside the Mangayomi app.
-
-#### Known Limitations
-
-- **Some page images may not load.** The website refuses part of its images (HTTP 403) to clients other than a web browser, especially in less-read issues.
-- Filters are ignored when searching by text.
-- Status can only be filtered together with a genre, and first letter only without one.
-- Website changes may affect catalog, details, or image extraction.
-
 ## Anime Extensions
 
 ### JKAnime
@@ -321,7 +293,7 @@ A JavaScript anime extension for Mangayomi that integrates the JKAnime catalog a
 | Application | Mangayomi |
 | Extension language | JavaScript |
 | Catalog languages | Spanish (`es`), English (`en`) |
-| Manga sources | 7 |
+| Manga sources | 6 |
 | Anime sources | 1 |
 | ManhwaWeb | `0.1.4` |
 | WEBTOON Español | `0.3.1` |
@@ -329,14 +301,13 @@ A JavaScript anime extension for Mangayomi that integrates the JKAnime catalog a
 | MangaOni | `0.1.0` |
 | Marmota Comics | `0.1.0` |
 | ReadComicsOnline | `0.1.0` |
-| XOXO Comics | `0.1.0` |
 | JKAnime | `0.1.2` |
 
 ManhwaWeb and WEBTOON Español have been tested on Mangayomi 0.9.8 for Android.
 
 MangaOni, Marmota Comics, and ReadComicsOnline have been tested on Mangayomi 0.9.97 for Android and Windows (beta).
 
-XOXO Comics has not been tested in the app yet. Compatibility testing for Olympus Scans and JKAnime is not fully documented here.
+Compatibility testing for Olympus Scans and JKAnime is not fully documented here.
 
 Functionality may vary depending on the Mangayomi version, device platform, and changes to third-party websites.
 
@@ -351,8 +322,7 @@ Mangayomi-Extensions/
     ├── manga/
     │   └── src/
     │       ├── en/
-    │       │   ├── readcomicsonline.js
-    │       │   └── xoxocomic.js
+    │       │   └── readcomicsonline.js
     │       └── es/
     │           ├── manhwaweb.js
     │           ├── webtoon.js
@@ -418,6 +388,5 @@ These extensions do not bypass paid access, DRM, or other content access restric
 - [MangaOni](https://manga-oni.com) — Manga, manhwa, and manhua content website.
 - [Marmota Comics](https://marmota.me) — Spanish-translated comics website.
 - [ReadComicsOnline](https://readcomicsonline.lol) — English comics website.
-- [XOXO Comics](https://xoxocomic.com) — English comics website.
 - [JKAnime](https://jkanime.net) — Anime catalog and streaming website.
 ```
