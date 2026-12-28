@@ -12,7 +12,7 @@ Community-maintained JavaScript extensions for [Mangayomi](https://github.com/ko
 | [ManhwaWeb](https://manhwaweb.com) | Manga | Spanish (`es`) | `0.1.4` | Functional |
 | [WEBTOON Español](https://www.webtoons.com/es) | Manga | Spanish (`es`) | `0.3.1` | Experimental |
 | [Olympus Scans](https://olympusxyz.com) | Manga | Spanish (`es`) | `0.1.4` | Experimental |
-| [MangaOni](https://manga-oni.com) | Manga | Spanish (`es`) | `0.1.0` | Functional |
+| [MangaOni](https://manga-oni.com) | Manga | Spanish (`es`) | `0.2.0` | Functional |
 | [Marmota Comics](https://marmota.me) | Manga (comics) | Spanish (`es`) | `0.1.0` | Functional |
 | [ReadComicsOnline](https://readcomicsonline.lol) | Manga (comics) | English (`en`) | `0.1.0` | Functional |
 | [JKAnime](https://jkanime.net) | Anime | Spanish (`es`) | `0.3.0` | Working / Tested in-app |
@@ -147,31 +147,39 @@ A JavaScript extension integrating the Olympus Scans catalog into Mangayomi.
 
 ### MangaOni
 
-**Version:** `0.1.0`  
+**Version:** `0.2.0`  
 **Language:** Spanish (`es`)  
 **Status:** Functional  
 **Content rating:** NSFW / 18+ (hidden by default in the catalog)
 
-A JavaScript extension integrating the MangaOni catalog (manga, manhwa, manhua, and one-shots) into Mangayomi.
+A JavaScript extension integrating the MangaOni catalog (manga, manhwa, manhua, one-shots, and novels) into Mangayomi.
 
 #### Implemented Features
 
 - Browse popular (by views) and recently added titles.
 - Search by title.
-- Filter by genre, status, type (Manga, Manhwa, One shot, Manhua), +18 content, sort order, and direction.
+- Filter by genre, status, type (Manga, Manhwa, One shot, Manhua, Novela), +18 content, sort order, and direction.
 - Display covers, alternative titles, authors, genres, status, and synopsis.
 - Load the complete chapter list, including dates and uploader names.
 - Read chapters, including long-strip ("cascada") chapters.
+- Read novels, which the site publishes as page images.
+
+#### Changelog
+
+- `0.2.0`: Added novels to the catalog, search, and type filter.
+- `0.1.0`: Initial release.
 
 #### Tested Functionality
 
-Installation, catalog, search, filters, series details, chapter lists, and chapter reading have been tested on Mangayomi 0.9.97 for Android and Windows (beta).
+Version `0.1.0`: installation, catalog, search, filters, series details, chapter lists, and chapter reading have been tested on Mangayomi 0.9.97 for Android and Windows (beta).
 
-Also verified with a Node.js test harness against the live site, including series with 1,200+ chapters and manga, manhwa, manhua, and one-shot readers.
+The novels added in `0.2.0` have also been tested in the app.
+
+Also verified with a Node.js test harness against the live site, including series with 1,200+ chapters and manga, manhwa, manhua, one-shot, and novel readers.
 
 #### Known Limitations
 
-- Novels are not supported: their chapters are text, not images.
+- Novels appear in the manga section, not in Mangayomi's novel section: their pages are images, so font settings do not apply.
 - Filters are ignored when searching by text (the site's search does not support them).
 - Only one genre can be selected at a time, matching the source website.
 - Website changes may affect catalog, details, or image extraction.
@@ -277,14 +285,14 @@ A JavaScript anime extension for Mangayomi that integrates the JKAnime catalog a
 | ManhwaWeb | `0.1.4` |
 | WEBTOON Español | `0.3.1` |
 | Olympus Scans | `0.1.4` |
-| MangaOni | `0.1.0` |
+| MangaOni | `0.2.0` |
 | Marmota Comics | `0.1.0` |
 | ReadComicsOnline | `0.1.0` |
 | JKAnime | `0.3.0` |
 
 ManhwaWeb and WEBTOON Español have been tested on Mangayomi 0.9.8 for Android.
 
-MangaOni, Marmota Comics, and ReadComicsOnline have been tested on Mangayomi 0.9.97 for Android and Windows (beta).
+MangaOni (`0.1.0`), Marmota Comics, and ReadComicsOnline have been tested on Mangayomi 0.9.97 for Android and Windows (beta).
 
 Compatibility testing for Olympus Scans and JKAnime is not fully documented here.
 
@@ -364,7 +372,7 @@ These extensions do not bypass paid access, DRM, or other content access restric
 - [ManhwaWeb](https://manhwaweb.com) — Manga and manhwa content website.
 - [WEBTOON](https://www.webtoons.com/es) — WEBTOON publishing platform.
 - [Olympus Scans](https://olympusxyz.com) — Manga and manhwa content website.
-- [MangaOni](https://manga-oni.com) — Manga, manhwa, and manhua content website.
+- [MangaOni](https://manga-oni.com) — Manga, manhwa, manhua, and novel content website.
 - [Marmota Comics](https://marmota.me) — Spanish-translated comics website.
 - [ReadComicsOnline](https://readcomicsonline.lol) — English comics website.
 - [JKAnime](https://jkanime.net) — Anime catalog and streaming website.
