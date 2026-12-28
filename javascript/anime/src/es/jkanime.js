@@ -7,11 +7,59 @@ const mangayomiSources = [
     iconUrl: "https://cdn.jkdesa.com/assets3/css/img/favicon.ico",
     typeSource: "single",
     itemType: 1,
-    version: "0.2.0",
+    version: "0.3.0",
     pkgPath: "anime/src/es/jkanime.js",
-    notes: "Anime subtitulado en español. Reproducción HLS con el servidor Magi.",
+    notes: "Anime subtitulado en español. Catálogo completo con filtros y servidor Magi.",
     isNsfw: false
   }
+];
+
+// Genres offered by the site's directory (display name, query value).
+const JKANIME_GENRES = [
+  ["Accion", "accion"],
+  ["Artes Marciales", "artes-marciales"],
+  ["Autos", "autos"],
+  ["Aventura", "aventura"],
+  ["Colegial", "colegial"],
+  ["Comedia", "comedia"],
+  ["Cosas de la vida", "cosas-de-la-vida"],
+  ["Dementia", "dementia"],
+  ["Demonios", "demonios"],
+  ["Deportes", "deportes"],
+  ["Drama", "drama"],
+  ["Ecchi", "ecchi"],
+  ["Español Latino", "latino"],
+  ["Fantasia", "fantasia"],
+  ["Harem", "harem"],
+  ["Historico", "historico"],
+  ["Isekai", "isekai"],
+  ["Josei", "josei"],
+  ["Juegos", "juegos"],
+  ["Magia", "magia"],
+  ["Mecha", "mecha"],
+  ["Militar", "militar"],
+  ["Misterio", "misterio"],
+  ["Musica", "musica"],
+  ["Niños", "nios"],
+  ["Parodia", "parodia"],
+  ["Policial", "policial"],
+  ["Psicologico", "psicologico"],
+  ["Romance", "romance"],
+  ["Samurai", "samurai"],
+  ["Sci-Fi", "sci-fi"],
+  ["Seinen", "seinen"],
+  ["Shoujo", "shoujo"],
+  ["Shoujo Ai", "shoujo-ai"],
+  ["Shounen", "shounen"],
+  ["Shounen Ai", "shounen-ai"],
+  ["Sobrenatural", "sobrenatural"],
+  ["Space", "space"],
+  ["Super Poderes", "super-poderes"],
+  ["Terror", "terror"],
+  ["Thriller", "thriller"],
+  ["Vampiros", "vampiros"],
+  ["Yaoi", "yaoi"],
+  ["Yuri", "yuri"]
 ];
 
 class DefaultExtension extends MProvider {
@@ -212,43 +260,147 @@ class DefaultExtension extends MProvider {
     return list;
   }
 
+  // The directory page embeds its results as JSON: `var animes = {...};`
+  async fetchDirectory(params, page) {
+    const query = Object.keys(params)
+      .filter(key => params[key])
+      .map(key => key + "=" + encodeURIComponent(params[key]));
+
+    query.push("p=" + (Number(page) || 1));
+
+    const html = await this.fetchHtml(
+      "https://jkanime.net/directorio?" + query.join("&")
+    );
+    const match = html.match(/var animes\s*=\s*(\{.*\})\s*;/);
+
+    if (!match) {
+      throw new Error("JKAnime: no se pudo leer el directorio.");
+    }
+
+    const json = JSON.parse(match[1]);
+    const items = Array.isArray(json.data) ? json.data : [];
+
+    return {
+      items,
+      hasNextPage: items.length > 0 &&
+        Number(json.current_page) < Number(json.last_page)
+    };
+  }
+
+  directoryList(items) {
+    return items
+      .filter(item => item && item.slug && item.title)
+      .map(item => ({
+        name: this.decodeHtml(item.title),
+        link: "https://jkanime.net/" + item.slug + "/",
+        imageUrl: item.image || ""
+      }));
+  }
+
   async getPopular(page) {
-    if (Number(page) > 1) {
+    const result = await this.fetchDirectory({ filtro: "popularidad" }, page);
+
+    return {
+      list: this.directoryList(result.items),
+      hasNextPage: result.hasNextPage
+    };
+  }
+
+  get supportsLatest() {
+    return true;
+  }
+
+  // Page 1: newest episodes, from the homepage. Later pages: finished anime,
+  // newest first (the unfiltered directory starts with unreleased titles).
+  async getLatestUpdates(page) {
+    const number = Number(page) || 1;
+
+    if (number === 1) {
+      const list = this.parseRecentCards(
+        await this.fetchHtml("https://jkanime.net/")
+      );
+
+      this.recentLinks = list.map(item => item.link);
+
+      return { list, hasNextPage: true };
+    }
+
+    const recent = this.recentLinks || [];
+    const result = await this.fetchDirectory(
+      { estado: "finalizados" },
+      number - 1
+    );
+
+    return {
+      list: this.directoryList(result.items)
+        .filter(item => !recent.includes(item.link)),
+      hasNextPage: result.hasNextPage
+    };
+  }
+
+  getSelectedValue(filter) {
+    const option = filter && Array.isArray(filter.values)
+      ? filter.values[Number(filter.state || 0)]
+      : null;
+
+    return option ? option.value : "";
+  }
+
+  async search(query, page, filters) {
+    const text = String(query || "").trim();
+
+    // The site's text search ignores filters and returns a single page.
+    if (text) {
+      if (Number(page) > 1) {
+        return { list: [], hasNextPage: false };
+      }
+
       return {
-        list: [],
+        list: this.parseAnimeCards(
+          await this.fetchHtml(
+            "https://jkanime.net/buscar?q=" + encodeURIComponent(text)
+          )
+        ),
         hasNextPage: false
       };
     }
 
-    const html = await this.fetchHtml(
-      "https://jkanime.net/"
-    );
-
-    return {
-      list: this.parseRecentCards(html),
-      hasNextPage: false
+    const keys = {
+      "Género": "genero",
+      "Tipo": "tipo",
+      "Estado": "estado",
+      "Categoría": "categoria",
+      "Demografía": "demografia",
+      "Año": "fecha",
+      "Temporada": "temporada",
+      "Letra inicial": "letra"
     };
-  }
+    const list = Array.isArray(filters)
+      ? filters
+      : (filters && filters.filters) || [];
+    const params = { filtro: "popularidad" };
 
-  async getLatestUpdates(page) {
-    return this.getPopular(page);
-  }
+    for (const filter of list) {
+      if (!filter || filter.type_name !== "SelectFilter") {
+        continue;
+      }
 
-  async search(query, page, filters) {
-    const url = "https://jkanime.net/buscar?q=" +
-      encodeURIComponent(String(query || ""));
+      const value = this.getSelectedValue(filter);
 
-    const target = Number(page) > 1
-      ? url + "&page=" + Number(page)
-      : url;
+      if (filter.name === "Ordenar por") {
+        const [field, order] = value.split("|");
+        params.filtro = field;
+        params.orden = order;
+      } else if (keys[filter.name]) {
+        params[keys[filter.name]] = value;
+      }
+    }
 
-    const html = await this.fetchHtml(target);
-    const list = this.parseAnimeCards(html);
+    const result = await this.fetchDirectory(params, page);
 
     return {
-      list,
-      hasNextPage: list.length > 0 &&
-        /(?:[?&]page=|rel="next")/i.test(html)
+      list: this.directoryList(result.items),
+      hasNextPage: result.hasNextPage
     };
   }
 
@@ -346,14 +498,21 @@ class DefaultExtension extends MProvider {
       "gi"
     );
 
-    let total = parseInt(
-      this.decodeHtml(this.infoField(html, "Episodios")),
-      10
-    ) || 0;
+    let total = 0;
     let match;
 
     while ((match = pattern.exec(html)) !== null) {
       total = Math.max(total, Number(match[1]));
+    }
+
+    const state = this.decodeHtml(this.infoField(html, "Estado"));
+
+    // For unfinished anime the total is only the planned number of episodes.
+    if (!total && /conclu|finaliz/i.test(state)) {
+      total = parseInt(
+        this.decodeHtml(this.infoField(html, "Episodios")),
+        10
+      ) || 0;
     }
 
     const episodes = [];
@@ -395,7 +554,7 @@ class DefaultExtension extends MProvider {
       failure = error;
     }
 
-    if (!episodes.length) {
+    if (failure) {
       episodes = this.episodesFromPage(html, link);
     }
 
@@ -501,7 +660,78 @@ class DefaultExtension extends MProvider {
     return [];
   }
 
+  selectFilter(name, options) {
+    return {
+      type_name: "SelectFilter",
+      name,
+      state: 0,
+      values: options.map(option => ({
+        type_name: "SelectOption",
+        name: option[0],
+        value: option[1]
+      }))
+    };
+  }
+
   getFilterList() {
-    return [];
+    const years = [];
+
+    for (let year = new Date().getFullYear(); year >= 1981; year--) {
+      years.push([String(year), String(year)]);
+    }
+
+    return [
+      {
+        type_name: "HeaderFilter",
+        name: "Los filtros no se aplican al buscar por texto"
+      },
+      this.selectFilter("Ordenar por", [
+        ["Popularidad", "popularidad|"],
+        ["Más recientes", "|"],
+        ["Más antiguos", "|asc"],
+        ["Nombre (A-Z)", "nombre|asc"],
+        ["Nombre (Z-A)", "nombre|"]
+      ]),
+      this.selectFilter("Género", [["Todos", ""], ...JKANIME_GENRES]),
+      this.selectFilter("Tipo", [
+        ["Todos", ""],
+        ["Series", "animes"],
+        ["Películas", "peliculas"],
+        ["Especiales", "especiales"],
+        ["OVAs", "ovas"],
+        ["ONAs", "onas"]
+      ]),
+      this.selectFilter("Estado", [
+        ["Todos", ""],
+        ["En emisión", "emision"],
+        ["Finalizado", "finalizados"],
+        ["Por estrenar", "estrenos"]
+      ]),
+      this.selectFilter("Categoría", [
+        ["Todas", ""],
+        ["Donghua", "donghua"],
+        ["Latino", "latino"]
+      ]),
+      this.selectFilter("Demografía", [
+        ["Todas", ""],
+        ["Niños", "nios"],
+        ["Shoujo", "shoujo"],
+        ["Shounen", "shounen"],
+        ["Seinen", "seinen"],
+        ["Josei", "josei"]
+      ]),
+      this.selectFilter("Año", [["Todos", ""], ...years]),
+      this.selectFilter("Temporada", [
+        ["Todas", ""],
+        ["Invierno", "invierno"],
+        ["Primavera", "primavera"],
+        ["Verano", "verano"],
+        ["Otoño", "otoño"]
+      ]),
+      this.selectFilter("Letra inicial", [
+        ["Todas", ""],
+        ..."ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("").map(letter => [letter, letter])
+      ])
+    ];
   }
 }
