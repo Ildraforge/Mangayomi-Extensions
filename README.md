@@ -15,10 +15,11 @@ Community-maintained JavaScript extensions for [Mangayomi](https://github.com/ko
 | [MangaOni](https://manga-oni.com) | Manga | Spanish (`es`) | `0.2.0` | Functional |
 | [Marmota Comics](https://marmota.me) | Manga (comics) | Spanish (`es`) | `0.1.0` | Functional |
 | [ReadComicsOnline](https://readcomicsonline.lol) | Manga (comics) | English (`en`) | `0.1.0` | Functional |
+| [MegaBanana](https://megabanana.mx) | Manga (comics) | Spanish (`es`) | `0.1.0` | Experimental |
 | [JKAnime](https://jkanime.net) | Anime | Spanish (`es`) | `0.3.0` | Working / Tested in-app |
 | [Project Gutenberg](https://www.gutenberg.org) | Novel (books) | Spanish (`es`) by default, plus English and others | `0.1.1` | Functional |
 
-All eight extensions are listed in this repository's `index.json`.
+All nine extensions are listed in this repository's `index.json`.
 
 ## Installation
 
@@ -34,7 +35,7 @@ All eight extensions are listed in this repository's `index.json`.
 5. Find and install your preferred extension.
 6. Open manga extensions from the manga browsing section, anime extensions from the anime browsing section, or novel extensions from the novel browsing section.
 
-**Note:** ManhwaWeb, MangaOni, Marmota Comics, and Project Gutenberg contain adult content. Enable NSFW / 18+ extensions in Mangayomi's settings if you want to use those sources.
+**Note:** ManhwaWeb, MangaOni, Marmota Comics, MegaBanana, and Project Gutenberg contain adult content. Enable NSFW / 18+ extensions in Mangayomi's settings if you want to use those sources.
 
 ReadComicsOnline is an English source. Enable English in Mangayomi's extension language settings if it does not appear.
 
@@ -240,6 +241,31 @@ Tested on Mangayomi 0.9.97 for Android and Windows (beta). Also verified with a 
 - Some series have no genre assigned on the site and do not appear when filtering by genre.
 - Website changes may affect catalog, details, or image extraction.
 
+### MegaBanana
+
+**Version:** `0.1.0`  
+**Language:** Spanish (`es`)  
+**Status:** Experimental  
+**Content rating:** NSFW / 18+ (some comics are for adults; the site does not flag them)
+
+A JavaScript extension integrating MegaBanana's comics in Spanish (Marvel, DC, Image, and other publishers) into Mangayomi through the site's public API.
+
+#### Implemented Features
+
+- Browse readable comics, newest first.
+- Search by title, combined with the publisher filter.
+- Display covers, synopsis, publisher, and chapters, and read them.
+
+#### Tested Functionality
+
+Verified with a Node.js test harness against the live site: full catalog, search, filter, details, and chapter images. Not yet tested in the app.
+
+#### Known Limitations
+
+- Only comics that use the site's new reader are listed: 191 of 1,378 as of December 2026. The rest are Google Drive files that Mangayomi cannot display. Comics appear on their own as the site moves them to the new reader.
+- The site does not provide authors, popularity, or per-chapter dates.
+- Pages further down the catalog take longer to load, because the few readable comics there are spread among many that are not.
+
 ## Anime Extensions
 
 ### JKAnime
@@ -322,7 +348,7 @@ Verified with a Node.js test harness against the live mirrors: catalog, search, 
 | Application | Mangayomi |
 | Extension language | JavaScript |
 | Catalog languages | Spanish (`es`), English (`en`); more for books |
-| Manga sources | 6 |
+| Manga sources | 7 |
 | Anime sources | 1 |
 | Novel sources | 1 |
 | ManhwaWeb | `0.1.4` |
@@ -331,6 +357,7 @@ Verified with a Node.js test harness against the live mirrors: catalog, search, 
 | MangaOni | `0.2.0` |
 | Marmota Comics | `0.1.0` |
 | ReadComicsOnline | `0.1.0` |
+| MegaBanana | `0.1.0` |
 | JKAnime | `0.3.0` |
 | Project Gutenberg | `0.1.1` |
 
@@ -338,7 +365,7 @@ ManhwaWeb and WEBTOON Español have been tested on Mangayomi 0.9.8 for Android.
 
 MangaOni (`0.1.0`), Marmota Comics, and ReadComicsOnline have been tested on Mangayomi 0.9.97 for Android and Windows (beta).
 
-Compatibility testing for Olympus Scans, JKAnime, and Project Gutenberg is not fully documented here.
+Compatibility testing for Olympus Scans, MegaBanana, JKAnime, and Project Gutenberg is not fully documented here.
 
 Functionality may vary depending on the Mangayomi version, device platform, and changes to third-party websites.
 
@@ -362,7 +389,8 @@ Mangayomi-Extensions/
     │           ├── webtoon.js
     │           ├── olympus.js
     │           ├── mangaoni.js
-    │           └── marmota.js
+    │           ├── marmota.js
+    │           └── megabanana.js
     ├── anime/
     │   └── src/
     │       └── es/
@@ -426,6 +454,7 @@ These extensions do not bypass paid access, DRM, or other content access restric
 - [MangaOni](https://manga-oni.com) — Manga, manhwa, manhua, and novel content website.
 - [Marmota Comics](https://marmota.me) — Spanish-translated comics website.
 - [ReadComicsOnline](https://readcomicsonline.lol) — English comics website.
+- [MegaBanana](https://megabanana.mx) — Spanish-language comics website.
 - [JKAnime](https://jkanime.net) — Anime catalog and streaming website.
 - [Project Gutenberg](https://www.gutenberg.org) — Public-domain ebooks; mirror hosted by Old Dominion University.
 ```
