@@ -1,4 +1,4 @@
-#1	2411	2026-12-28
+#1	2417	2026-12-28
 78079	Allgemeine Physiologie	Max Verworn	
 78026	Skizzen einer Fußreise durch Oesterreich, Steiermark, Kärnthen, Salzburg, Berchtesgaden, Tirol und Baiern nach Wien,	Josef Kyselak	
 78125	Liebe ist ewig	Wilhelm von Polenz	
@@ -15,6 +15,8 @@
 55487	Sämmtliche Werke 5: Dramatische Werke	Nikolai Vasilevich Gogol	<A
 76360	Die Elixiere des Teufels	E. T. A. Hoffmann	402@
 34811	Buddenbrooks: Verfall einer Familie	Thomas Mann	02@
+56156	Venus im Pelz	Leopold, Ritter von Sacher-Masoch	50@`
+68400	Der Marquis de Sade und seine Zeit.	Iwan Bloch	C?[W`
 17161	Max und Moritz: Eine Bubengeschichte in sieben Streichen	Wilhelm Busch	9;82@
 77073	Die Flucht der Beate Hoyermann	Thea von Harbou	7630@
 35312	Aus dem Leben eines Taugenichts: Novelle	Joseph, Freiherr von Eichendorff	530@
@@ -61,6 +63,7 @@
 55925	Kant's gesammelte Schriften. Band V. Kritik der Urtheilskraft.	Immanuel Kant	@G
 38686	Die Liebe der Erika Ewald: Novellen	Stefan Zweig	0@
 23756	Geschichte Alexanders des Grossen	Johann Gustav Droysen	[U
+39938	Drei Abhandlungen zur Sexualtheorie	Sigmund Freud	I`
 7202	Ecce homo, Wie man wird, was man ist	Friedrich Wilhelm Nietzsche	C@G
 69944	Jud Süß	Lion Feuchtwanger	70@
 49908	Unterm Rad	Hermann Hesse	0@
@@ -378,6 +381,7 @@
 3220	Mr. Honey's Large Business Dictionary (German-English)	Winfried Honig	@
 6696	Die Leute von Seldwyla — Band 1	Gottfried Keller	0@
 22628	New-Yorker Staats-Zeitung, 16. Oktober 1915 Vol. I. No. 34.	Unknown	@[X\
+53823	Hygiene des Geschlechtslebens	Max von Gruber	R`
 76309	Fenn Kaß	Batty Weber	0@
 14075	Die Frauenfrage: ihre geschichtliche Entwicklung und wirtschaftliche Seite	Lily Braun	_N
 37128	Kleine Dichtungen	Robert Walser	1@
@@ -441,6 +445,7 @@
 52283	Th. M. Dostojewsky: Eine biographische Studie	Nina Hoffmann	CA
 52892	Die Familie Selicke: Drama in drei Aufzügen	Arno Holz, Johannes Schlaf	<@
 42489	Die Luftschiffahrt der Gegenwart	Hermann Hoernes	
+44368	Jugend, Liebe und Leben Körperliche, seelische und sittliche Forderungen der Gegenwart	Emil Peters	`
 45123	Zwischen den Rassen: Roman	Heinrich Mann	0@
 65444	Die beiden Freundinnen und ihr Giftmord	Alfred Döblin	60@
 47872	Mein Lied	Peter Rosegger	;@
@@ -1746,6 +1751,7 @@
 76711	Kaspar Hauser	Anselm, Ritter von Feuerbach	C[XI
 7985	Zur freundlichen Erinnerung	Oskar Maria Graf	0@
 9860	Moni der Geißbub	Johanna Spyri	90@
+28279	Woher die Kindlein kommen	Hans Hoppeler	9`
 52183	Unser täglich Gift: Gedichte	Otfried Krzyzanowski	;@
 57807	Christuslegenden	Selma Lagerlöf	:H
 59696	Cuba	Emil Deckert	_Y[X

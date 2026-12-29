@@ -1,4 +1,4 @@
-#16	61797	2026-12-28
+#16	61847	2026-12-28
 1342	Pride and Prejudice	Jane Austen	502>
 84	Frankenstein; or, The modern Prometheus	Mary Wollstonecraft Shelley	402>
 2701	Moby Dick; Or, The Whale	Herman Melville	302=
@@ -121,6 +121,7 @@
 78078	The adventures of an ensign	Valentine Williams	
 78046	Joan and Co.	Frederick Orin Bartlett	
 78107	Body-build and its inheritance	Charles Benedict Davenport	
+27827	The Kama Sutra of Vatsyayana Translated From the Sanscrit in Seven Parts With Preface, Introduction and Concluding Remarks	Vatsyayana	:G`
 78028	The loot of the Lazy A	W. C. Tuttle	
 78040	Kate Mulhall	Ezra Meeker	
 78104	An historical account of all the voyages round the world, performed by English navigators, vol. 4 of 4	David Henry	
@@ -742,6 +743,7 @@
 75998	Daredevil	Leslie Charteris	630>
 14988	Cicero's Tusculan Disputations Also, Treatises On The Nature Of The Gods, And On The Commonwealth	Marcus Tullius Cicero	2G
 2833	The Portrait of a Lady — Volume 1	Henry James	02>
+6852	Venus in Furs	Leopold, Ritter von Sacher-Masoch	0@`
 61526	A Dictionary of Islam Being a cyclopedia of the doctrines, rites, ceremonies, and customs, together with the technical and theological...	Thomas Patrick Hughes	H
 20158	The Works of Lord Byron. Vol. 4	George Gordon Byron, Baron Byron	;2>
 48991	Leyte: The Return to the Philippines	M. Hamlin Cannon	YX\
@@ -861,12 +863,14 @@
 53277	The Every-day Book and Table Book. v. 3 (of 3) Everlasting Calerdar of Popular Amusements, Sports, Pastimes, Ceremonies, Manners,...	William Hone	D_
 5001	Relativity : the Special and General Theory	Albert Einstein	
 11438	The Willows	Algernon Blackwood	40>
+21840	Woman Her Sex and Love Life	William J. Robinson	R`
 1726	Theaetetus	Plato	2G
 76919	The magic casket	R. Austin Freeman	16>
 22091	The best short stories of 1920, and the yearbook of the American short story	Edward J. O'Brien	1=
 40580	A general history of the pyrates	Charles Johnson	_[W\
 77056	The dream detective	Sax Rohmer	16>
 445	The crowd	Gustave Le Bon	IO
+7889	Erotica Romana	Johann Wolfgang von Goethe	;5@`
 26416	The Naval History of the United States. Volume 2	Willis J. Abbot	YZX\
 76659	The seventh shot	Herman Landon	60=
 935	Self Help; with Illustrations of Conduct and Perseverance	Samuel Smiles	G
@@ -969,6 +973,7 @@
 8092	Tremendous Trifles	G. K. Chesterton	D>
 22323	Impressions of South Africa	James Bryce, Viscount Bryce	FZ[X
 25851	The Life of Charles Dickens, Vol. I-III, Complete	John Forster	C
+73144	Lady Chatterley's lover	D. H. Lawrence	0>`
 734	History of the Decline and Fall of the Roman Empire — Volume 4	Edward Gibbon	[V
 2449	The Common Law	Oliver Wendell Holmes	_
 1004	Divine Comedy, Longfellow's Translation, Complete	Dante Alighieri	;2
@@ -996,6 +1001,7 @@
 3794	L. Annaeus Seneca on Benefits	Lucius Annaeus Seneca	G
 18575	One Hundred Merrie And Delightsome Stories Right Pleasaunte To Relate In All Goodly Companie By Way Of Joyance And Jollity	Robert B. Douglas, Antoine de La Sale	18
 50572	Goethe's Theory of Colours	Johann Wolfgang von Goethe	JG
+14969	Three Contributions to the Theory of Sex	Sigmund Freud	I`
 45524	The Open Boat and Other Stories	Stephen Crane	1=
 10900	The King James Bible		2H
 21353	Civics and Health	William H. Allen	RO
@@ -1231,6 +1237,7 @@
 71433	The complete works of John Gower, volume 3	John Gower	;>V
 29614	The Game of Rat and Dragon	Paul Myron Anthony Linebarger	14
 41085	The New Life (La Vita Nuova)	Dante Alighieri	;2
+13610	Studies in the Psychology of Sex, Volume 1 The Evolution of Modesty; The Phenomena of Sexual Periodicity; Auto-Erotism	Havelock Ellis	I`
 48688	The Poems of John Donne, Volume 1 (of 2) Edited from the Old Editions and Numerous Manuscripts	John Donne	;2>
 1227	The Expression of the Emotions in Man and Animals	Charles Darwin	I
 10731	The Essays of Arthur Schopenhauer; the Art of Controversy	Arthur Schopenhauer	DG
@@ -1885,6 +1892,7 @@
 22433	Breaking Away; or, The Fortunes of a Student	Oliver Optic	90
 22430	Evolution in Modern Thought	J. Arthur Thomson, William Bateson	_X
 22278	A Master of Mysteries	L. T. Meade, Robert Eustace	60>
+41873	The History of Prostitution: Its Extent, Causes, and Effects throughout the World	William W. Sanger	_UXO`
 23209	The Life of Friedrich Schiller Comprehending an Examination of His Works	Thomas Carlyle	C@
 27	Far from the Madding Crowd	Thomas Hardy	0>
 7735	Paul Clifford — Complete	Edward Bulwer Lytton, Baron Lytton	60>
@@ -2071,9 +2079,11 @@
 15487	Democracy and Social Ethics	Jane Addams	DGO
 22536	Jane Austen, Her Life and Letters: A Family Record	William Austen-Leigh, Richard Arthur Austen-Leigh	C>
 968	Martin Chuzzlewit	Charles Dickens	02>
+19924	Plain Facts for Old and Young	John Harvey Kellogg	R`
 23595	Little Journeys to the Homes of the Great - Volume 11 Little Journeys to the Homes of Great Businessmen	Elbert Hubbard	C
 49351	The Pictorial Field-Book of the Revolution, Vol. 1 (of 2) or, Illustrations, by Pen And Pencil, of the History, Biography, Scenery,...	Benson John Lossing	FY
 1937	The Second Jungle Book	Rudyard Kipling	193>
+13611	Studies in the Psychology of Sex, Volume 2 Sexual Inversion	Havelock Ellis	I`
 46370	British Flags: Their Early History, and Their Development at Sea With an Account of the Origin of the Flag as a National Device	William Gordon Perrin	Z\
 26481	The Romance of Mathematics Being the Original Researches of a Lady Professor of Girtham College in Polemical Science, with some Account...	P. H. Ditchfield	OM
 28299	The Orbis Pictus	Johann Amos Comenius	9
@@ -2220,6 +2230,7 @@
 56926	Robin Hood A collection of all the ancient poems, songs, and ballads, now extant, relative to that celebrated English outlaw. To which...	Joseph Ritson, Thomas Bewick	:>
 60184	The Story of King Arthur and his Knights	Howard Pyle	73:>
 7241	Fables of La Fontaine — a New Edition, with Notes	Jean de La Fontaine	:2?
+63274	The sexual life of woman in its physiological, pathological and hygienic aspects	E. Heinrich Kisch	R`
 77600	The Maltese falcon	Dashiell Hammett	
 22231	Peak and Prairie From a Colorado Sketch-book	Anna Fuller	0=
 25874	Birds, Illustrated by Color Photography, Vol. 1, No. 4 April, 1897	Various	PE
@@ -2336,6 +2347,7 @@
 432	The Ambassadors	Henry James	0=
 660	The Gutenberg Webster's Unabridged Dictionary: Section A and B	Project Gutenberg, Noah Webster	
 22914	The Sceptical Chymist or Chymico-Physical Doubts & Paradoxes, Touching the Spagyrist's Principles Commonly call'd Hypostatical; As they...	Robert Boyle	2WG
+23609	Searchlights on Health: Light on Dark Corners A Complete Sexual Science and a Guide to Purity and Physical Manhood, Advice To Maiden,...	B. G. Jefferis, J. L. Nichols	R`
 1480	Tom Brown's School Days	Thomas Hughes	90>
 21976	Three years in the Sixth Corps	George T. Stevens	CY\
 171	Charlotte Temple	Mrs. Rowson	0>
@@ -2734,6 +2746,7 @@
 10935	The Wonderful Adventures of Nils	Selma Lagerlöf	930
 21041	Seen and Unseen	E. Katherine Bates	CH
 21652	Klondike Nuggets, and How Two Boys Secured Them	Edward Sylvester Ellis	73
+60968	The Sexual Life of Our Time in Its Relations to Modern Civilization Translated from the Sixth German Edition	Iwan Bloch	IG`
 25876	The House with the Green Shutters	George Douglas Brown	0>
 91	Tom Sawyer Abroad	Mark Twain	830=
 20907	The Best of the World's Classics, Restricted to prose. Volume I (of X) - Greece	Henry Cabot Lodge, Francis W. Halsey	2U
@@ -2910,6 +2923,7 @@
 80	The Online World	Odd De Presno	T
 9842	Y Gododin: A Poem of the Battle of Cattraeth	Aneirin	;2U
 21957	The Psychology of Singing A Rational Method of Voice Culture Based on a Scientific Analysis of All Systems, Ancient and Modern	David C. Taylor	KRI
+65130	The Power of Sexual Surrender	Marie Nyswander Robinson	RI`
 21125	The Boy Patriot	Edward Sylvester Ellis	790=
 35997	The Jungle Book	Rudyard Kipling	930>
 25	The 1991 CIA World Factbook	United States. Central Intelligence Agency	
@@ -3033,6 +3047,7 @@
 23795	Katie Robertson	Margaret E. Winslow	90=
 30580	The Fairy Books of Andrew Lang A Project Gutenberg Linked Index to All Stories in the 12 Volumes	Andrew Lang	9:
 47151	Diaries of Court Ladies of Old Japan	Izumi Shikibu, Murasaki Shikibu	;C
+47947	Self Knowledge and Guide to Sex Instruction: Vital Facts of Life for All Ages	Thomas W. Shannon	G`
 71282	Criminality and economic conditions	Willem Adriaan Bonger	ON
 1008	Divine Comedy, Cary's Translation, Complete	Dante Alighieri	;2
 26194	The Grain Ship	Morgan Robertson	30
@@ -3105,6 +3120,7 @@
 18835	The Concept of Nature The Tarner Lectures Delivered in Trinity College, November 1919	Alfred North Whitehead	G
 21218	Mayfair, Belgravia, and Bayswater	G. E. Mitton	ZX^L
 27531	A Manual of Moral Philosophy	Andrew P. Peabody	G
+54672	Les Bijoux Indiscrets, or, The Indiscreet Toys	Denis Diderot	80?`
 59331	The Origin and Growth of the Healing Art A Popular History of Medicine in All Ages and Countries	Edward Berdoe	_R
 982	The Book of Nonsense	Edward Lear	;8>
 3733	Bel Ami; Or, The History of a Scoundrel: A Novel	Guy de Maupassant	0?
@@ -3231,6 +3247,7 @@
 42930	Plotinos: Complete Works, v. 1 In Chronological Order, Grouped in Four Periods	Plotinus	CG
 57939	The Fall River Tragedy: A History of the Borden Murders	Edwin H. Porter	6Y
 7	The Mayflower Compact		YW]
+13612	Studies in the Psychology of Sex, Volume 3 Analysis of the Sexual Impulse; Love and Pain; The Sexual Impulse in Women	Havelock Ellis	I`
 47228	Indian Myth and Legend	Donald A. Mackenzie	:]
 62342	Stonehenge and Other British Stone Monuments Astronomically Considered	Norman, Sir Lockyer	Z
 41667	The Emerald City of Oz	L. Frank Baum	940
@@ -3632,6 +3649,7 @@
 25645	The Principal Navigations, Voyages, Traffiques and Discoveries of the English Nation — Volume 13 America, Part II	Richard Hakluyt	FZW
 25821	The Great Events by Famous Historians, Volume 11	Rossiter Johnson, Charles F. Horne	[X]
 26842	The Sense of Beauty: Being the Outlines of Aesthetic Theory	George Santayana	JG
+47501	Married Love: A New Contribution to the Solution of Sex Difficulties	Marie Carmichael Stopes	R`
 1441	The Story of an African Farm	Olive Schreiner	0
 17154	The Condition, Elevation, Emigration, and Destiny of the Colored People of the United States	Martin Robison Delany	YO
 35260	Rubáiyát of Omar Khayyam, Rendered into English Verse	Omar Khayyam	;2
@@ -3981,21 +3999,3 @@
 48770	The travels of Pedro de Cieza de Léon, A.D. 1532-50, contained in the first part of his Chronicle of Peru	Pedro de Cieza de León	F_
 1176	On Horsemanship	Xenophon	UTS
 21091	The Life of William Ewart Gladstone, Vol. 1 (of 3) 1809-1859	John Morley	CZ
-22241	The Ghost in the White House Some suggestions as to how a hundred million people (who are supposed in a vague, helpless way to haunt the...	Gerald Stanley Lee	=M
-37985	A Literary History of the Arabs	Reynold Alleyne Nicholson	_
-50185	English Caricature and Satire on Napoleon I. Volume 2 (of 2)	John Ashton	8[XJ
-55191	A History of North American Birds; Land Birds; Vol. 1 of 3	Spencer Fullerton Baird, T. M. Brewer	P
-137	Sara Crewe; Or, What Happened at Miss Minchin's Boarding School	Frances Hodgson Burnett	90>
-14412	The History of the Great Irish Famine of 1847 (3rd ed.) (1902) With Notices of Earlier Irish Famines	John, Canon O'Rourke	_[X
-23794	Mother Goose or the Old Nursery Rhymes	Kate Greenaway	9;
-27285	The Foot-path Way	Bradford Torrey	DP
-71283	Richard the Lion Heart	Kate Norgate	CZV^
-79842	The temple	H. P. Lovecraft	
-43221	The Ceramic Art A Compendium of The History and Manufacture of Pottery and Porcelain	Jennie J. Young	_J
-43304	The Nō Plays of Japan	Arthur Waley	<
-66239	The collected works of Henrik Ibsen, Vol. 04 (of 11)	Henrik Ibsen	<2
-72728	Celtic Scotland	W. F. Skene	ZU]
-79263	Our insect enemies	Vance Randolph	
-965	The black tulip	Alexandre Dumas, Auguste Maquet	70?
-6963	Elson Grammar School Literature, book 4	William H. Elson, Christine M. Keck	9;>=
-79376	The voice of El-lil	Robert E. Howard	

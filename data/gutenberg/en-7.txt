@@ -1,3 +1,49 @@
+43079	The Boy Patrol on Guard	Edward Sylvester Ellis	930
+43569	Bobby in Search of a Birthday	Lebbeus Mitchell	90
+43611	The Tables of the Law; & The Adoration of the Magi	W. B. Yeats	:>GH
+43765	The Twin Ventriloquists; or, Nimble Ike and Jack the Juggler A Tale of Strategy and Jugglery	Old Sleuth	830
+44100	Ruth of Boston: A Story of the Massachusetts Bay Colony	James Otis	79=
+44282	The Life and Adventures of Ben Hogan, the Wickedest Man in the World	Ben Hogan	C3Y
+44324	The Flying Death	Samuel Hopkins Adams	560=
+44586	Diplomatic Days	Edith O'Shaughnessy	CD_
+44820	The Evolutionist at Large	Grant Allen	D
+45774	Ralph Denham's Adventures in Burma: A Tale of the Burmese Jungle	G. Norway	30
+46095	Private Journal of Henry Francis Brooke Late Brigadier-General Commanding 2nd Infantry Brigade, Kandahar Field Force, Southern...	Henry Francis Brooke	CX\
+47661	Life of Sir William Wallace of Elderslie, Vol. 1 (of 2)	John D. Carrick	C[V\
+48977	Johann Sebastian Bach	Herbert F. Peyser	CK
+49750	The Golden-Breasted Kootoo, and Other Stories	Laura Elizabeth Howe Richards	19483
+49841	Famous Persons and Places	Nathaniel Parker Willis	F
+50334	Pearl-Fishing; Choice Stories from Dickens' Household Words; Second Series	Charles Dickens	12>
+50360	The Chautauquan, Vol. 03, April 1883	Chautauqua Literary and Scientific Circle, Chautauqua Institution	E
+50567	The Truth About the Congo: The Chicago Tribune Articles	Frederick Starr	_X
+50983	Four Afoot: Being the Adventures of the Big Four on the Highway	Ralph Henry Barbour	830=
+51108	Medley Dialect Recitations, Comprising a Series of the Most Popular Selections in German, French, and Scotch	George M. Baker	8
+52393	Adventures in Wallypug-Land	G. E. Farrow	9830
+52587	Pax mundi	K. P. Arnoldson	[XGM
+53192	A Texas Blue Bonnet	Caroline Emilia Jacobs	90=
+53518	Right Tackle Todd	Ralph Henry Barbour	90=S
+53525	A Handbook of Fish Cookery: How to buy, dress, cook, and eat fish	Lucy H. Yates	QT
+53653	Our Home and Personal Duty	Jane Eayre Fryer	9
+54373	The state of the dead and the destiny of the wicked	Uriah Smith	H
+54418	Mr. Wycherly's Wards	L. Allen Harker	80>
+55948	The Abysmal Brute	Jack London	0=S
+56956	Great Poems of the World War	William Dunseath Eaton	;X
+58810	The Heavens Above: A Popular Handbook of Astronomy	J. A. Gillet, W. J. Rolfe	
+58940	The Wolf Demon; or, The Queen of the Kanawha	Albert W. Aiken	4530=
+60318	Star-land: Being Talks With Young People About the Wonders of the Heavens	Robert S. Ball	9
+60760	The South Country	Edward Thomas	F>P
+67379	A Cyclopædia of Sacred Poetical Quotations Consisting of Choice Passages from the Sacred Poetry of All Ages and Countries, Classified...	H. G. Adams	;H
+67711	Autobiography of an Androgyne	Ralph Werther	C
+68542	Free, and other stories	Theodore Dreiser	1=
+70111	New-England's rarities discovered	John Josselyn	FYP
+71578	Bonnie Scotland and what we owe her	William Elliot Griffis	F_
+71706	Violin tone and violin makers	Hidalgo Moya, Towry Piper	JK
+72479	Hand-book of punctuation	William Johnson Cocker	T
+850	Tom Grogan	Francis Hopkinson Smith	0=
+1733	The Red Cross Girl	Richard Harding Davis	50=
+3264	Dennison Grant: A Novel of To-day	Robert J. C. Stead	30
+3685	Egypt (La Mort de Philae)	Pierre Loti	0?
+3767	The Man Who Kept His Money in a Box	Anthony Trollope	1>
 4073	Ex Voto: An Account of the Sacro Monte or New Jerusalem at Varallo-Sesia With Some Notice of Tabachetti's Remaining Work at the...	Samuel Butler	F[JH
 4286	Mastery of Self for Wealth, Power, Success	Frank C. Haddock	T
 4970	There Are Crimes and Crimes	August Strindberg	<
@@ -1874,7 +1920,6 @@
 61143	Some Reflections Upon Marriage. With additions.	Mary Astell	D>G
 61760	Charles Dickens	G. K. Chesterton, Frederic George Kitton	C
 62668	The life of Hector Berlioz as written by himself in his letters and memoirs	Hector Berlioz	C?K
-65264	Discipline in School and Cloister	Jacobus X	_I
 68420	Poetic diction: A study of eighteenth century verse	Thomas Quayle	D
 68737	A climber in New Zealand	Malcolm Ross	C3F
 69530	The humour of Spain.	Susette M. Taylor, H. R. Millar	18
@@ -3953,48 +3998,3 @@
 3930	Prince Zilah — Complete	Jules Claretie	750?
 4303	Denzil Quarrier	George Gissing	0>
 5691	The Innocents Abroad — Volume 04	Mark Twain	8F2=
-6260	Donovan Pasha, and Some People of Egypt — Complete	Gilbert Parker	0>
-7982	A Traveller in Little Things	W. H. Hudson	DFP
-8417	What Led to the Discovery of the Source of the Nile	John Hanning Speke	3FX
-8666	Security in Your Old Age To Employees of Industrial and Business Establishments, Factories, Shops, Mines, Mills, Stores, Offices and...	United States. Social Security Board	Y
-8790	The Divine Comedy by Dante, Illustrated, Purgatory, Volume 1	Dante Alighieri	;2
-10747	Chantecler: Play in Four Acts	Edmond Rostand	<?
-10918	The Log of a Noncombatant	Horace Green	CX\
-11319	The Fairy Godmothers and Other Tales	Alfred, Mrs. Gatty	19:
-11906	Four-Dimensional Vistas	Claude Fayette Bragdon	G
-13206	A Short History of Monks and Monasteries	Alfred Wesley Wishart	]
-13232	Stories of California	Ella M. Sexton	9Y
-14748	For the Faith: A Story of the Young Pioneers of Reformation in Oxford	Evelyn Everett-Green	75>W]
-16587	Historic Tales: The Romance of Reality. Vol. 05 (of 15), German	Charles Morris	_[U
-17172	The Ethics of George Eliot's Works	John Crombie Brown	D
-19064	The Triumph of John Kars: A Story of the Yukon	Ridgwell Cullum	30
-19276	High Endeavours: Messages to Alaska	Effendi Shoghi	DH
-19765	Vikings of the Pacific The Adventures of the Explorers who Came from the West, Eastward	Agnes C. Laut	3F_
-21301	Bunyip Land: A Story of Adventure in New Guinea	George Manville Fenn	930
-21467	The Log House by the Lake: A Tale of Canada	William Henry Giles Kingston	30
-22302	The Western United States: A Geographical Reader	Harold W. Fairbanks	F
-22363	The country of the Neutrals	James H. Coyne	YW
-22406	The Little People of the Snow	William Cullen Bryant	9;:=
-24256	Parochial and Plain Sermons, Vol. VII (of 8)	John Henry Newman	H
-24265	Punch, or the London Charivari, Vol. 146, February 4, 1914	Various	8>
-24384	365 Luncheon Dishes: A Luncheon Dish for Every Day in the Year	Anonymous	Q
-24554	Down South; or, Yacht Adventure in Florida	Oliver Optic	930=
-24600	Is Slavery Sanctioned by the Bible?	Isaac Allen	YGH
-25419	Polly and Eleanor	Lillian Elizabeth Roy	30=
-25991	Frank of Freedom Hill	Samuel A. Derieux	0=
-26637	The Mystery of the Green Ray	William Le Queux	60>
-27099	Reminiscences of Queensland, 1862-1869	William Henry Corfield	C_
-27422	Through the Malay Archipelago	Emily Richings	F
-28273	The Cruise of the Betsey or, A Summer Ramble Among the Fossiliferous Deposits of the Hebrides. With Rambles of a Geologist or, Ten...	Hugh Miller	F
-28653	The Best of the World's Classics, Restricted to Prose, Vol. IX (of X) - America - I	Henry Cabot Lodge, Francis W. Halsey	2=
-29151	Telepathy, Genuine and Fraudulent	W. W. Baggally	I
-29311	Irish Fairy Tales	Edmund Leamy	1:
-30258	The Fighting Governor: A Chronicle of Frontenac	Charles W. Colby	CYX\
-31288	The Conscript: A Story of the French war of 1813	Erckmann-Chatrian	7?
-31367	The Training of a Forester	Gifford Pinchot	TP
-31663	The Six Fingers of Time	R. A. Lafferty	40
-32172	Children's Stories in American Literature, 1660-1860	Henrietta Christian Wright	B9Y
-32910	With Wolseley to Kumasi: A Tale of the First Ashanti War	F. S. Brereton	73
-34051	History of the Intellectual Development of Europe, Volume II (of 2) Revised Edition	John William Draper	[V]
-35000	The Mad Lover, a Tragi-Comedy The Works of Francis Beaumont and John Fletcher (3 of 10)	Francis Beaumont, John Fletcher	<2>
-35678	France	Gordon Home	_[

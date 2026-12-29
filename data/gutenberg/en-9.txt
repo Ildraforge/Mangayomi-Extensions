@@ -1,3 +1,49 @@
+12141	The Spanish Curate: A Comedy	John Fletcher, Francis Beaumont	<>
+12930	Publications of the Scottish History Society, Volume 36 Journals of Sir John Lauder Lord Fountainhall with His Observations on Public...	John Lauder, Lord Fountainhall	CFZW
+13148	Peter Simple; and, The Three Cutters, Vol. 1-2	Frederick Marryat	830>
+13543	People You Know	George Ade	18=
+14909	Elsie's New Relations What They Did and How They Fared at Ion; A Sequel to Grandmother Elsie	Martha Finley	90=
+15034	Stories for the Young; Or, Cheap Repository Tracts Entertaining, Moral, and Religious. Vol. VI.	Hannah More	19>H
+15223	Doctor Claudius, A True Story	F. Marion Crawford	0
+16347	Miscellanea	Juliana Horatia Ewing	19>
+17215	Rembrandt	Mortimer Menpes	CJ
+17776	Transactions of the American Society of Civil Engineers, vol. LXX, Dec. 1910 Tests of Creosoted Timber, Paper No. 1168	W. B. Gregory	
+19602	Rembrandt A Collection of Fifteen Pictures and a Portrait of the Painter with Introduction and Interpretation	Estelle M. Hurll	_J
+19946	Villa Elsa A Story of German Family Life	Stuart Oliver Henry	0@
+19991	The Fox Jumps Over the Parson's Gate	Randolph Caldecott	958
+20115	A Short History of the 6th Division: Aug. 1914-March 1919	Thomas Owen, Sir Marden	ZX\
+20347	The Moving Picture Girls Snowbound Or, The Proof on the Film	Laura Lee Hope	93
+20354	Jack of Both Sides: The Story of a School War	Florence Coombe	980
+20515	The Eagle of the Empire: A Story of Waterloo	Cyrus Townsend Brady	73
+21064	A Middy in Command: A Tale of the Slave Squadron	Harry Collingwood	730>
+21225	Scientific American Supplement, No. 1157, March 5, 1898	Various	E
+21955	The Secret Wireless; Or, The Spy Hunt of the Camp Brady Patrol	Lewis E. Theiss	930
+22331	The Chocolate Soldier Or, Heroism—The Lost Chord of Christianity	C. T. Studd	H
+23282	Notes and Queries, Number 74, March 29, 1851 A Medium of Inter-communication for Literary Men, Artists, Antiquaries, Genealogists, etc.	Various	E
+24520	Harbor Tales Down North With an Appreciation by Wilfred T. Grenfell, M.D.	Norman Duncan	13
+25653	Conflict of Northern and Southern Theories of Man and Society Great Speech, Delivered in New York City	Henry Ward Beecher	DYGM
+28052	John Brown: A Retrospect Read before The Worcester Society of Antiquity, Dec. 2, 1884.	Alfred S. Roe	CYX]
+28139	The Nursery, November 1877, Vol. XXII. No. 5 A Monthly Magazine for Youngest Readers	Various	19;
+29058	A New Orchard And Garden or, The best way for planting, grafting, and to make any ground good, for a rich Orchard: Particularly in the...	William Lawson, Simon Harward	WTP
+29245	A Breath of Prairie and other stories	Will Lillibridge	1=
+33120	The forward pass in football	Elmer Berry	TS
+35611	The Great Return	Arthur Machen	0:>
+35952	The Sun Dance of the Blackfoot Indians	Clark Wissler	H
+37893	Oxford and Her Colleges: A View from the Radcliffe Library	Goldwin Smith	ZL
+37916	The Star People	Gaylord Johnson	9
+38071	The Guards Came Through, and Other Poems	Arthur Conan Doyle	;>\
+38647	The Honour of the Clintons	Archibald Marshall	0>
+38982	Dictatorship vs. Democracy (Terrorism and Communism): a reply to Karl Kantsky	Leon Trotsky	XGM
+39645	High life in New York	Ann S. Stephens	80=
+40454	Frivolities, Especially Addressed to Those Who Are Tired of Being Serious	Richard Marsh	18>
+40831	The Wiles of the Wicked	William Le Queux	60>
+40910	Notes and Queries, Vol. V, Number 125, March 20, 1852 A Medium of Inter-communication for Literary Men, Artists, Antiquaries,...	Various	B_E
+43542	Beginners Luck	Emily Hahn	0=
+43729	The Lost Pibroch, and other Sheiling Stories	Neil Munro	1:K
+46215	The Battles in Flanders, from Ypres to Neuve Chapelle	Edmund Dane	[X\
+46637	The Pastor's Fire-side Vol. 3 (of 4)	Jane Porter	70
+48524	Motor Matt's Queer Find; or, The Secret of the Iron Chest	Stanley R. Matthews	30
+48916	Outings at Odd Times	Charles C. Abbott	DP
 49033	A Draught of the Blue, together with An Essence of the Dusk	F. W. Bain	;5:
 50014	The Trail of the Green Doll A Judy Bolton Mystery	Margaret Sutton	960=
 50082	Talks on Teaching Literature	Arlo Bates	
@@ -88,6 +134,7 @@
 33974	Candy-Making Revolutionized: Confectionery from Vegetables	Mary Elizabeth Hall	QT
 35567	A Course of Lectures on the Principles of Domestic Economy and Cookery	Juliet Corson	QT
 36402	On Union with God	Magnus, Saint Albertus	H
+37356	Sex-Love, and Its Place in a Free Society	Edward Carpenter	G`
 38093	The Christian Religion: An Enquiry	Robert Green Ingersoll	GH
 39114	Doesticks: What He Says	Q. K. Philander Doesticks	8=
 39262	Bert Wilson, Wireless Operator	J. W. Duffield	30
@@ -1236,6 +1283,7 @@
 67608	Betty Alden: The first-born daughter of the Pilgrims	Jane G. Austin	7=
 67851	The Jews in Great Britain Being a Series of Six Lectures, Delivered in the Liverpool Collegiate Institution, on the Antiquities of the...	Moses Margoliouth	Z]
 69213	The 13th juror	Leslie Waltham	40
+69939	Essays in medical sociology, Volume 1 (of 2)	Elizabeth Blackwell	RIO`
 69992	The botanist's repository for new and rare plants; vol. 01 & 02 [of 10]	Henry Cranke Andrews	P
 70165	Elizabeth Hooton	Emily Manners	CZX]
 70204	Confederate wizards of the saddle	Bennett H. Young	Y\
@@ -2394,6 +2442,7 @@
 29921	Storyology: Essays in Folk-Lore, Sea-Lore, and Plant-Lore	Benjamin Taylor	:D
 30677	Birds, Illustrated by Color Photography, Vol. 2, No. 5 November 1897	Various	P
 30830	Weeds by the Wall: Verses	Madison Julius Cawein	;
+31671	Plain Talks on Avoided Subjects	Henry N. Guernsey	R`
 32425	Maurice Tiernay, Soldier of Fortune	Charles Lever	73?
 33151	The Expositor's Bible: The Gospel of St. John, Vol. I	Marcus Dods	H
 33909	The School by the Sea	Angela Brazil	90>
@@ -3949,52 +3998,3 @@
 52891	Motor Matt's Make Up; or, Playing a New Rôle	Stanley R. Matthews	30
 54270	The Human Boy	Eden Phillpotts	90>
 54299	U.S. Copyright Renewals: Artwork 1960-1964 Catalog of Copyright Entries	Library of Congress. Copyright Office	YJ
-54310	Kitty Alone: A Story of Three Fires (vol. 1 of 3)	S. Baring-Gould	0>
-55244	The Prophet's Mantle	E. Nesbit, Hubert Bland	0A>
-55494	John Chambers, Servant of Christ and Master of Hearts, and His Ministry in Philadelphia	William Elliot Griffis	CYH
-55783	Tracked by a Tattoo: A Mystery	Fergus Hume	60>
-56465	An Act in a Backwater	E. F. Benson	80>
-58163	Index of the Project Gutenberg Works of Henry Rider Haggard	H. Rider Haggard	
-58293	The Leatherworker in Eighteenth-Century Williamsburg Being an Account of the Nature of Leather, & of the Crafts Commonly Engaged in the...	Thomas K. Ford	Y
-59831	The Lay of the Nibelung Men	Arthur S. Way	;:@
-60617	The Rise and Fall of Prohibition The Human Side of What the Eighteenth Amendment and the Volstead Act Have Done to the United States	Charles Hanson Towne	YX
-62441	Sharp Eyes, the Silver Fox: His Many Adventures	Richard Barnum	93
-62912	The Four Seasons	Carl Ewald	;:
-62965	Eugenie, Empress of the French	Clara Tschudi	C[^
-62982	Peter Parley's Wonders of the Earth, Sea, and Sky	Samuel G. Goodrich	9P
-64050	John Cheap, the Chapman's Library. Vol. 2: Religious and Scriptural The Scottish Chap Literature of Last Century, Classified	Dougal Graham	CZ]H
-64832	The Steam Fire Engine and the Old-time Fire Bell	Anonymous	YX\
-67369	Hadrian the Seventh	Frederick Rolfe	0>
-68641	The descent of the sun: A cycle of birth	Unknown	4:
-70481	A man made of money	Douglas William Jerrold	80>
-71316	Tarzan and the city of gold	Edgar Rice Burroughs	30
-72015	A trace of memory	Keith Laumer	43
-72600	The trumpeter of Krakow	Eric P. Kelly	79
-74056	Life and works of Alexander Csoma de Körös	Tivadar Duka	C_
-74442	Dragon's teeth	Eça de Queirós	0
-76138	Odd made even	Amy Le Feuvre	0>
-870	The Love of Ulrich Nebendahl	Jerome K. Jerome	50
-1746	New Collected Rhymes	Andrew Lang	;>
-2718	The Chaperon	Henry James	0>
-2972	The Memoirs of Jacques Casanova de Seingalt, 1725-1798. Volume 22: to London	Giacomo Casanova	C[
-3149	Marm Lisa	Kate Douglas Smith Wiggin	0=
-3209	Mr. Honey's Medium Business Dictionary (English-German)	Winfried Honig	
-4172	Diary of Samuel Pepys — Volume 49: January 1666-67	Samuel Pepys	CZ
-4910	The Magic Pudding Being the Adventures of Bunyip Bluegum and His Friends Bill Barnacle & Sam Sawnoff	Norman Lindsay	983
-5624	The Inhumanity of Socialism	Edward F. Adams	DMN
-6117	Success with Small Fruits	Edward Payson Roe	TP
-6295	No Defense, Complete	Gilbert Parker	70
-6672	The Caesars	Thomas De Quincey	U^
-7108	A Trip to Scarborough; and, The Critic	Richard Brinsley Sheridan	8<>
-7361	A Brief History of Panics and Their Periodical Occurrence in the United States	Clément Juglar	YN
-8583	Roughing It, Part 2.	Mark Twain	8F=
-9205	Sights from a Steeple (From "Twice Told Tales")	Nathaniel Hawthorne	1=
-9403	The Life and Works of Friedrich Schiller	Calvin Thomas	C@
-10377	The Evil Guest	Joseph Sheridan Le Fanu	0
-10817	Anne Severn and the Fieldings	May Sinclair	0>
-10864	A Visit to the Monastery of La Trappe in 1817 With Notes Taken During a Tour Through Le Perche, Normandy, Bretagne, Poitou, Anjou, Le...	W. D. Fellowes	F[H
-12785	The Atlantic Monthly, Volume 11, No. 64, February, 1863 A Magazine of Literature, Art, and Politics	Various	D>=Z^E
-12897	The Mirror of Literature, Amusement, and Instruction. Volume 13, No. 357, February 21, 1829	Various	;D2>
-13631	The Atlantic Monthly, Volume 12, No. 71, September, 1863 A Magazine of Literature, Art, and Politics	Various	;D=YHE
-14165	Punch, or the London Charivari, Volume 101, December 12, 1891	Various	;68D>
-14655	Big People and Little People of Other Lands	Edward R. Shaw	9

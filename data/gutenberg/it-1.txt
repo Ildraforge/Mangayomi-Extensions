@@ -1,4 +1,4 @@
-#1	1108	2026-12-28
+#1	1111	2026-12-28
 61885	Ricordi d'infanzia e di scuola seguìti da Bambole e marionette, Gente minima, Piccoli studenti, Adolescenti, Due di spade e due di cuori	Edmondo De Amicis	C
 1012	La Divina Commedia di Dante	Dante Alighieri	;2
 44549	Il libro di Sidrach: testo inedito del secolo XIV pubblicato da Adolfo Bartoli	Sidrac	:VGH
@@ -56,6 +56,7 @@
 59047	La scienza in cucina e l'arte di mangiar bene Manuale pratico per le famiglie	Pellegrino Artusi	Q
 37719	La vita in Palermo cento e più anni fa, Volume 1	Giuseppe Pitrè	_[X
 46898	La novellaja fiorentina Fiabe e novelline stenografate in Firenze dal dettato popolare	Vittorio Imbriani	1:
+37776	Sodoma e Gomorra: Cronistoria del Libertinaggio attraverso i secoli ed il mondo	Docteur Jaf	_`
 46599	Le lettere di Michelangelo Buonarroti	Michelangelo Buonarroti	CDJ
 69981	Storia degli Italiani, vol. 08 (di 15)	Cesare Cantù	[V^
 22642	L'Innocente	Gabriele D'Annunzio	0
@@ -188,6 +189,7 @@
 45218	Storia della decadenza e rovina dell'impero romano, volume 04	Edward Gibbon	U]
 42505	Fausto Bragia, e altre novelle	Luigi Capuana	10
 42577	Minerva oscura Prolegomeni: la costruzione morale del poema di Dante	Giovanni Pascoli	DG
+48943	L'isola dei baci: Romanzo erotico-sociale	F. T. Marinetti, Bruno Corra	0`
 43217	La cartella N. 4	marchesa Colombi	0
 38637	Il diavolo nell'ampolla	Adolfo Albertazzi	1
 67931	Frammenti letterari e filosofici	da Vinci Leonardo	CDG
@@ -657,6 +659,7 @@
 60336	L'invasore: dramma in tre atti	Annie Vivanti	<
 75660	Uno dei Mille della spedizione garibaldina nel Mezzodì d'Italia	V. Ottolini	70
 76526	La tragedia della pace	Guglielmo Ferrero	D[XM
+16920	Venere ed Imene al tribunale della penitenza: manuale dei confessori	J. B. Bouvier	TGH`
 34734	Sonetti	Cesare Pascarella	;
 74026	Terremoto	Parmenio Bettòli	7
 75712	Un dramma nell'Oceano Pacifico	Emilio Salgari	30

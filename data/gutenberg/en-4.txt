@@ -1,3 +1,38 @@
+53260	Nietzsche: His Life and Works	Anthony M. Ludovici	CG
+54797	The Jesuit Relations and Allied Documents, Vol. 8: Quebec, Hurons, Cape Breton, 1634-1636	Reuben Gold Thwaites	YWX]
+58209	History of the Royal Regiment of Artillery Vol. 2 Compiled from the Original Records	Francis Duncan	Z\
+58444	The Modern Bicycle and Its Accessories	Alex Schwalbach, Julius Wilcox	S
+62191	Hong Kong	Gene Gleason	_Z[X
+73575	The hounds of Tindalos	Frank Belknap Long	14
+75494	The workwoman's guide	Sarah Josepha Buell Hale	T
+3099	The Old Merchant Marine: A Chronicle of American Ships and Sailors	Ralph Delahaye Paine	3YWX
+4167	Diary of Samuel Pepys — Volume 45: August/September 1666	Samuel Pepys	CZW
+9502	The Room in the Dragon Volant	Joseph Sheridan Le Fanu	560>
+15168	Bowser the Hound	Thornton W. Burgess	930
+15662	An Historical Journal of the Transactions at Port Jackson and Norfolk Island	John Hunter	_ZX
+15955	A Short History of Scotland	Andrew Lang	_
+19732	The Eternal City	Hall, Sir Caine	0
+23086	Auction of To-day	Milton C. Work	TS
+23481	The Perfect Gentleman	Ralph Bergengren	8D
+25566	Northern Nut Growers Association Report of the Proceedings at the Fifteenth Annual Meeting New York City, September 3, 4 and 5, 1924	Northern Nut Growers Association	P
+26104	That scholarship boy	Emma Leslie	90>
+27977	Austral English	Edward Ellis Morris	
+28934	The Surrender of Napoleon Being the narrative of the surrender of Buonaparte, and of his residence on board H.M.S. Bellerophon, with a...	Frederick Lewis, Sir Maitland	C[X
+30221	Birds, Illustrated by Color Photography, Vol. 1, No. 1 January, 1897	Various	JP
+33998	The Story of Our Hymns	Ernest Edwin Ryden	]KH
+44231	The Miraculous Medal: Its Origin, History, Circulation, Results	Jean-Marie Aladel	C?]H
+45761	Society, Manners and Politics in the United States Being a Series of Letters on North America	Michel Chevalier	DYM
+47763	The Cornish Coast (South), and the Isles of Scilly	Charles G. Harper	F
+49613	The Collected Works in Verse and Prose of William Butler Yeats, Vol. 6 (of 8) Ideas of Good and Evil	W. B. Yeats	;D>
+50457	The Luzumiyat of Abu'l-Ala Selected from his Luzum ma la Yalzam and Suct us-Zand	Abu al-Ala al-Maarri	;G
+51048	The Geologic Story of Canyonlands National Park	Stanley William Lohman	
+53427	The Girl's Own Paper, Vol. XX, No. 994, January 14, 1899	Various	1;0>
+53810	The Mysterious Basket; or, The Foundling. A Story for Boys and Girls	Anonymous	90
+60996	The Soul of Abraham Lincoln	William E. Barton	CY]
+63358	Memoir of Roger Williams, the Founder of the State of Rhode-Island	James D. Knowles	CY]
+65066	The Life of Rev. David Brainerd, Chiefly Extracted from His Diary	David Brainerd	CYH
+1396	Rienzi, the Last of the Roman Tribunes	Edward Bulwer Lytton, Baron Lytton	70
+1632	A Book of Scoundrels	Charles Whibley	6ZX
 2899	The Agrarian Crusade: A Chronicle of the Farmer in Politics	Solon J. Buck	_YX
 3612	John Bull's Other Island	Bernard Shaw	<>
 10635	Stories from the Italian Poets: with Lives of the Writers, Volume 2	Leigh Hunt	:D
@@ -503,6 +538,7 @@
 8571	Wolfert's Roost, and Miscellanies	Washington Irving	1:D=
 9368	Welsh Fairy Tales	William Elliot Griffis	:
 10811	De La Salle Fifth Reader	Christian Brothers	9;
+13722	Youth and Sex: Dangers and Safeguards for Girls and Boys	Mary Scharlieb, Frederick Arthur Sibly	R`
 17823	The Hudson Three Centuries of History, Romance and Invention	Wallace Bruce	FY
 20860	The Butterfly's Ball and the Grasshopper's Feast	William Roscoe	9;
 23657	That Sweet Little Old Lady	Randall Garrett, Laurence M. Janifer	468=
@@ -1501,6 +1537,7 @@
 51078	Venoms: Venomous Animals and Antivenomous Serum-therapeutics	A. Calmette	R
 53366	The Book of Fair Women	E. O. Hoppé, Richard King	DJ
 54261	The Harvest of a Quiet Eye: Leisure Thoughts for Busy Lives	John Richard Vernon	DH
+54713	A Treatise on the Diseases Produced By Onanism, Masturbation, Self-Pollution, and Other Excesses.	L. Deslandes	R`
 55676	Told by Uncle Remus: New Stories of the Old Plantation	Joel Chandler Harris	18:=
 56270	The Story of Noah's Ark	E. Boyd Smith	9:H
 56398	Practical Training for Running, Walking, Rowing, Wrestling, Boxing, Jumping, and All Kinds of Athletic Feats Together with tables of...	Ed. James	TS
@@ -1994,6 +2031,7 @@
 7762	Wanderers	Knut Hamsun	0
 12187	The Mystery of 31 New Inn	R. Austin Freeman	60>
 15171	Journals of Travels in Assam, Burma, Bhootan, Afghanistan and the Neighbouring Countries	William Griffith	FP
+15858	The Social Emergency: Studies in Sex Hygiene and Morals	William Trufant Foster, Charles William Eliot	DR`
 17463	Great Violinists and Pianists	George T. Ferris	C_K
 17508	Certain Personal Matters	H. G. Wells	8D>
 17766	With Wolfe in Canada: The Winning of a Continent	G. A. Henty	73
@@ -2026,6 +2064,7 @@
 66308	Guide to Rocks and Minerals of Illinois	Illinois State Geological Survey	T
 68706	Modern house-plans for everybody For village and country residences costing from two hundred and fifty dollars to eight thousand dollars	S. B. Reed	LT
 71074	The legend of Perseus, Volume 1 (of 3)	Edwin Sidney Hartland	:
+71898	Sexual ethics	Auguste Forel	RIG`
 72704	The great Persian War and its preliminaries	G. B. Grundy	U\
 74349	Give the man room	Robert J. Casey, Mary Montgomery Borglum	C=J
 1361	Tom Swift and His Giant Cannon; Or, The Longest Shots on Record	Victor Appleton	930
@@ -2482,6 +2521,7 @@
 21346	The Sot-weed Factor: or, A Voyage to Maryland. A Satyr. In which is Describ'd The Laws, Government, Courts and Constitutions of the...	Ebenezer Cooke	;8F>Y
 25952	The Celtic Magazine, Vol. 1, No. 1, November 1875 A Monthly Periodical Devoted to the Literature, History, Antiquities, Folk Lore,...	Various	:_E
 26040	Log-book of Timothy Boardman Kept on Board the Privateer Oliver Cromwell, During a Cruise from New London, Ct., to Charleston, S. C.,...	Timothy Boardman	CYX\
+28812	Every Girl's Book	George Frank Butler	9`
 29741	Graham's Magazine Vol XXXIII No. 1 July 1848	Various	1;D=
 29751	Melomaniacs	James Huneker	0K
 31479	Celebrated Women Travellers of the Nineteenth Century	W. H. Davenport Adams	CFX
@@ -2766,6 +2806,7 @@
 53562	Underground Treasures: How and Where to Find Them A Key for the Ready Determination of All the Useful Minerals Within the United States	James Orton	T
 54775	Circus Life and Circus Celebrities	Thomas Frost	CZJ
 56321	A Tour Through South America	A. S. Forrest	3F_
+57331	Sexual Neuroses	J. T. Kent	RI`
 66914	Hildreth's "Japan as It Was and Is": A Handbook of Old Japan, Volume 2 (of 2)	Richard Hildreth	F_
 71167	Through the gates of the silver key	H. P. Lovecraft, E. Hoffmann Price	4=
 71719	The works of Alexander Hamilton (vol. 1 of 7)	Alexander Hamilton	CDYX
@@ -3957,44 +3998,3 @@
 75324	The early history of the Hebrews	A. H. Sayce	U]
 687	A Personal Record	Joseph Conrad	C>
 2163	The Bridge-Builders	Rudyard Kipling	1>
-3638	The Devil's Disciple	Bernard Shaw	<>Y
-3803	File No. 113	Emile Gaboriau	60?
-3819	The Euahlayi Tribe: A Study of Aboriginal Life in Australia	K. Langloh Parker	:
-3827	The Days Before Yesterday	Frederic, Lord Hamilton	CZ
-5127	Shakespeare, Bacon, and the Great Unknown	Andrew Lang	>_
-5791	Mrs. Peter Rabbit	Thornton W. Burgess	930
-10085	Moorish Literature Comprising Romantic Ballads, Tales of the Berbers, Stories of the Kabyles, Folk-Lore, and National Traditions	René Basset	;:
-11274	The Anti-Slavery Examiner, Part 4 of 4	American Anti-Slavery Society	Y]GM
-11850	U.S. Copyright Renewals, 1974 July - December	Library of Congress. Copyright Office	
-12347	The Morgesons: A Novel	Elizabeth Stoddard	0=
-13626	The forty-five guardsmen	Alexandre Dumas, Auguste Maquet	70?
-15576	A System of Instruction in the Practical Use of the Blowpipe Being A Graduated Course Of Analysis For The Use Of Students And All Those...	Anonymous	T
-15921	The Haskalah Movement in Russia	Jacob S. Raisin	[X]
-18734	The Wit and Humor of America, Volume III. (of X.)	Marshall P. Wilder	18=
-19557	Musical Portraits : Interpretations of Twenty Modern Composers	Paul Rosenfeld	JK
-20877	Mother West Wind's Children	Thornton W. Burgess	9
-22157	Lectures on Stellar Statistics	C. V. L. Charlier	
-23033	Classic French Course in English	William Cleaver Wilkinson	2?
-26337	The Great Events by Famous Historians, Volume 09	Rossiter Johnson, Charles F. Horne	[X]
-27632	Transactions of the American Society of Civil Engineers, vol. LXXII, June, 1911 Water Purification Plant, Washington, D. C. Results of...	American Society of Civil Engineers, E. D. Hardy	
-29912	The Social Principles of Jesus	Walter Rauschenbusch	GHO
-30109	The Russian Garland, Being Russian Folk Tales	Robert Reynolds Steele, J. R. de Rosciszewski	9:A
-30590	The Greville Memoirs, Part 1 (of 3), Volume 2 (of 3) A Journal of the Reigns of King George IV and King William IV	Charles Greville	CZ^
-32860	Encyclopaedia Britannica, 11th Edition, "Edwardes, Sir Herbert Benjamin" to "Ehrenbreitstein" Volume 9, Slice 1	Various	
-34588	Some of Æsop's Fables with Modern Instances	Aesop	9:
-36008	The Blue Rose Fairy Book	Maurice Baring	9:
-39238	The homesteader	Oscar Micheaux	70=
-39944	Caper-Sauce: A Volume of Chit-Chat about Men, Women, and Things.	Fanny Fern	8D
-41009	A Rose of Yesterday	F. Marion Crawford	0
-41071	A Son of Perdition: An Occult Romance	Fergus Hume	450>
-41098	The Vinland Champions	Ottilie A. Liljencrantz	73
-41528	Memoirs of a Veteran Who Served as a Private in the 60's in the War Between the States Personal Incidents, Experiences and Observations	I. Hermann	CY\
-41540	Mga Paquigpulong sa Iningles ug Binisaya	Gregorio de Santiago Vela	
-42483	At home with the Patagonians	George C. Musters	3F
-42547	The Art and Practice of Silver Printing	H. P. Robinson, William de Wiveleslie, Sir Abney	JT
-43103	"The System," As Uncovered by the San Francisco Graft Prosecution	Franklin Hichborn	YXM
-43719	Life's Basis and Life's Ideal: The Fundamentals of a New Philosophy of Life	Rudolf Eucken	G
-44102	School Credit for Home Work	L. R. Alderman	
-44186	Trees Every Child Should Know: Easy Tree Studies for All Seasons of the Year	Julia Ellen Rogers	9P
-45125	The Story of Slavery	Booker T. Washington	CY
-45136	He Comes Up Smiling	Charles Sherman	80=

@@ -1,4 +1,4 @@
-#1	3683	2026-12-28
+#1	3684	2026-12-28
 78071	Kaksi morsianta	Kaarlo Hemmo	
 78058	Lintukoto	Joel Lehtonen	
 78007	Vanhaa viinaa uudessa leilissä	Tatu Valkonen	
@@ -335,6 +335,7 @@
 54745	Kuningas Salomon kaivokset	H. Rider Haggard	302
 55615	Murtoviivoja: Novelleja	L. Onerva	1
 47410	Tom Sawyer salapoliisina Huck Finnin kertomus	Mark Twain	930=
+47482	Puhtauden ihanne	Arvid Järnefelt	IGH`
 52004	Saaren orvon seikkailut	Frederick Marryat	30
 52705	Outo intohimo: Kertomus Ludvig XIV:n ajalta	E. T. A. Hoffmann	70
 53365	Nälkä	Knut Hamsun	0

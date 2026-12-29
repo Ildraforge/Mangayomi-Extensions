@@ -1,3 +1,48 @@
+6260	Donovan Pasha, and Some People of Egypt — Complete	Gilbert Parker	0>
+7982	A Traveller in Little Things	W. H. Hudson	DFP
+8417	What Led to the Discovery of the Source of the Nile	John Hanning Speke	3FX
+8666	Security in Your Old Age To Employees of Industrial and Business Establishments, Factories, Shops, Mines, Mills, Stores, Offices and...	United States. Social Security Board	Y
+8790	The Divine Comedy by Dante, Illustrated, Purgatory, Volume 1	Dante Alighieri	;2
+10747	Chantecler: Play in Four Acts	Edmond Rostand	<?
+10918	The Log of a Noncombatant	Horace Green	CX\
+11319	The Fairy Godmothers and Other Tales	Alfred, Mrs. Gatty	19:
+11906	Four-Dimensional Vistas	Claude Fayette Bragdon	G
+13206	A Short History of Monks and Monasteries	Alfred Wesley Wishart	]
+13232	Stories of California	Ella M. Sexton	9Y
+14748	For the Faith: A Story of the Young Pioneers of Reformation in Oxford	Evelyn Everett-Green	75>W]
+16587	Historic Tales: The Romance of Reality. Vol. 05 (of 15), German	Charles Morris	_[U
+17172	The Ethics of George Eliot's Works	John Crombie Brown	D
+19064	The Triumph of John Kars: A Story of the Yukon	Ridgwell Cullum	30
+19276	High Endeavours: Messages to Alaska	Effendi Shoghi	DH
+19765	Vikings of the Pacific The Adventures of the Explorers who Came from the West, Eastward	Agnes C. Laut	3F_
+21301	Bunyip Land: A Story of Adventure in New Guinea	George Manville Fenn	930
+21467	The Log House by the Lake: A Tale of Canada	William Henry Giles Kingston	30
+22302	The Western United States: A Geographical Reader	Harold W. Fairbanks	F
+22363	The country of the Neutrals	James H. Coyne	YW
+22406	The Little People of the Snow	William Cullen Bryant	9;:=
+24256	Parochial and Plain Sermons, Vol. VII (of 8)	John Henry Newman	H
+24265	Punch, or the London Charivari, Vol. 146, February 4, 1914	Various	8>
+24384	365 Luncheon Dishes: A Luncheon Dish for Every Day in the Year	Anonymous	Q
+24554	Down South; or, Yacht Adventure in Florida	Oliver Optic	930=
+24600	Is Slavery Sanctioned by the Bible?	Isaac Allen	YGH
+25419	Polly and Eleanor	Lillian Elizabeth Roy	30=
+25991	Frank of Freedom Hill	Samuel A. Derieux	0=
+26637	The Mystery of the Green Ray	William Le Queux	60>
+27099	Reminiscences of Queensland, 1862-1869	William Henry Corfield	C_
+27422	Through the Malay Archipelago	Emily Richings	F
+28273	The Cruise of the Betsey or, A Summer Ramble Among the Fossiliferous Deposits of the Hebrides. With Rambles of a Geologist or, Ten...	Hugh Miller	F
+28653	The Best of the World's Classics, Restricted to Prose, Vol. IX (of X) - America - I	Henry Cabot Lodge, Francis W. Halsey	2=
+29151	Telepathy, Genuine and Fraudulent	W. W. Baggally	I
+29311	Irish Fairy Tales	Edmund Leamy	1:
+30258	The Fighting Governor: A Chronicle of Frontenac	Charles W. Colby	CYX\
+31288	The Conscript: A Story of the French war of 1813	Erckmann-Chatrian	7?
+31367	The Training of a Forester	Gifford Pinchot	TP
+31663	The Six Fingers of Time	R. A. Lafferty	40
+32172	Children's Stories in American Literature, 1660-1860	Henrietta Christian Wright	B9Y
+32910	With Wolseley to Kumasi: A Tale of the First Ashanti War	F. S. Brereton	73
+34051	History of the Intellectual Development of Europe, Volume II (of 2) Revised Edition	John William Draper	[V]
+35000	The Mad Lover, a Tragi-Comedy The Works of Francis Beaumont and John Fletcher (3 of 10)	Francis Beaumont, John Fletcher	<2>
+35678	France	Gordon Home	_[
 37481	The Tangled Skein	Emmuska Orczy, Baroness Orczy	70>
 37483	Sequoia [California] National Park	United States. Department of the Interior	FYP
 37800	Girl Scouts at Dandelion Camp	Lillian Elizabeth Roy	930
@@ -1335,6 +1380,7 @@
 62913	History of the Reformation in Europe in the Time of Calvin, Vol. 8 (of 8)	J. H. Merle d'Aubigné	[X]
 63104	Amid the High Hills	Hugh, Sir Fraser	3SP
 65538	The 13th Immortal	Robert Silverberg	40
+66565	Child Life and Sex Hygiene: A Remarkable Message	Otterbein Oscar Smith	RI`
 68177	Among unknown Eskimo An account of twelve years intimate relations with the primitive Eskimo of ice-bound Baffin Land, with a...	Julian W. Bilby	F
 68282	Butchering and curing meats in China	Carl Oscar Levine	QT
 69201	Spiritual vampirism: The history of Etherial Softdown, and her friends of the "New Light"	Charles W. Webber	0
@@ -3952,49 +3998,3 @@
 9972	The Dramatic Works of Gerhart Hauptmann, Volume II	Gerhart Hauptmann	<@
 11637	The Mirror of Literature, Amusement, and Instruction. Volume 20, No. 558, July 21, 1832	Various	;DXL
 11676	The Balkan Wars: 1912-1913 Third Edition	Jacob Gould Schurman	_[X\
-12141	The Spanish Curate: A Comedy	John Fletcher, Francis Beaumont	<>
-12930	Publications of the Scottish History Society, Volume 36 Journals of Sir John Lauder Lord Fountainhall with His Observations on Public...	John Lauder, Lord Fountainhall	CFZW
-13148	Peter Simple; and, The Three Cutters, Vol. 1-2	Frederick Marryat	830>
-13543	People You Know	George Ade	18=
-14909	Elsie's New Relations What They Did and How They Fared at Ion; A Sequel to Grandmother Elsie	Martha Finley	90=
-15034	Stories for the Young; Or, Cheap Repository Tracts Entertaining, Moral, and Religious. Vol. VI.	Hannah More	19>H
-15223	Doctor Claudius, A True Story	F. Marion Crawford	0
-16347	Miscellanea	Juliana Horatia Ewing	19>
-17215	Rembrandt	Mortimer Menpes	CJ
-17776	Transactions of the American Society of Civil Engineers, vol. LXX, Dec. 1910 Tests of Creosoted Timber, Paper No. 1168	W. B. Gregory	
-19602	Rembrandt A Collection of Fifteen Pictures and a Portrait of the Painter with Introduction and Interpretation	Estelle M. Hurll	_J
-19946	Villa Elsa A Story of German Family Life	Stuart Oliver Henry	0@
-19991	The Fox Jumps Over the Parson's Gate	Randolph Caldecott	958
-20115	A Short History of the 6th Division: Aug. 1914-March 1919	Thomas Owen, Sir Marden	ZX\
-20347	The Moving Picture Girls Snowbound Or, The Proof on the Film	Laura Lee Hope	93
-20354	Jack of Both Sides: The Story of a School War	Florence Coombe	980
-20515	The Eagle of the Empire: A Story of Waterloo	Cyrus Townsend Brady	73
-21064	A Middy in Command: A Tale of the Slave Squadron	Harry Collingwood	730>
-21225	Scientific American Supplement, No. 1157, March 5, 1898	Various	E
-21955	The Secret Wireless; Or, The Spy Hunt of the Camp Brady Patrol	Lewis E. Theiss	930
-22331	The Chocolate Soldier Or, Heroism—The Lost Chord of Christianity	C. T. Studd	H
-23282	Notes and Queries, Number 74, March 29, 1851 A Medium of Inter-communication for Literary Men, Artists, Antiquaries, Genealogists, etc.	Various	E
-24520	Harbor Tales Down North With an Appreciation by Wilfred T. Grenfell, M.D.	Norman Duncan	13
-25653	Conflict of Northern and Southern Theories of Man and Society Great Speech, Delivered in New York City	Henry Ward Beecher	DYGM
-28052	John Brown: A Retrospect Read before The Worcester Society of Antiquity, Dec. 2, 1884.	Alfred S. Roe	CYX]
-28139	The Nursery, November 1877, Vol. XXII. No. 5 A Monthly Magazine for Youngest Readers	Various	19;
-29058	A New Orchard And Garden or, The best way for planting, grafting, and to make any ground good, for a rich Orchard: Particularly in the...	William Lawson, Simon Harward	WTP
-29245	A Breath of Prairie and other stories	Will Lillibridge	1=
-33120	The forward pass in football	Elmer Berry	TS
-35611	The Great Return	Arthur Machen	0:>
-35952	The Sun Dance of the Blackfoot Indians	Clark Wissler	H
-37893	Oxford and Her Colleges: A View from the Radcliffe Library	Goldwin Smith	ZL
-37916	The Star People	Gaylord Johnson	9
-38071	The Guards Came Through, and Other Poems	Arthur Conan Doyle	;>\
-38647	The Honour of the Clintons	Archibald Marshall	0>
-38982	Dictatorship vs. Democracy (Terrorism and Communism): a reply to Karl Kantsky	Leon Trotsky	XGM
-39645	High life in New York	Ann S. Stephens	80=
-40454	Frivolities, Especially Addressed to Those Who Are Tired of Being Serious	Richard Marsh	18>
-40831	The Wiles of the Wicked	William Le Queux	60>
-40910	Notes and Queries, Vol. V, Number 125, March 20, 1852 A Medium of Inter-communication for Literary Men, Artists, Antiquaries,...	Various	B_E
-43542	Beginners Luck	Emily Hahn	0=
-43729	The Lost Pibroch, and other Sheiling Stories	Neil Munro	1:K
-46215	The Battles in Flanders, from Ypres to Neuve Chapelle	Edmund Dane	[X\
-46637	The Pastor's Fire-side Vol. 3 (of 4)	Jane Porter	70
-48524	Motor Matt's Queer Find; or, The Secret of the Iron Chest	Stanley R. Matthews	30
-48916	Outings at Odd Times	Charles C. Abbott	DP

@@ -1,3 +1,34 @@
+22771	Cattle and Their Diseases Embracing Their History and Breeds, Crossing and Breeding, and Feeding and Management; with the Diseases to...	Robert Jennings	R
+23727	The Lost Girl	D. H. Lawrence	0>
+29888	The Hunting of the Snark: An Agony, in Eight Fits	Lewis Carroll	;83>
+34520	Bible Readings for the Home Circle		H
+37876	Teutonic Mythology: Gods and Goddesses of the Northland, Vol. 1	Viktor Rydberg	:
+42880	Philosophy and the Social Problem	Will Durant	DGO
+42890	The Paris Sketch Book of Mr. M. A. Titmarsh; and the Irish Sketch Book	William Makepeace Thackeray	8DF>
+43352	A History of English Versification	J. Schipper	;
+44900	The Life of Sir John Falstaff	Robert B. Brough	80>
+45968	The art of the book	Charles Holme, August Brunius	J
+71805	Woman	Anthony M. Ludovici	G
+441	New Poems, and Variant Readings	Robert Louis Stevenson	;>
+1439	Dreams	Olive Schreiner	;>
+2744	Mary Stuart Celebrated Crimes	Alexandre Dumas	7?
+8688	The Eleven Comedies, Volume 1	Aristophanes	8<2
+16900	The First Book of Farming	C. L. Goodrich	T
+19400	History Of Egypt, Chaldæa, Syria, Babylonia, and Assyria, Volume 1 (of 12)	G. Maspero	U
+20982	Memoirs of the Courts and Cabinets of George the Third From the Original Family Documents, Volume 1	Richard Plantagenet Temple Nugent Brydges Chandos Grenville, Duke of Buckingham and Chandos	ZX^
+22186	For the Liberty of Texas	Edward Stratemeyer	730=
+24842	The Defence of Duffer's Drift	E. D. Swinton	<\
+32308	Library of the World's Best Literature, Ancient and Modern — Volume 12	Charles Dudley Warner, Hamilton Wright Mabie	2
+39581	Life of Frederick Courtenay Selous, D.S.O., Capt. 25th Royal Fusiliers	John Guille Millais	C3>
+46451	Nasby in Exile or, Six Months of Travel in England, Ireland, Scotland, France, Germany, Switzerland and Belgium, with many things not of...	David Ross Locke	8F=
+46954	The Story of Siena and San Gimignano	Edmund G. Gardner	F[V
+47757	A Manual of Philippine Birds	Richard C. McGregor	P
+50008	The Kacháris	Sidney Endle	
+52168	Godey's Lady's Book, Vol. 48, February, 1854	Various	>E
+61428	With Lawrence in Arabia	Lowell Thomas	C_[X\
+79013	Spring fire	Vin Packer	
+680	The Golden Threshold	Sarojini Naidu	;
+1599	Cinderella; Or, The Little Glass Slipper, and Other Stories	Anonymous	9:
 16331	New York Times Current History: The European War from the Beginning to March 1915, Vol 1, No. 2 Who Began the War, and Why?	Various	[X\
 16847	Hinduism and Buddhism, An Historical Sketch, Vol. 3	Charles Eliot	_]
 22546	The reign of Mary Tudor	James Anthony Froude	ZX]^
@@ -1798,6 +1829,7 @@
 6796	The Poems of Schiller — Third period	Friedrich Schiller	;@
 11672	A Short History of Women's Rights From the Days of Augustus to the Present Time. with Special Reference to England and the United...	Eugene A. Hecker	_
 13097	Lives of the Most Remarkable Criminals Who have been Condemned and Executed for Murder, the Highway, Housebreaking, Street Robberies,...	Arthur Lawrence Hayward	6ZW
+13161	Sane Sex Life and Sane Sex Living Some Things That All Sane People Ought to Know About Sex Nature and Sex Functioning; Its Place in the...	H. W. Long	TR`
 37858	Leaves in the Wind	A. G. Gardiner	D
 41159	The Red Battle Flyer	Manfred, Freiherr von Richthofen	CX\
 43816	Incredible Adventures	Algernon Blackwood	14>
@@ -3085,6 +3117,7 @@
 41613	The Strand Magazine, Vol. 01, January 1891 An Illustrated Monthly	Various	1D>
 41779	The Human Boy and the War	Eden Phillpotts	0>\
 42344	My Airships; The Story of My Life	Alberto Santos-Dumont	C
+43757	Seductio Ad Absurdum The Principles & Practices of Seduction, A Beginner's Handbook	Emily Hahn	T`
 44665	Things a Boy Should Know About Electricity Second Edition	Thomas M. St. John	9T
 44766	Needlecraft	Effie Archer Archer	9T
 46329	The Swamp Doctor's Adventures in The South-West Containing the Whole of The Louisiana Swamp Doctor; Streaks of Squatter Life; and...	John S. Robb	83=
@@ -3155,6 +3188,7 @@
 56688	Handbook of Railroad Construction; For the use of American engineers. Containing the necessary rules, tables, and formulæ for the...	George L. Vose	T
 59156	Supplemental Nights to the Book of the Thousand and One Nights — Volume 1 (of 6)	Richard Francis, Sir Burton	3:
 64701	The Romance of the Forest, interspersed with some pieces of poetry.	Ann Ward Radcliffe	7560>
+67969	Phallic Worship A description of the mysteries of the sex worship of the ancients, with the history of the masculine cross. An account...	Hargrave Jennings	UH`
 72074	Pragmatism and idealism	William Caldwell	G
 75077	The structure of the English sentence	Lillian Kimball Stewart	
 75266	Trial of the major war criminals before the International Military Tribunal, Nuremburg, 14 November 1945-1 October 1946, volume 18	Various	X\
@@ -3951,6 +3985,7 @@
 13656	A Series of Lessons in Raja Yoga	William Walker Atkinson	GH
 13675	Goody Two-Shoes A Facsimile Reproduction of the Edition of 1766	Anonymous	79
 14415	From John O'Groats to Land's End Or, 1372 miles on foot; A book of days and chronicle of adventures by two pedestrians on tour	John Anderton Naylor, Robert Anderton Naylor	3F
+18370	Manhood Perfectly Restored Prof. Jean Civiale's Soluble Urethral Crayons as a Quick, Painless, and Certain Cure for Impotence, Etc.	Civiale Remedial Agency	R`
 28633	Paul Jones	Hutchins Hapgood	CY\
 28983	How Girls Can Help Their Country	Juliette Gordon Low, Agnes Baden-Powell	9T
 35628	A Philosophical Dictionary, Volume 08	Voltaire	D?G
@@ -3963,38 +3998,3 @@
 50038	The story of Hungary	Ármin Vámbéry	_
 51271	The History of the Highland Clearances Second Edition, Altered and Revised	Alexander Mackenzie	_ZX
 52343	The White Prophet, Volume 2 (of 2)	Hall, Sir Caine	70
-53260	Nietzsche: His Life and Works	Anthony M. Ludovici	CG
-54797	The Jesuit Relations and Allied Documents, Vol. 8: Quebec, Hurons, Cape Breton, 1634-1636	Reuben Gold Thwaites	YWX]
-58209	History of the Royal Regiment of Artillery Vol. 2 Compiled from the Original Records	Francis Duncan	Z\
-58444	The Modern Bicycle and Its Accessories	Alex Schwalbach, Julius Wilcox	S
-62191	Hong Kong	Gene Gleason	_Z[X
-73575	The hounds of Tindalos	Frank Belknap Long	14
-75494	The workwoman's guide	Sarah Josepha Buell Hale	T
-3099	The Old Merchant Marine: A Chronicle of American Ships and Sailors	Ralph Delahaye Paine	3YWX
-4167	Diary of Samuel Pepys — Volume 45: August/September 1666	Samuel Pepys	CZW
-9502	The Room in the Dragon Volant	Joseph Sheridan Le Fanu	560>
-15168	Bowser the Hound	Thornton W. Burgess	930
-15662	An Historical Journal of the Transactions at Port Jackson and Norfolk Island	John Hunter	_ZX
-15955	A Short History of Scotland	Andrew Lang	_
-19732	The Eternal City	Hall, Sir Caine	0
-23086	Auction of To-day	Milton C. Work	TS
-23481	The Perfect Gentleman	Ralph Bergengren	8D
-25566	Northern Nut Growers Association Report of the Proceedings at the Fifteenth Annual Meeting New York City, September 3, 4 and 5, 1924	Northern Nut Growers Association	P
-26104	That scholarship boy	Emma Leslie	90>
-27977	Austral English	Edward Ellis Morris	
-28934	The Surrender of Napoleon Being the narrative of the surrender of Buonaparte, and of his residence on board H.M.S. Bellerophon, with a...	Frederick Lewis, Sir Maitland	C[X
-30221	Birds, Illustrated by Color Photography, Vol. 1, No. 1 January, 1897	Various	JP
-33998	The Story of Our Hymns	Ernest Edwin Ryden	]KH
-44231	The Miraculous Medal: Its Origin, History, Circulation, Results	Jean-Marie Aladel	C?]H
-45761	Society, Manners and Politics in the United States Being a Series of Letters on North America	Michel Chevalier	DYM
-47763	The Cornish Coast (South), and the Isles of Scilly	Charles G. Harper	F
-49613	The Collected Works in Verse and Prose of William Butler Yeats, Vol. 6 (of 8) Ideas of Good and Evil	W. B. Yeats	;D>
-50457	The Luzumiyat of Abu'l-Ala Selected from his Luzum ma la Yalzam and Suct us-Zand	Abu al-Ala al-Maarri	;G
-51048	The Geologic Story of Canyonlands National Park	Stanley William Lohman	
-53427	The Girl's Own Paper, Vol. XX, No. 994, January 14, 1899	Various	1;0>
-53810	The Mysterious Basket; or, The Foundling. A Story for Boys and Girls	Anonymous	90
-60996	The Soul of Abraham Lincoln	William E. Barton	CY]
-63358	Memoir of Roger Williams, the Founder of the State of Rhode-Island	James D. Knowles	CY]
-65066	The Life of Rev. David Brainerd, Chiefly Extracted from His Diary	David Brainerd	CYH
-1396	Rienzi, the Last of the Roman Tribunes	Edward Bulwer Lytton, Baron Lytton	70
-1632	A Book of Scoundrels	Charles Whibley	6ZX

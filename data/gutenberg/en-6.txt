@@ -1,3 +1,46 @@
+40401	Three Little Women's Success: A Story for Girls	Gabrielle E. Jackson	90
+41000	Her Majesty's Minister	William Le Queux	560>
+41008	The Great American Canals (Volume 2, The Erie Canal)	Archer Butler Hulbert	Y
+41398	Generals of the British Army Portraits in Colour with Introductory and Biographical Notes	Francis Dodd	CZX\
+41928	A Collection of Rare and Curious Tracts on Witchcraft and the Second Sight With an Original Essay on Witchcraft	David, of Edinburgh Webster	D_
+42010	The Barrel Mystery	William J. Flynn	60=
+42035	Dooryard Stories	Clara Dillingham Pierson	19
+42255	A Little Fleet	Jack B. Yeats	983
+42364	Faux's Memorable Days in America, 1819-20; and Welby's Visit to North America, 1819-20, part 2 (1820)	W. Faux, Adlard Welby	FY
+43147	A World of Girls: The Story of a School	L. T. Meade	90
+43387	Little Foxes: Stories for Boys and Girls	E. A. Henry	19
+43683	Our Young Aeroplane Scouts in Germany; or, Winning the Iron Cross	Horace Porter	743
+44053	Sermons: Selected from the Papers of the Late Rev. Clement Bailhache	Clement Bailhache	DH
+44637	Brother Billy	Frances Margaret Fox	930
+45535	Mesa Verde [Colorado] National Park	Anonymous	F
+48181	Six Bad Husbands and Six Unhappy Wives	Ella Wheeler Wilcox	0>
+48394	An Account of the Insects Noxious to Agriculture and Plants in New Zealand The Scale Insects (Coccididae)	William Miles Maskell	P
+49572	Observations of a Naturalist in the Pacific Between 1896 and 1899, Volume 1 Vanua Levu, Fiji	H. B. Guppy	FP
+49607	Montezuma Castle National Monument, Arizona (1977)	Albert H. Schroeder, Homer F. Hastings	Y
+50380	Annals, Anecdotes and Legends: A Chronicle of Life Assurance	John Francis	XN
+50598	The Dark Frigate	Charles Boardman Hawes	73
+51797	To the Highest Bidder	Florence Morse Kingsley	0=
+52365	The Sayings of Mrs. Solomon being the confessions of the seven hundredth wife as revealed to Helen Rowland	Helen Rowland	8
+53400	The East India Vade-Mecum, Volume 1 (of 2) or, complete guide to gentlemen intended for the civil, military, or naval service of the...	Thomas Williamson	FZXT
+53698	Life and public services of Martin R. Delany Sub-Assistant Commissioner Bureau Relief of Refugees, Freedmen, and of Abandoned Lands, and...	Frank A. Rollin	CY
+54022	Dorothy Dale in the West	Margaret Penrose	930=
+54060	Beyond the Gates	Elizabeth Stuart Phelps	0=
+54329	Symmes's Theory of Concentric Spheres Demonstrating that the Earth is hollow, habitable within, and widely open about the poles	James McBride, John Cleves Symmes	
+55077	The Yellow Dove	George Gibbs	760>
+55274	The Wind-Jammers	T. Jenkins Hains	30
+55550	A Valiant Ignorance; vol. 3 of 3 A Novel in Three Volumes	Mary Angela Dickens	0>
+56386	The Catholic World, Vol. 23, April, 1876-September, 1876. A Monthly Magazine of General Literature and Science	Various	YXHE
+59176	Selling Things	Orison Swett Marden, Joseph Francis MacGrail	T
+60944	Ralph 124C 41+: A Romance of the Year 2660	Hugo Gernsback	40
+61837	Tarzan and the Ant Men	Edgar Rice Burroughs	430
+70055	Satan's Invisible World Discovered	George Sinclair	:W
+72938	Tarzan, lord of the jungle	Edgar Rice Burroughs	30
+75892	A manual of the book of Psalms	Martin Luther	H
+1215	The Elixir of Life	Honoré de Balzac	14?G
+1903	Everybody's Guide to Money Matters With a description of the various investments chiefly dealt in on the stock exchange, and the mode of...	William, F.S.A., of Exeter Cotton	TN
+2132	The Daughter of an Empress	L. Mühlbach	70A
+2266	King Lear	William Shakespeare	<2>
+4321	Margot Asquith, an Autobiography - Two Volumes in One	Margot Asquith	C
 4777	Strong as Death	Guy de Maupassant	0?
 7506	The Huge Hunter; Or, The Steam Man of the Prairies	Edward Sylvester Ellis	430=
 9881	Clarissa Harlowe; or the history of a young lady — Volume 3	Samuel Richardson	0>
@@ -770,6 +813,7 @@
 24062	A History of the United States	Cecil Chesterton	Y
 24674	Expositions of Holy Scripture Ephesians; Epistles of St. Peter and St. John	Alexander Maclaren	H
 25590	The Silly Jelly-Fish Told in English	Basil Hall Chamberlain	983:
+26837	Love—Marriage—Birth Control Being a Speech delivered at the Church Congress at Birmingham, October, 1921	Bertrand Edward Dawson, Viscount Dawson	DGH`
 26930	Over the top with the 25th: Chronicle of events at Vimy Ridge and Courcellette	R. Lewis	X\
 29214	Dialogues in French and English	William Caxton	F
 30114	The Journal of Submarine Commander von Forstner	Georg-Günther, Freiherr von Forstner	CX\
@@ -1385,6 +1429,7 @@
 65134	The Women Who Make Our Novels	Grant M. Overton	CD=
 66493	The Ancient Volcanoes of Great Britain, Volume 2 (of 2)	Archibald Geikie	
 66844	The Life of the Weevil	Jean-Henri Fabre, Alexander Teixeira de Mattos	P
+69311	Onanism display'd being, I. an enquiry into the true nature of Onan's sin. II. of the modern Onanists. III. of self-pollution, its...	Edmund Curll	RGH`
 70894	The life of Adoniram Judson	Edward Judson	CY]
 71009	The Ainu group at the Saint Louis Exposition	Frederick Starr	F_
 73019	Diseases of cattle, sheep, goats and swine	G. Moussu, Jno. A. W. Dollar	RP
@@ -1941,6 +1986,7 @@
 10942	The Claim Jumpers: A Romance	Stewart Edward White	530=
 11044	The Existence of God	François de Salignac de La Mothe- Fénelon	GH
 15966	A Voyage of Consolation (being in the nature of a sequel to the experiences of 'An American girl in London')	Sara Jeannette Duncan	0=
+16135	Safe Marriage: A Return to Sanity	Ettie Annie Rout	R`
 16479	The Latin & Irish Lives of Ciaran Translations Of Christian Literature. Series V. Lives Of The Celtic Saints	Robert Alexander Stewart Macalister	C:]H
 17104	The Rocket Book	Peter Newell	98
 18544	Narrative of a Mission to Central Africa Performed in the Years 1850-51, Volume 2 Under the Orders and at the Expense of Her Majesty's...	James Richardson	F_X
@@ -3952,49 +3998,3 @@
 42017	Tom Burnaby: A Story of Uganda and the Great Congo Forest	Herbert Strang	73
 42115	The Trail-Hunter: A Tale of the Far West	Gustave Aimard	30
 42222	Double Harness	Anthony Hope	50>
-43079	The Boy Patrol on Guard	Edward Sylvester Ellis	930
-43569	Bobby in Search of a Birthday	Lebbeus Mitchell	90
-43611	The Tables of the Law; & The Adoration of the Magi	W. B. Yeats	:>GH
-43765	The Twin Ventriloquists; or, Nimble Ike and Jack the Juggler A Tale of Strategy and Jugglery	Old Sleuth	830
-44100	Ruth of Boston: A Story of the Massachusetts Bay Colony	James Otis	79=
-44282	The Life and Adventures of Ben Hogan, the Wickedest Man in the World	Ben Hogan	C3Y
-44324	The Flying Death	Samuel Hopkins Adams	560=
-44586	Diplomatic Days	Edith O'Shaughnessy	CD_
-44820	The Evolutionist at Large	Grant Allen	D
-45774	Ralph Denham's Adventures in Burma: A Tale of the Burmese Jungle	G. Norway	30
-46095	Private Journal of Henry Francis Brooke Late Brigadier-General Commanding 2nd Infantry Brigade, Kandahar Field Force, Southern...	Henry Francis Brooke	CX\
-47661	Life of Sir William Wallace of Elderslie, Vol. 1 (of 2)	John D. Carrick	C[V\
-48977	Johann Sebastian Bach	Herbert F. Peyser	CK
-49750	The Golden-Breasted Kootoo, and Other Stories	Laura Elizabeth Howe Richards	19483
-49841	Famous Persons and Places	Nathaniel Parker Willis	F
-50334	Pearl-Fishing; Choice Stories from Dickens' Household Words; Second Series	Charles Dickens	12>
-50360	The Chautauquan, Vol. 03, April 1883	Chautauqua Literary and Scientific Circle, Chautauqua Institution	E
-50567	The Truth About the Congo: The Chicago Tribune Articles	Frederick Starr	_X
-50983	Four Afoot: Being the Adventures of the Big Four on the Highway	Ralph Henry Barbour	830=
-51108	Medley Dialect Recitations, Comprising a Series of the Most Popular Selections in German, French, and Scotch	George M. Baker	8
-52393	Adventures in Wallypug-Land	G. E. Farrow	9830
-52587	Pax mundi	K. P. Arnoldson	[XGM
-53192	A Texas Blue Bonnet	Caroline Emilia Jacobs	90=
-53518	Right Tackle Todd	Ralph Henry Barbour	90=S
-53525	A Handbook of Fish Cookery: How to buy, dress, cook, and eat fish	Lucy H. Yates	QT
-53653	Our Home and Personal Duty	Jane Eayre Fryer	9
-54373	The state of the dead and the destiny of the wicked	Uriah Smith	H
-54418	Mr. Wycherly's Wards	L. Allen Harker	80>
-55948	The Abysmal Brute	Jack London	0=S
-56956	Great Poems of the World War	William Dunseath Eaton	;X
-58810	The Heavens Above: A Popular Handbook of Astronomy	J. A. Gillet, W. J. Rolfe	
-58940	The Wolf Demon; or, The Queen of the Kanawha	Albert W. Aiken	4530=
-60318	Star-land: Being Talks With Young People About the Wonders of the Heavens	Robert S. Ball	9
-60760	The South Country	Edward Thomas	F>P
-67379	A Cyclopædia of Sacred Poetical Quotations Consisting of Choice Passages from the Sacred Poetry of All Ages and Countries, Classified...	H. G. Adams	;H
-67711	Autobiography of an Androgyne	Ralph Werther	C
-68542	Free, and other stories	Theodore Dreiser	1=
-70111	New-England's rarities discovered	John Josselyn	FYP
-71578	Bonnie Scotland and what we owe her	William Elliot Griffis	F_
-71706	Violin tone and violin makers	Hidalgo Moya, Towry Piper	JK
-72479	Hand-book of punctuation	William Johnson Cocker	T
-850	Tom Grogan	Francis Hopkinson Smith	0=
-1733	The Red Cross Girl	Richard Harding Davis	50=
-3264	Dennison Grant: A Novel of To-day	Robert J. C. Stead	30
-3685	Egypt (La Mort de Philae)	Pierre Loti	0?
-3767	The Man Who Kept His Money in a Box	Anthony Trollope	1>

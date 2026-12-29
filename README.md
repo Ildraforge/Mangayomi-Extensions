@@ -16,7 +16,7 @@ Community-maintained JavaScript extensions for [Mangayomi](https://github.com/ko
 | [Marmota Comics](https://marmota.me) | Manga (comics) | Spanish (`es`) | `0.1.0` | Functional |
 | [ReadComicsOnline](https://readcomicsonline.lol) | Manga (comics) | English (`en`) | `0.1.0` | Functional |
 | [JKAnime](https://jkanime.net) | Anime | Spanish (`es`) | `0.3.1` | Working / Tested in-app |
-| [Project Gutenberg](https://www.gutenberg.org) | Novel (books) | Spanish (`es`) by default, plus English and others | `0.1.0` | Experimental |
+| [Project Gutenberg](https://www.gutenberg.org) | Novel (books) | Spanish (`es`) by default, plus English and others | `0.1.1` | Experimental |
 
 All eight extensions are listed in this repository's `index.json`.
 
@@ -34,7 +34,7 @@ All eight extensions are listed in this repository's `index.json`.
 5. Find and install your preferred extension.
 6. Open manga extensions from the manga browsing section anime extensions from the anime browsing section, or novel extensions from the novel browsing section.
 
-**Note:** ManhwaWeb, MangaOni, Marmota Comics, and JKAnime contain adult content. Enable NSFW / 18+ extensions in Mangayomi's settings if you want to use those sources.
+**Note:** ManhwaWeb, MangaOni, Marmota Comics, JKAnime, and Project Gutenberg contain adult content. Enable NSFW / 18+ extensions in Mangayomi's settings if you want to use those sources.
 
 ReadComicsOnline is an English source. Enable English in Mangayomi's extension language settings if it does not appear.
 
@@ -280,9 +280,10 @@ A JavaScript anime extension for Mangayomi that integrates the JKAnime catalog a
 
 ### Project Gutenberg
 
-**Version:** `0.1.0`  
+**Version:** `0.1.1`  
 **Language:** Spanish (`es`) by default; English and other languages through the language filter  
-**Status:** Experimental
+**Status:** Experimental  
+**Content rating:** NSFW / 18+ (a small part of the catalog)
 
 A JavaScript novel extension for reading Project Gutenberg's public-domain books as text.
 
@@ -293,6 +294,11 @@ A JavaScript novel extension for reading Project Gutenberg's public-domain books
 - Filter by language (23 languages plus "others") and genre, and sort by downloads, release, title, or author.
 - Display covers, authors, translators, genres, and summaries.
 - Split each book into chapters by its own headings; books without them are divided into parts.
+
+#### Changelog
+
+- `0.1.1`: Marked as NSFW and added the "Sexualidad y erotismo" genre.
+- `0.1.0`: Initial release.
 
 #### How It Works
 
@@ -307,7 +313,8 @@ Verified with a Node.js test harness against the live mirrors: catalog, search, 
 
 - The catalog opens in Spanish. Text search only covers the language selected in the filter.
 - Browsing English sorted by anything other than downloads, or searching it, downloads its whole list (about 4.5 MB uncompressed).
-- A few books are only published as PDF or other formats and cannot be read. Books in the site's "Sexuality & Erotica" category are not listed.
+- A few books are only published as PDF or other formats and cannot be read.
+- The "Sexuality & Erotica" category is included only in part: titles are reviewed one by one, and those that sexualize minors are left out.
 - Chapter names depend on how each book was digitized. Most illustrations may not be shown by Mangayomi's novel reader.
 
 ## Compatibility
@@ -327,7 +334,7 @@ Verified with a Node.js test harness against the live mirrors: catalog, search, 
 | Marmota Comics | `0.1.0` |
 | ReadComicsOnline | `0.1.0` |
 | JKAnime | `0.3.1` |
-| Project Gutenberg | `0.1.0` |
+| Project Gutenberg | `0.1.1` |
 
 ManhwaWeb and WEBTOON Español have been tested on Mangayomi 0.9.8 for Android.
 

@@ -1,3 +1,52 @@
+54310	Kitty Alone: A Story of Three Fires (vol. 1 of 3)	S. Baring-Gould	0>
+55244	The Prophet's Mantle	E. Nesbit, Hubert Bland	0A>
+55494	John Chambers, Servant of Christ and Master of Hearts, and His Ministry in Philadelphia	William Elliot Griffis	CYH
+55783	Tracked by a Tattoo: A Mystery	Fergus Hume	60>
+56465	An Act in a Backwater	E. F. Benson	80>
+58163	Index of the Project Gutenberg Works of Henry Rider Haggard	H. Rider Haggard	
+58293	The Leatherworker in Eighteenth-Century Williamsburg Being an Account of the Nature of Leather, & of the Crafts Commonly Engaged in the...	Thomas K. Ford	Y
+59831	The Lay of the Nibelung Men	Arthur S. Way	;:@
+60617	The Rise and Fall of Prohibition The Human Side of What the Eighteenth Amendment and the Volstead Act Have Done to the United States	Charles Hanson Towne	YX
+62441	Sharp Eyes, the Silver Fox: His Many Adventures	Richard Barnum	93
+62912	The Four Seasons	Carl Ewald	;:
+62965	Eugenie, Empress of the French	Clara Tschudi	C[^
+62982	Peter Parley's Wonders of the Earth, Sea, and Sky	Samuel G. Goodrich	9P
+64050	John Cheap, the Chapman's Library. Vol. 2: Religious and Scriptural The Scottish Chap Literature of Last Century, Classified	Dougal Graham	CZ]H
+64832	The Steam Fire Engine and the Old-time Fire Bell	Anonymous	YX\
+67369	Hadrian the Seventh	Frederick Rolfe	0>
+68641	The descent of the sun: A cycle of birth	Unknown	4:
+70481	A man made of money	Douglas William Jerrold	80>
+71316	Tarzan and the city of gold	Edgar Rice Burroughs	30
+72015	A trace of memory	Keith Laumer	43
+72600	The trumpeter of Krakow	Eric P. Kelly	79
+74056	Life and works of Alexander Csoma de Körös	Tivadar Duka	C_
+74442	Dragon's teeth	Eça de Queirós	0
+76138	Odd made even	Amy Le Feuvre	0>
+870	The Love of Ulrich Nebendahl	Jerome K. Jerome	50
+1746	New Collected Rhymes	Andrew Lang	;>
+2718	The Chaperon	Henry James	0>
+2972	The Memoirs of Jacques Casanova de Seingalt, 1725-1798. Volume 22: to London	Giacomo Casanova	C[
+3149	Marm Lisa	Kate Douglas Smith Wiggin	0=
+3209	Mr. Honey's Medium Business Dictionary (English-German)	Winfried Honig	
+4172	Diary of Samuel Pepys — Volume 49: January 1666-67	Samuel Pepys	CZ
+4910	The Magic Pudding Being the Adventures of Bunyip Bluegum and His Friends Bill Barnacle & Sam Sawnoff	Norman Lindsay	983
+5624	The Inhumanity of Socialism	Edward F. Adams	DMN
+6117	Success with Small Fruits	Edward Payson Roe	TP
+6295	No Defense, Complete	Gilbert Parker	70
+6672	The Caesars	Thomas De Quincey	U^
+7108	A Trip to Scarborough; and, The Critic	Richard Brinsley Sheridan	8<>
+7361	A Brief History of Panics and Their Periodical Occurrence in the United States	Clément Juglar	YN
+8583	Roughing It, Part 2.	Mark Twain	8F=
+9205	Sights from a Steeple (From "Twice Told Tales")	Nathaniel Hawthorne	1=
+9403	The Life and Works of Friedrich Schiller	Calvin Thomas	C@
+10377	The Evil Guest	Joseph Sheridan Le Fanu	0
+10817	Anne Severn and the Fieldings	May Sinclair	0>
+10864	A Visit to the Monastery of La Trappe in 1817 With Notes Taken During a Tour Through Le Perche, Normandy, Bretagne, Poitou, Anjou, Le...	W. D. Fellowes	F[H
+12785	The Atlantic Monthly, Volume 11, No. 64, February, 1863 A Magazine of Literature, Art, and Politics	Various	D>=Z^E
+12897	The Mirror of Literature, Amusement, and Instruction. Volume 13, No. 357, February 21, 1829	Various	;D2>
+13631	The Atlantic Monthly, Volume 12, No. 71, September, 1863 A Magazine of Literature, Art, and Politics	Various	;D=YHE
+14165	Punch, or the London Charivari, Volume 101, December 12, 1891	Various	;68D>
+14655	Big People and Little People of Other Lands	Edward R. Shaw	9
 15587	Macleod of Dare	William Black	0>
 15644	Thirteen months in the Rebel Army	William G. Stevenson	CY\
 16197	One Third Off	Irvin S. Cobb	80=
@@ -3949,52 +3998,3 @@
 55974	Anthropophagy	Charles W. Darling	_
 56141	The British Interned in Switzerland	Henry Philip Picot	X\
 56242	The Gates of Dawn	Fergus Hume	50>
-57164	Warwick, the Kingmaker	Charles Oman	CZV
-57681	Cotton Manufacturing	Christopher Parkinson Brooks	XT
-58123	The Unfinished Programme of Democracy	Richard Roberts	GOM
-58904	Index of the Project Gutenberg Works of Edgar Rice Burroughs	Edgar Rice Burroughs	
-59944	Impressions of Spain	Albert Frederick Calvert	F
-60133	Young Visitor to Mars	Richard M. Elam	943
-61742	Poems by Speranza	Lady Wilde	;
-62194	Indian Summer	Emily Grant Hutchings	50=
-63281	The Glebe 1914/04 (Vol. 2, No. 1): Collects	Horace Traubel	D
-64634	Labyrinth	Helen R. Hull	0=
-65214	Hans of Iceland, Vol. 1 of 2	Victor Hugo	50?
-65630	Zelda Dameron	Meredith Nicholson	0=
-66498	The Boy and the Baron	Adeline Knapp	73
-67430	Cricket	Elizabeth Weston Timlow	90=
-67577	We Women and Our Authors	Laura Marholm	D
-69790	The Three Just Men	Edgar Wallace	60>
-70459	"To let"	B. M. Croker	0>
-70464	Absolutely no paradox	Lester Del Rey	14
-70871	Picciola	X.-B. Saintine	0?
-70980	Printing and bookbinding for schools	Samuel Jesse Vaughn	T
-72267	Westward hoboes	Winifred Hawkridge Dixon	83F=
-72277	Thunder in space	Lester Del Rey	40=
-72826	The foster-sisters	Lucy Ellen Guernsey	7
-73132	A spring-time case	Jun'ichiro Tanizaki	0
-75026	The wounded Eros	Charles Gibson	;5
-75289	Electric railways	American School of Correspondence, James Raley Cravath	T
-75463	Red love	A. Kollontai	0A
-76489	A short history of architecture	Arthur Lyman Tuckerman	LJ
-76586	Negro myths from the Georgia coast, told in the vernacular	Charles C., Jr. Jones	:=
-77603	The hills of the dead	Robert E. Howard	
-79105	Crowd-horror	Robert E. Howard	
-2249	King John	William Shakespeare	7<>
-3025	A Mountain Europa	John, Jr. Fox	530=
-3716	Mrs. General Talboys	Anthony Trollope	0>
-5640	Báró Podmaniczky Pál és a norvég Biblia Elbeszélés a 18 nyelvü nagyapáról 77 nyelven és rovásírással	Ilona Kutas	1D
-6242	Parables of a Province	Gilbert Parker	10
-7839	A Foregone Conclusion	William Dean Howells	0=
-8212	Poems	Robert Southey	;>
-9219	Edward Fane's Rosebud (From "Twice Told Tales")	Nathaniel Hawthorne	1=
-9242	Old Ticonderoga, a Picture of the Past (From: "The Snow Image and Other Twice-Told Tales")	Nathaniel Hawthorne	Y[\
-9608	The Cords of Vanity: A Comedy of Shirking	James Branch Cabell	80=
-9614	The Case of Richard Meynell	Humphry, Mrs. Ward	0>
-10221	Purple Springs	Nellie L. McClung	50
-10874	At Sunwich Port, Part 4. Contents: Chapters 16-20	W. W. Jacobs	580>
-11679	The White Road to Verdun	Kathleen Burke	[X\
-12255	The Egyptian Conception of Immortality The Ingersoll Lecture, 1911	George Andrew Reisner	UH
-12564	California Sketches, New Series	O. P. Fitzgerald	D=
-13482	What the Schools Teach and Might Teach	John Franklin Bobbitt	
-13526	In the Clutch of the War-God	Milo Hastings	40=

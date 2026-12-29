@@ -9,8 +9,8 @@ const mangayomiSources = [
     typeSource: "single",
     itemType: 2,
     isManga: false,
-    isNsfw: false,
-    version: "0.1.0",
+    isNsfw: true,
+    version: "0.1.1",
     dateFormat: "",
     dateFormatLocale: "",
     pkgPath: "novel/src/es/gutenberg.js",
@@ -109,7 +109,8 @@ const GUTENBERG_GENRES = [
   ["Historia militar", "History - Warfare"],
   ["Historia de las religiones", "History - Religious"],
   ["Historia de la realeza", "History - Royalty"],
-  ["Otra historia", "History - Other"]
+  ["Otra historia", "History - Other"],
+  ["Sexualidad y erotismo", "Sexuality & Erotica"]
 ];
 
 const GUTENBERG_PAGE_SIZE = 30;

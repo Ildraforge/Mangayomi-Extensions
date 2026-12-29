@@ -1,3 +1,53 @@
+66774	Let Us Kiss and Part; or, A Shattered Tie	Alex. McVeigh, Mrs. Miller	50
+67046	Virginia of V. M. Ranch	Grace May North	930=
+67070	The Last Laugh	D. H. Lawrence	1>
+67088	Why go to College?	Clayton Sedgwick Cooper	Y
+67216	A United States Midshipman in the South Seas	Yates Stirling	730=
+68006	Recoil	George O. Smith	40
+68049	Book of Detective Stories	Frank Pemmon	16
+68119	Address of President Roosevelt at Keokuk, Iowa, October 1, 1907	Theodore Roosevelt	DYM
+68159	Good citizenship	Grover Cleveland	DYM
+68363	Nat Wolfe; or, The gold hunters: A romance of Pike's Peak and New York	Metta Victoria Fuller Victor	753=
+68382	The Philistine	Various	;8D
+68422	Address of the President at the unveiling of the monument to General Sheridan, Wednesday, November 25, 1908	Theodore Roosevelt	DY\
+68773	Glenarvon, Volume 2 (of 3)	Caroline, Lady Lamb	70>
+68832	In self-defense	W. C. Tuttle	1583
+69206	Winning his game	Ralph Henry Barbour	90=S
+69810	The pronunciation of Greek; accent and quantity. A philological inquiry	John Stuart Blackie	
+70009	The plurality of the human race	G. Pouchet	XG
+70286	From flag to flag	Eliza Ripley	CY
+70392	Nobody saw the ship	Murray Leinster	4
+70855	Lilith	Emma Dorothy Eliza Nevitte Southworth	0
+70861	The doings of Doris	Agnes Giberne	0>
+71352	The Crimson Banner	William D. Moffat	0=S
+71401	Ran away from the Dutch	M. T. H. Perelaer	3_
+71692	Toffee takes a trip	Henry Farrell	830
+72110	The brother's return, and other stories	A. L. O. E.	1>
+73610	Sketches of social life in India	C. T. Buckland	ZX
+73711	Tracks in the snow	Godfrey Rathbone Benson, Baron Charnwood	60>
+74271	The Queen of the Swamp, and other plain Americans	Mary Hartwell Catherwood	1=
+74293	Chats with children	Amy Le Feuvre	9H
+74375	Piebald rats and selection	William E. Castle, John C. Phillips	
+74537	The wonderful Christmas in Pumpkin Delight Lane	Sarah J. Prichard	
+74937	Gleanings in Europe	James Fenimore Cooper	DF
+75183	The Eatonville anthology	Zora Neale Hurston	1=
+75508	Life, the Interpreter	Phyllis Bottome	0>
+76301	The constitution violated	Josephine Elizabeth Grey Butler	DZM
+76667	No royal road	Florence E. Burch	90>
+76988	Aeolus; or, the future of the flying machine	Oliver, Major Stewart	D
+77383	Photography self taught	Lloyd I. Snodgrass	
+78821	Medical ethics	Thomas Percival	
+4407	The Ordeal of Richard Feverel — Volume 2	George Meredith	0>
+4444	The Adventures of Harry Richmond — Volume 1	George Meredith	30>
+4833	The Rise of the Dutch Republic — Volume 31: 1580-82	John Lothrop Motley	[X\
+6227	The Seats of the Mighty, Volume 4	Gilbert Parker	730
+7673	Harold : the Last of the Saxon Kings — Volume 02	Edward Bulwer Lytton, Baron Lytton	70>
+7711	"My Novel" — Volume 10	Edward Bulwer Lytton, Baron Lytton	0>
+9316	A Doctor of the Old School — Volume 2	Ian Maclaren	0>
+11375	The Mirror of Literature, Amusement, and Instruction. Volume 10, No. 278, Supplementary Number (1828)	Various	Z^L
+12043	Punch, or the London Charivari, Volume 153, August 1, 1917.	Various	8>X
+12253	Wholesale Price List of Newspapers and Periodicals	D. D. Cottrell's Subscription Agency	X
+12607	You Can Search Me	George V. Hobart	80=
 13185	Punch, or the London Charivari, Volume 100, March 7, 1891	Various	8>E
 13673	The Pacha of Many Tales	Frederick Marryat	183>
 13966	Punch, or the London Charivari, Volume 152, January 17, 1917	Various	8>
@@ -3948,53 +3998,3 @@
 66387	Pink Ears	Murray Leinster	16
 66487	The year of jubilee; but not to Africans a discourse, delivered July 4th, 1825, being the 49th anniversary of American independence	Nathaniel S. Prime	YX]G
 66685	The Tunnel Under the Channel	Thomas Whiteside	[X
-66969	Greensea Island: A Mystery of the Essex Coast	Victor Bridges	560>
-67058	Mildred's Married Life, and a Winter with Elsie Dinsmore A sequel to Mildred and Elsie	Martha Finley	0=
-67598	The Trail of Death	H. Bedford-Jones	60
-67654	The Rambler Club's Gold Mine	W. Crispin Sheppard	930
-67802	Little Dog Ready: How He Lost Himself in the Big World	Mabel F. Stryker	93
-67806	Mary Magdalene: A Play in Three Acts	Maurice Maeterlinck	<H
-68351	In the three zones	Frederic Jesup Stimson	0=
-68472	The slave-auction	John Theophilus Kramer	YX]
-68514	The little country theater	Alfred G. Arvold	<0=
-68565	To the sons of tomorrow	Irving E., Jr. Cox	40
-69030	The girl in the crowd	Albert Payson Terhune	1=
-69740	The Review, Vol. 1, No. 8, August 1911	Various	YOME
-70093	The heathery; or, A monograph of the genus Erica. vol. 5	Henry Cranke Andrews	P
-70827	The Tallants of Barton, vol. 3 (of 3)	Joseph Hatton	50>
-70935	A tale of three weeks	Eglanton Thorne	90
-71530	The night of no moon	H. B. Fyfe	40
-71633	Nid and Nod	Ralph Henry Barbour	90
-72469	The journal of prison discipline and philanthropy (Vol. XV, No. I, January 1860)	Philadelphia Society for Alleviating the Miseries of Public Prisons	OE
-72561	Sink or swim?	Mrs. Houstoun	0>
-72863	The pennant	Everett T. Tomlinson	90=
-73209	The picnic party	Oliver Optic	9
-73767	With the Connaught Rangers	Edward Herbert Maxwell	CX\
-74593	The baseball boys of Lakeport	Edward Stratemeyer	
-74709	A knight of the air	Henry Tracey Coxwell	30
-75576	The old Stanfield house	Lucy Ellen Guernsey	0
-75968	The Minute Boys of Philadelphia	James Otis	793=
-76384	Charity's birthday text	Agnes Giberne	9>
-76537	Plays for small stages	Mary Aldis	<=
-76773	Of the importance of religious opinions	Jacques Necker	DGHM
-78515	Five and ten	Fannie Hurst	
-78994	The perfect wife	Phyllis Bottome	
-4487	The Amazing Marriage — Volume 5	George Meredith	0>
-4816	The Rise of the Dutch Republic — Volume 15: 1568, part II	John Lothrop Motley	[X\
-6165	Cowboy Dave; Or, The Round-up at Rolling River	Frank V. Webster	30=
-6273	A Lover's Diary, Volume 2.	Gilbert Parker	;
-6282	The World for Sale, Volume 2.	Gilbert Parker	0
-7616	Pelham — Volume 02	Edward Bulwer Lytton, Baron Lytton	0>
-8036	The Bible, King James version, Book 36: Zephaniah	Anonymous	UH
-8061	The Bible, King James version, Book 61: 2 Peter	Anonymous	H
-8265	The World English Bible (WEB): Zechariah	Anonymous	H
-8348	The Bible, Douay-Rheims, Book 48: Mark The Challoner Revision		H
-11545	Travels in the United States of America Commencing in the Year 1793, and Ending in 1797. With the Author's Journals of his Two Voyages...	William Priest	FY
-12466	Punch, or the London Charivari, Volume 99, September 20, 1890	Various	8
-16029	The Great Round World and What Is Going On In It, Vol. 1, No. 48, October 7, 1897 A Weekly Magazine for Boys and Girls	Various	X^\M
-18076	The Boy Trapper	Harry Castlemon	930=
-23051	The Two Shipmates	William Henry Giles Kingston	30>
-24757	The Atonement and the Modern Mind	James Denney	GH
-25060	Officer and Man 1901	Louis Becke	30
-25921	The Long Trick	Bartimeus	0>\
-29148	Harper's Young People, September 21, 1880 An Illustrated Weekly	Various	193

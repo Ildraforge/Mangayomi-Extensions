@@ -1,4 +1,4 @@
-#1	141	2026-12-28
+#1	142	2026-12-28
 227	Aeneidos	Virgil	;:2
 28233	Philosophiae Naturalis Principia Mathematica	Isaac Newton	G
 47001	De Officiis	Marcus Tullius Cicero	G
@@ -30,6 +30,7 @@
 27672	Punicorum Libri Septemdecim	Tiberius Catius Silius Italicus	;2U
 22119	The Satires of A. Persius Flaccus	Persius	;
 14959	The Hymns of Prudentius	Prudentius	;H
+53807	Glossarium eroticum linguae Latinae sive Theogoniae, legum et morum nuptialium apud Romanos explanatio nova	P. Pierrugues	`
 51812	Vitruvii De architectura libri decem	Vitruvius Pollio	L
 7402	C. Sallusti Crispi De Bello Catilinario Et Jugurthino	Sallust	U
 20771	Species Plantarum, Sections I-III	Carl von Linné	

@@ -1,4 +1,4 @@
-#1	144	2026-12-28
+#1	145	2026-12-28
 78054	Mallonga biografio de Henry Fawcett la blinda ĉefpoŝtestro de Anglujo	Winifred Holt	
 45612	Sub la Meznokta Suno: Nordlandaj Rakontoj	Lehman Wendell	3:
 16967	English-Esperanto Dictionary	J. C. O'Connor, C. F. Hayes	
@@ -44,6 +44,7 @@
 22901	Taglibro de Vilaĝ-pedelo	Steen Steensen Blicher	0
 45713	Aspazio: Tragedio en Kvin Aktoj	Aleksander Świętochowski	<U
 39840	The Esperantist, Vol. 2, No. 1	H. Bolingbroke Mudie	1;E
+61579	Al mia fratineto: Letero pri la seksvivo	Felix Ortt	D`
 37644	The Esperantist, Vol. 1, No. 12	H. Bolingbroke Mudie	E
 37978	The Esperantist, Vol. 1, No. 14	H. Bolingbroke Mudie	E
 42774	Mondo kaj koro Poemoj de K. de Kalocsay	K. Kalocsay	;

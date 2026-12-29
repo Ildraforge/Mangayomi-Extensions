@@ -1,4 +1,4 @@
-#2	4178	2026-12-28
+#2	4184	2026-12-28
 78027	Les enchantements de la forêt	André Theuriet	
 62215	Le Fantôme de l'Opéra	Gaston Leroux	560?
 78041	En pays lointain	Jack London	
@@ -40,6 +40,7 @@
 14287	L'île mystérieuse	Jules Verne	4302
 27573	Esprit des lois livres I à V, précédés d'une introduction de l'éditeur	Charles de Secondat, baron de Montesquieu	GM
 10775	Le Horla	Guy de Maupassant	1?
+24766	Étude Médico-Légale: Psychopathia Sexualis avec recherches spéciales sur l'inversion sexuelle	R. von Krafft-Ebing	I`
 17494	Les misérables Tome III: Marius	Victor Hugo	02?
 17493	Les misérables Tome II: Cosette	Victor Hugo	702?
 27018	Point de lendemain	Vivant Denon	158?
@@ -76,6 +77,7 @@
 24007	Psychologie des foules	Gustave Le Bon	IO
 14913	Réflexions ou sentences et maximes morales	François duc de La Rochefoucauld	D?G
 28788	Jeux et exercices des jeunes filles	Marguerite Du Parquet	9T
+45150	Dictionnaire érotique moderne	Alfred Delvau	?`
 15112	Œuvres complètes - Volume 1 Poèmes Saturniens, Fêtes Galantes, Bonne chanson, Romances sans paroles, Sagesse, Jadis et naguère	Paul Verlaine	;?
 15113	Vie de Jésus	Ernest Renan	CU]H
 33931	Popular Tales	Charles Perrault	19:?
@@ -152,6 +154,7 @@
 30514	De la Démocratie en Amérique, tome deuxième	Alexis de Tocqueville	YOM
 39429	Histoire du moyen âge 395-1270	Charles Victor Langlois	[V
 6318	L'Avare	Molière	8<2?
+14609	Théologie hindoue. Le Kama soutra.	Vatsyayana	UGH`
 3000	A l'ombre des jeunes filles en fleurs — Troisième partie	Marcel Proust	0?
 25335	Robert Burns. Vol. 1, La Vie	Auguste Angellier	C
 26859	Histoire de France 1724-1759 (Volume 18/19)	Jules Michelet	[W^
@@ -195,6 +198,7 @@
 4647	Zadig, ou la Destinée, histoire orientale	Voltaire	0?G
 55501	Éducation et sociologie	Émile Durkheim	O
 20577	La Folle Journée ou le Mariage de Figaro	Pierre Augustin Caron de Beaumarchais	8<?
+36528	Monsieur Vénus	Rachilde	0?`
 49773	Œuvres complètes de Gustave Flaubert, tome 3: L'éducation sentimentale, v. 1	Gustave Flaubert	0?
 56708	Oeuvres de Arthur Rimbaud: Vers et proses Revues sur les manuscrits originaux et les premières éditions mises en ordre et annotées par...	Arthur Rimbaud	;?
 15462	Alcools	Guillaume Apollinaire	;?
@@ -209,6 +213,7 @@
 49168	Essais de Montaigne (self-édition) - Volume II	Michel de Montaigne	D2?G
 79323	Mémoires de Beaumarchais; vol. 1	Pierre Augustin Caron de Beaumarchais	
 31947	Cours de philosophie positive. (4/6)	Auguste Comte	GO
+37491	Les bijoux indiscrets	Denis Diderot	80?`
 52489	Traité élémentaire de chimie, tomes 1 & 2 Présenté dans un ordre nouveau et d'après les découvertes modernes; avec Figures	Antoine Laurent Lavoisier	
 45031	Journal de Jean Héroard - Tome 1 Sur l'enfance et la jeunesse de Louis XIII (1601-1610)	Jean Héroard	C?[W^
 45119	Œuvres complètes de Guy de Maupassant - volume 01	Guy de Maupassant	1C?
@@ -495,6 +500,7 @@
 14688	Un hiver à Majorque	George Sand	F?
 41991	Mathématiques et Mathématiciens: Pensées et Curiosités	A. Rebière	G
 42624	L'Anticléricalisme	Émile Faguet	[GHM
+43712	Histoire de la prostitution chez tous les peuples du monde depuis l'antiquité la plus reculée jusqu'à nos jours, tome 2/6	P. L. Jacob	_`
 51876	Le salon de Madame Truphot: moeurs littéraires	Fernand Kolney	80?
 10053	La vampire	Paul Féval	460:?
 18271	Georges	Alexandre Dumas	0?
@@ -546,6 +552,7 @@
 53331	Lexique comparé de la langue de Molière et des écrivains du XVIIe siècle	F. Génin	?
 60656	La guerre des mondes	H. G. Wells	402>
 68355	Œuvres de Voltaire Tome XIX: Siècle de Louis XIV.—Tome I	Voltaire	?[X^
+57865	Dictionnaire érotique Latin-Français	Nicolas Blondeau	`
 57992	Des variations du langage français depuis le XIIe siècle ou recherche des principes qui devraient régler l'orthographe et la prononciation	F. Génin	?
 13868	Macbeth	William Shakespeare	<2>
 14157	Bouvard et Pécuchet	Gustave Flaubert	80?
@@ -594,6 +601,7 @@
 44255	Histoires naturelles	Jules Renard	1?
 37951	Vie de Tolstoï	Romain Rolland	CA?
 49855	Curiosa: Essais critiques de littérature ancienne ignorée ou mal connue	Alcide Bonneau	D
+18610	Éloge du sein des femmes Ouvrage curieux	Claude-François-Xavier Mercier de Compiègne	8D?`
 18921	Les mystères de Paris, Tome I	Eugène Sue	60?
 23596	Dictionnaire grammatical du mauvais langage ou, Recueil des expressions et des phrases vicieuses usitées en France, et notamment à Lyon	Étienne Molard	?
 47969	Histoire de France (Volume 1/19)	Jules Michelet	?[U
@@ -723,7 +731,6 @@
 46285	L'ancien Figaro	Anonymous	8?
 62753	Les Dieux et les Demi-Dieux de la Peinture	Théophile Gautier, Arsène Houssaye	_J
 18028	Le chevalier d'Harmental	Alexandre Dumas, Auguste Maquet	70?
-26685	Aphrodite: Moeurs antiques	Pierre Louÿs	0?
 27644	Au bord du lac L'Esclave, le Serf, le Chevrier de Lorraine, l'Apprenti	Émile Souvestre	70?U
 73768	Chroniques de J. Froissart, tome 06/13	Jean Froissart	?Z[VX\
 79457	La messe là-bas	Paul Claudel	
@@ -2539,7 +2546,6 @@
 26566	La géométrie en vers techniques	Lyon Des Roys	;
 41066	Essai sur l'Histoire Religieuse des Nations Slaves (traduit de l'anglais)	Valerian, Count Krasinski	_]
 60030	Lucien Leuwen; ou, l'Amarante et le Noir. Tome Premier	Stendhal	0?
-63329	L'oeuvre du chevalier Andrea de Nerciat (2/2) Félicia ou mes fredaines	Andréa de Nerciat	0?
 66695	La Vedette	Yvette Guilbert	0?
 66817	Le Double Jardin	Maurice Maeterlinck	D?G
 67963	Loi du 29 juillet 1881 sur la Liberté de la Presse	Jules Grévy, Jules Ferry	?X
@@ -3993,9 +3999,3 @@
 34872	Mme de La Fayette (6e édition)	comte d' Haussonville	C?[
 65219	Pour l'Amour du Laurier: Roman	Auguste Gilbert de Voisins	0?
 70161	Isolée	Brada	0?
-70753	Le pot au noir	Louis Chadourne	0?
-77192	L'aventure	Pierre Veber	
-35267	L'Illustration, No. 3248, 27 Mai 1905	Various	?X
-67245	Sur la vaste Terre	Pierre Mille	0?
-68516	La conscience dans le mal: roman	Auguste Gilbert de Voisins	0?
-77202	Récits héroïques	Jules Claretie	

@@ -1,3 +1,44 @@
+3638	The Devil's Disciple	Bernard Shaw	<>Y
+3803	File No. 113	Emile Gaboriau	60?
+3819	The Euahlayi Tribe: A Study of Aboriginal Life in Australia	K. Langloh Parker	:
+3827	The Days Before Yesterday	Frederic, Lord Hamilton	CZ
+5127	Shakespeare, Bacon, and the Great Unknown	Andrew Lang	>_
+5791	Mrs. Peter Rabbit	Thornton W. Burgess	930
+10085	Moorish Literature Comprising Romantic Ballads, Tales of the Berbers, Stories of the Kabyles, Folk-Lore, and National Traditions	René Basset	;:
+11274	The Anti-Slavery Examiner, Part 4 of 4	American Anti-Slavery Society	Y]GM
+11850	U.S. Copyright Renewals, 1974 July - December	Library of Congress. Copyright Office	
+12347	The Morgesons: A Novel	Elizabeth Stoddard	0=
+13626	The forty-five guardsmen	Alexandre Dumas, Auguste Maquet	70?
+15576	A System of Instruction in the Practical Use of the Blowpipe Being A Graduated Course Of Analysis For The Use Of Students And All Those...	Anonymous	T
+15921	The Haskalah Movement in Russia	Jacob S. Raisin	[X]
+18734	The Wit and Humor of America, Volume III. (of X.)	Marshall P. Wilder	18=
+19557	Musical Portraits : Interpretations of Twenty Modern Composers	Paul Rosenfeld	JK
+20877	Mother West Wind's Children	Thornton W. Burgess	9
+22157	Lectures on Stellar Statistics	C. V. L. Charlier	
+23033	Classic French Course in English	William Cleaver Wilkinson	2?
+26337	The Great Events by Famous Historians, Volume 09	Rossiter Johnson, Charles F. Horne	[X]
+27632	Transactions of the American Society of Civil Engineers, vol. LXXII, June, 1911 Water Purification Plant, Washington, D. C. Results of...	American Society of Civil Engineers, E. D. Hardy	
+29912	The Social Principles of Jesus	Walter Rauschenbusch	GHO
+30109	The Russian Garland, Being Russian Folk Tales	Robert Reynolds Steele, J. R. de Rosciszewski	9:A
+30590	The Greville Memoirs, Part 1 (of 3), Volume 2 (of 3) A Journal of the Reigns of King George IV and King William IV	Charles Greville	CZ^
+32860	Encyclopaedia Britannica, 11th Edition, "Edwardes, Sir Herbert Benjamin" to "Ehrenbreitstein" Volume 9, Slice 1	Various	
+34588	Some of Æsop's Fables with Modern Instances	Aesop	9:
+36008	The Blue Rose Fairy Book	Maurice Baring	9:
+39238	The homesteader	Oscar Micheaux	70=
+39944	Caper-Sauce: A Volume of Chit-Chat about Men, Women, and Things.	Fanny Fern	8D
+41009	A Rose of Yesterday	F. Marion Crawford	0
+41071	A Son of Perdition: An Occult Romance	Fergus Hume	450>
+41098	The Vinland Champions	Ottilie A. Liljencrantz	73
+41528	Memoirs of a Veteran Who Served as a Private in the 60's in the War Between the States Personal Incidents, Experiences and Observations	I. Hermann	CY\
+41540	Mga Paquigpulong sa Iningles ug Binisaya	Gregorio de Santiago Vela	
+42483	At home with the Patagonians	George C. Musters	3F
+42547	The Art and Practice of Silver Printing	H. P. Robinson, William de Wiveleslie, Sir Abney	JT
+43103	"The System," As Uncovered by the San Francisco Graft Prosecution	Franklin Hichborn	YXM
+43719	Life's Basis and Life's Ideal: The Fundamentals of a New Philosophy of Life	Rudolf Eucken	G
+44102	School Credit for Home Work	L. R. Alderman	
+44186	Trees Every Child Should Know: Easy Tree Studies for All Seasons of the Year	Julia Ellen Rogers	9P
+45125	The Story of Slavery	Booker T. Washington	CY
+45136	He Comes Up Smiling	Charles Sherman	80=
 45435	History of the Cathedral Church of Wells As Illustrating the History of the Cathedral Churches of the Old Foundation	Edward A. Freeman	Z]L
 46788	The Story of the "Britannia" The training ship for naval cadets. With some account of previous methods of naval education, and of the...	Edward Phillips Statham	Z
 46793	Clown, the Circus Dog	A. Vimar	93
@@ -1179,6 +1220,7 @@
 56887	The Junior Classics, Volume 3: Tales from Greece and Rome	William Patten	9:
 58807	Index of the Project Gutenberg Works of Ambrose Bierce	Ambrose Bierce	=
 61812	From Midshipman to Field Marshal	Evelyn Wood	CZX\
+62705	The Book of Nature Containing information for young people who think of getting married, on the philosophy of procreation and sexual...	James Ashton	R`
 71104	The English and Scottish popular ballads, volume 5 (of 5)	Francis James Child	;2>
 73203	History of the Moorish Empire in Europe, Vol. 1 (of 3)	S. P. Scott	[V
 73605	A century of science in America	Edward Salisbury Dana, Joseph Barrell	YX
@@ -2968,6 +3010,7 @@
 24872	The tale of Master Meadow Mouse	Arthur Scott Bailey	93
 25158	Stubble	George Looms	0=
 26719	An Anarchist Woman	Hutchins Hapgood	0=
+29896	Sex--The Unknown Quantity: The Spiritual Function of Sex	Alexander J. McIvor-Tyndall	GH`
 30059	The Wings of the Dove, Volume II	Henry James	0>
 30061	The Religious Sentiment Its Source and Aim: A Contribution to the Science and Philosophy of Religion	Daniel G. Brinton	IGH
 30974	Jimbo: A Fantasy	Algernon Blackwood	40>
@@ -3955,46 +3998,3 @@
 38607	A History of Oregon, 1792-1849 Drawn From Personal Observation and Authentic Information	W. H. Gray	_YX
 40286	The Decoration of Leather From the French of Georges de Récy	Georges de Récy	JT
 40345	A Song of the Guns	Gilbert Frankau	;\
-40401	Three Little Women's Success: A Story for Girls	Gabrielle E. Jackson	90
-41000	Her Majesty's Minister	William Le Queux	560>
-41008	The Great American Canals (Volume 2, The Erie Canal)	Archer Butler Hulbert	Y
-41398	Generals of the British Army Portraits in Colour with Introductory and Biographical Notes	Francis Dodd	CZX\
-41928	A Collection of Rare and Curious Tracts on Witchcraft and the Second Sight With an Original Essay on Witchcraft	David, of Edinburgh Webster	D_
-42010	The Barrel Mystery	William J. Flynn	60=
-42035	Dooryard Stories	Clara Dillingham Pierson	19
-42255	A Little Fleet	Jack B. Yeats	983
-42364	Faux's Memorable Days in America, 1819-20; and Welby's Visit to North America, 1819-20, part 2 (1820)	W. Faux, Adlard Welby	FY
-43147	A World of Girls: The Story of a School	L. T. Meade	90
-43387	Little Foxes: Stories for Boys and Girls	E. A. Henry	19
-43683	Our Young Aeroplane Scouts in Germany; or, Winning the Iron Cross	Horace Porter	743
-44053	Sermons: Selected from the Papers of the Late Rev. Clement Bailhache	Clement Bailhache	DH
-44637	Brother Billy	Frances Margaret Fox	930
-45535	Mesa Verde [Colorado] National Park	Anonymous	F
-48181	Six Bad Husbands and Six Unhappy Wives	Ella Wheeler Wilcox	0>
-48394	An Account of the Insects Noxious to Agriculture and Plants in New Zealand The Scale Insects (Coccididae)	William Miles Maskell	P
-49572	Observations of a Naturalist in the Pacific Between 1896 and 1899, Volume 1 Vanua Levu, Fiji	H. B. Guppy	FP
-49607	Montezuma Castle National Monument, Arizona (1977)	Albert H. Schroeder, Homer F. Hastings	Y
-50380	Annals, Anecdotes and Legends: A Chronicle of Life Assurance	John Francis	XN
-50598	The Dark Frigate	Charles Boardman Hawes	73
-51797	To the Highest Bidder	Florence Morse Kingsley	0=
-52365	The Sayings of Mrs. Solomon being the confessions of the seven hundredth wife as revealed to Helen Rowland	Helen Rowland	8
-53400	The East India Vade-Mecum, Volume 1 (of 2) or, complete guide to gentlemen intended for the civil, military, or naval service of the...	Thomas Williamson	FZXT
-53698	Life and public services of Martin R. Delany Sub-Assistant Commissioner Bureau Relief of Refugees, Freedmen, and of Abandoned Lands, and...	Frank A. Rollin	CY
-54022	Dorothy Dale in the West	Margaret Penrose	930=
-54060	Beyond the Gates	Elizabeth Stuart Phelps	0=
-54329	Symmes's Theory of Concentric Spheres Demonstrating that the Earth is hollow, habitable within, and widely open about the poles	James McBride, John Cleves Symmes	
-55077	The Yellow Dove	George Gibbs	760>
-55274	The Wind-Jammers	T. Jenkins Hains	30
-55550	A Valiant Ignorance; vol. 3 of 3 A Novel in Three Volumes	Mary Angela Dickens	0>
-56386	The Catholic World, Vol. 23, April, 1876-September, 1876. A Monthly Magazine of General Literature and Science	Various	YXHE
-59176	Selling Things	Orison Swett Marden, Joseph Francis MacGrail	T
-60944	Ralph 124C 41+: A Romance of the Year 2660	Hugo Gernsback	40
-61837	Tarzan and the Ant Men	Edgar Rice Burroughs	430
-70055	Satan's Invisible World Discovered	George Sinclair	:W
-72938	Tarzan, lord of the jungle	Edgar Rice Burroughs	30
-75892	A manual of the book of Psalms	Martin Luther	H
-1215	The Elixir of Life	Honoré de Balzac	14?G
-1903	Everybody's Guide to Money Matters With a description of the various investments chiefly dealt in on the stock exchange, and the mode of...	William, F.S.A., of Exeter Cotton	TN
-2132	The Daughter of an Empress	L. Mühlbach	70A
-2266	King Lear	William Shakespeare	<2>
-4321	Margot Asquith, an Autobiography - Two Volumes in One	Margot Asquith	C

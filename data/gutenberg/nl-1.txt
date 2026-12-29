@@ -1,4 +1,4 @@
-#1	1113	2026-12-28
+#1	1115	2026-12-28
 76280	Mathias Sandorf [1]	Jules Verne	630?
 76346	Nieuw Utopia	Bernard Alexander Canter	40
 76186	Lord Lister No. 0032: De blauwe dood	Kurt Matull, Theo von Blankensee	6@
@@ -36,6 +36,7 @@
 22555	Sprookjes: Tweede verzameling	Jacob Grimm, Wilhelm Grimm	1:2
 27335	De grondbeginselen der Nederlandsche spelling Regeling der spelling voor het woordenboek der Nederlandsche taal	L. A. te Winkel	
 22686	Een strijd om de schatten van Alva: of De watergeuzen in 1572	H. Bertrand, Archibald Clavering Gunter	73
+23238	Sexueele Zeden in Woord en Beeld: Liefde en Zinnelijkheid	D. Ph. van Vloten Elderinck	G`
 26564	Ivanhoe	Walter Scott	72>
 27994	Gekken	Jacobus van Looy	0
 16117	Het land der Bagas en de Rio-Nuñez De Aarde en haar Volken, 1887	Grégoire-Gaspard-Félix Coffinières de Nordeck	F_
@@ -81,6 +82,7 @@
 3455	Nederlandsche Sagen en Legenden	Josef Cohen	:
 18406	Maroessia: De Ukraineesche Jeanne D'Arc	P.-J. Stahl, Marko Vovchok	70
 19591	De Decamerone van Boccaccio	Giovanni Boccaccio	12
+58522	Sexueele Zeden in Woord en Beeld: De Humor in het Geslachtsleven	D. Ph. van Vloten Elderinck	8`
 44157	Entre Nous: Lectures françaises à l'usage des écoles primaires - I	Lucie Vos, Jan Ligthart	9?
 26696	Spaens Heydinnetie	Jacob Cats	;5
 75023	Tom Jones	Henry Fielding	802>

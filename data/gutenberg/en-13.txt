@@ -1,3 +1,52 @@
+19480	Ray's Daughter: A Story of Manila	Charles King	753=\
+19607	The Outdoor Girls in a Winter Camp Or, Glorious Days on Skates and Ice Boats	Laura Lee Hope	930=
+20202	Walnut Growing in Oregon	Jacob Calvin Cooper	N
+24086	Over the Rocky Mountains: Wandering Will in the Land of the Redskin	R. M. Ballantyne	730
+24521	In Case of Fire	Randall Garrett	4
+26034	Grey Town	Gerald R. Baldwin	0
+27474	Queen Berngerd, The Bard and the Dreams, and Other Ballads	George Borrow, Thomas James Wise	;:
+27873	The Spirit of Rome	Vernon Lee	F
+27968	Tulan	C. C. MacApp	40
+28003	Supplement to Punch, or the London Charivari, September 16, 1914 The New Rake's Progress: Cartoons from "Punch" Illustrating the...	Various	8>[X
+28486	The Weakling	Everett B. Cole	40
+29293	Priestess of the Flame	Sewell Peaslee Wright	40
+29641	The business career in its public relations	Albert Shaw	G
+30797	The Thirst Quenchers	Rick Raphael	40
+30820	If Your Baby Must Travel in Wartime	United States. Children's Bureau	T
+31269	Upon The Tree-Tops	Olive Thorne Miller	P
+32189	The raising and care of guinea pigs	Allen Christian Smith	TP
+32419	The Constant Couple; Or, A Trip to the Jubilee: A Comedy, in Five Acts	George Farquhar	8<>
+32445	The Pain and Sorrow of Evil Marriage	Wynkyn de Worde	;8>
+32548	Rambling recollections of Chelsea and the surrounding district as a village in the early part of the past century	T. B. Ellenor	Z
+32911	The White Hand and the Black: A Story of the Natal Rising	Bertram Mitford	753
+34524	Muskrat City	Henry Abbott	3P
+34661	The Pioneers	Katharine Susannah Prichard	70
+34923	Breaking with the Past; Or, Catholic Principles Abandoned at the Reformation	Francis Aidan Gasquet	Z]H
+35342	The Romance of a Poor Young Man A Drama Adapted from the French of Octave Feuillet	Pierrepont Edwards, Octave Feuillet	<?
+35414	The Little Vanities of Mrs. Whittaker: A Novel	John Strange Winter	0>
+35463	The High Heart	Basil King	0=
+35943	That Unfortunate Marriage, Vol. 1	Frances Eleanor Trollope	0>
+35957	The Go Ahead Boys in the Island Camp	Ross Kay	930
+36085	Turns about Town	Robert Cortes Holliday	8D=
+36128	Grand Teton [Wyoming] National Park	United States. Department of the Interior	FYP
+37081	In Strange Company: A Story of Chili and the Southern Seas	Guy Boothby	30
+37840	The South Isles of Aran (County Galway)	Oliver J. Burke	_P
+38425	Geographic Variation in the North American Cyprinid Fish, Hybopsis gracilis	Leonard J. Olund, Frank B. Cross	P
+38719	A Romance of Wastdale	A. E. W. Mason	50>
+39841	The Esperantist, Vol. 2, No. 2	H. Bolingbroke Mudie	E
+40324	True to a Type, Vol. 1 (of 2)	Robert Cleland	70
+40333	A Rich Man's Relatives (Vol. 3 of 3)	Robert Cleland	0>
+43152	The Career of Claudia	Frances Mary Peard	0>
+43505	A Century of Christian Service: Kensington Congregational Church, 1793-1893	C. Silvester Horne	Z]
+46629	Blackwood's Edinburgh Magazine, Volume 70, No. 433, November 1851	Various	<D
+47879	The Brochure Series of Architectural Illustration, vol. 06, No. 04, April 1900 The Petit Trianon: Versailles; English Carved Fireplaces	Various	[LJ
+49116	Church Ministry in Kensington A Recent Case of Hieratical Teaching Scripturally Considered	John Philip Gell	H
+50468	The Oak Ridge ALGOL Compiler for the Control Data Corporation 1604 Preliminary Programmer's Manual	L. L. Bumgarner	T
+50723	The Demon Cruiser	R. L. Wheeler	630
+51704	Fern Vale; or, the Queensland Squatter. Volume 2	Colin Munro	0
+53445	Labor and the Angel	Duncan Campbell Scott	;
+57339	The Fox That Wanted Nine Golden Tails	Kathleen Gray Nelson	94:
+57739	Papuan Pictures	H. M. Dauncey	F
 57890	The Comanches	Frank M. Myers	CYX\
 58066	The Silversmith in Eighteenth-Century Williamsburg An Account of His Life & Times, & of His Craft	Thomas K. Ford	YW
 58879	Hertfordshire	Richard Lydekker	_Z
@@ -2394,6 +2443,7 @@
 61029	The Common Nature of Epidemics, and their relation to climate and civilization	Southwood Smith	XR
 61081	Cinderella Story	Allen Kim Lang	480
 61268	Australasia Eight Lectures Prepared for the Visual Instruction Committee of the Colonial Office	A. J. Sargent	_
+61303	Magnetation Methods of Birth Control	Margaret Sanger	R`
 62341	Heart of Oak: A Three-Stranded Yarn, vol. 1.	William Clark Russell	30>
 62395	Phantom Out of Time	Nelson S. Bond	40
 63334	Ireland in Travail	Joice NanKivell Loch, Sydney Loch	[X\
@@ -3948,53 +3998,3 @@
 65350	John Holder's Weapon	Robert Moore Williams	40
 66066	Nat, The Trapper and Indian-Fighter	Lettie Artley Irons	730=
 66085	Old Ruff, the Trapper; or, The Young Fur-Hunters	Edward Sylvester Ellis	30=
-66774	Let Us Kiss and Part; or, A Shattered Tie	Alex. McVeigh, Mrs. Miller	50
-67046	Virginia of V. M. Ranch	Grace May North	930=
-67070	The Last Laugh	D. H. Lawrence	1>
-67088	Why go to College?	Clayton Sedgwick Cooper	Y
-67216	A United States Midshipman in the South Seas	Yates Stirling	730=
-68006	Recoil	George O. Smith	40
-68049	Book of Detective Stories	Frank Pemmon	16
-68119	Address of President Roosevelt at Keokuk, Iowa, October 1, 1907	Theodore Roosevelt	DYM
-68159	Good citizenship	Grover Cleveland	DYM
-68363	Nat Wolfe; or, The gold hunters: A romance of Pike's Peak and New York	Metta Victoria Fuller Victor	753=
-68382	The Philistine	Various	;8D
-68422	Address of the President at the unveiling of the monument to General Sheridan, Wednesday, November 25, 1908	Theodore Roosevelt	DY\
-68773	Glenarvon, Volume 2 (of 3)	Caroline, Lady Lamb	70>
-68832	In self-defense	W. C. Tuttle	1583
-69206	Winning his game	Ralph Henry Barbour	90=S
-69810	The pronunciation of Greek; accent and quantity. A philological inquiry	John Stuart Blackie	
-70009	The plurality of the human race	G. Pouchet	XG
-70286	From flag to flag	Eliza Ripley	CY
-70392	Nobody saw the ship	Murray Leinster	4
-70855	Lilith	Emma Dorothy Eliza Nevitte Southworth	0
-70861	The doings of Doris	Agnes Giberne	0>
-71352	The Crimson Banner	William D. Moffat	0=S
-71401	Ran away from the Dutch	M. T. H. Perelaer	3_
-71692	Toffee takes a trip	Henry Farrell	830
-72110	The brother's return, and other stories	A. L. O. E.	1>
-73610	Sketches of social life in India	C. T. Buckland	ZX
-73711	Tracks in the snow	Godfrey Rathbone Benson, Baron Charnwood	60>
-74271	The Queen of the Swamp, and other plain Americans	Mary Hartwell Catherwood	1=
-74293	Chats with children	Amy Le Feuvre	9H
-74375	Piebald rats and selection	William E. Castle, John C. Phillips	
-74537	The wonderful Christmas in Pumpkin Delight Lane	Sarah J. Prichard	
-74937	Gleanings in Europe	James Fenimore Cooper	DF
-75183	The Eatonville anthology	Zora Neale Hurston	1=
-75508	Life, the Interpreter	Phyllis Bottome	0>
-76301	The constitution violated	Josephine Elizabeth Grey Butler	DZM
-76667	No royal road	Florence E. Burch	90>
-76988	Aeolus; or, the future of the flying machine	Oliver, Major Stewart	D
-77383	Photography self taught	Lloyd I. Snodgrass	
-78821	Medical ethics	Thomas Percival	
-4407	The Ordeal of Richard Feverel — Volume 2	George Meredith	0>
-4444	The Adventures of Harry Richmond — Volume 1	George Meredith	30>
-4833	The Rise of the Dutch Republic — Volume 31: 1580-82	John Lothrop Motley	[X\
-6227	The Seats of the Mighty, Volume 4	Gilbert Parker	730
-7673	Harold : the Last of the Saxon Kings — Volume 02	Edward Bulwer Lytton, Baron Lytton	70>
-7711	"My Novel" — Volume 10	Edward Bulwer Lytton, Baron Lytton	0>
-9316	A Doctor of the Old School — Volume 2	Ian Maclaren	0>
-11375	The Mirror of Literature, Amusement, and Instruction. Volume 10, No. 278, Supplementary Number (1828)	Various	Z^L
-12043	Punch, or the London Charivari, Volume 153, August 1, 1917.	Various	8>X
-12253	Wholesale Price List of Newspapers and Periodicals	D. D. Cottrell's Subscription Agency	X
-12607	You Can Search Me	George V. Hobart	80=

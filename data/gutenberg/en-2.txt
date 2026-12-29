@@ -1,3 +1,21 @@
+22241	The Ghost in the White House Some suggestions as to how a hundred million people (who are supposed in a vague, helpless way to haunt the...	Gerald Stanley Lee	=M
+37985	A Literary History of the Arabs	Reynold Alleyne Nicholson	_
+50185	English Caricature and Satire on Napoleon I. Volume 2 (of 2)	John Ashton	8[XJ
+55191	A History of North American Birds; Land Birds; Vol. 1 of 3	Spencer Fullerton Baird, T. M. Brewer	P
+137	Sara Crewe; Or, What Happened at Miss Minchin's Boarding School	Frances Hodgson Burnett	90>
+14412	The History of the Great Irish Famine of 1847 (3rd ed.) (1902) With Notices of Earlier Irish Famines	John, Canon O'Rourke	_[X
+23794	Mother Goose or the Old Nursery Rhymes	Kate Greenaway	9;
+27285	The Foot-path Way	Bradford Torrey	DP
+71283	Richard the Lion Heart	Kate Norgate	CZV^
+79842	The temple	H. P. Lovecraft	
+43221	The Ceramic Art A Compendium of The History and Manufacture of Pottery and Porcelain	Jennie J. Young	_J
+43304	The Nō Plays of Japan	Arthur Waley	<
+66239	The collected works of Henrik Ibsen, Vol. 04 (of 11)	Henrik Ibsen	<2
+72728	Celtic Scotland	W. F. Skene	ZU]
+79263	Our insect enemies	Vance Randolph	
+965	The black tulip	Alexandre Dumas, Auguste Maquet	70?
+6963	Elson Grammar School Literature, book 4	William H. Elson, Christine M. Keck	9;>=
+79376	The voice of El-lil	Robert E. Howard	
 4973	Frederick Chopin, as a Man and Musician — Complete	Frederick Niecks	CK
 8677	Behind a Mask; or, a Woman's Power	Louisa May Alcott	0>
 22471	The Fair Play Settlers of the West Branch Valley, 1769-1784 A Study of Frontier Ethnography	George D. Wolf	YW
@@ -289,6 +307,7 @@
 26994	When Life Was Young: At the Old Farm in Maine	C. A. Stephens	C=
 33917	The Science of Being Well	W. D. Wattles	TR
 51461	A Pail of Air	Fritz Leiber	14
+58475	Sexual Life of Primitive People	Hans Fehlinger	`
 2860	Framley Parsonage	Anthony Trollope	0>
 47403	Children Above 180 IQ Stanford-Binet: Origin and Development	Leta Stetter Hollingworth	I
 14400	Manual of Egyptian Archaeology and Guide to the Study of Antiquities in Egypt	G. Maspero	U
@@ -301,6 +320,7 @@
 17700	The Suppression of the African Slave Trade to the United States of America 1638-1870	W. E. B. Du Bois	YUX
 21322	The tale of Betsy Butterfly	Arthur Scott Bailey	9
 21655	The works of Guy de Maupassant, Vol. 5 Une Vie and Other Stories	Guy de Maupassant	10?
+62300	The Plague of Lust, Vol. 1 (of 2) Being a History of Venereal Disease in Classical Antiquity	Julius Rosenbaum	UR`
 5247	The Old Wives' Tale	Arnold Bennett	0>
 12425	De Orbe Novo, Volume 1 (of 2) The Eight Decades of Peter Martyr D'Anghera	Pietro Martire d' Anghiera	CY[W
 14461	Letters on Demonology and Witchcraft	Walter Scott	_G
@@ -506,9 +526,11 @@
 60555	The Parochial History of Cornwall, Volume 1 (of 4)	Davies Gilbert, Henry S. Boase	Z
 75024	Our Presidents and how we make them	Alexander K. McClure	YM
 4125	Diary of Samuel Pepys — Complete 1660 N.S.	Samuel Pepys	CZW
+13614	Studies in the Psychology of Sex, Volume 5 Erotic Symbolism; The Mechanism of Detumescence; The Psychic State in Pregnancy	Havelock Ellis	I`
 23523	Adventures in Toyland; What the Marionette Told Molly	Edith King Hall	940
 24852	The Wonders of the Jungle, Book One	Sarath Kumar Ghosh	9P
 25092	The Roman Traitor, Vol. 1	Henry William Herbert	70
+42075	Harris's List of Covent Garden Ladies or Man of Pleasure's Kalendar for the Year, 1788	Anonymous	Z`
 61620	The mark of Zorro	Johnston McCulley	30
 62942	Modern Short Stories: A Book for High Schools	Frederick Houk Law, Stacy Aumonier	1
 1682	Menexenus	Plato	<2UG
@@ -809,6 +831,7 @@
 38511	The Sufistic Quatrains of Omar Khayyam	Omar Khayyam	;GH
 48983	The Sports and Pastimes of the People of England Including the Rural and Domestic Recreations, May Games, Mummeries, Shows, Processions,...	Joseph Strutt	ZS
 59024	Index of the Project Gutenberg Works of Arthur Schopenhauer	Arthur Schopenhauer	DG
+76836	The common sense of sex	James Oppenheim	I`
 2243	The Merchant of Venice	William Shakespeare	<2>
 2275	The Pioneers; Or, The Sources of the Susquehanna	James Fenimore Cooper	70=
 2298	Great Astronomers	Robert S. Ball	C_UX
@@ -1144,6 +1167,7 @@
 23234	Semiramis, and Other Plays	Olive Tilford Dargan	<
 39904	The Life of Crustacea	W. T. Calman	P
 46944	The Golden Maiden, and other folk tales and fairy stories told in Armenia	A. G. Seklemian	1:
+63246	The Plague of Lust, Vol. 2 (of 2) Being a History of Venereal Disease in Classical Antiquity	Julius Rosenbaum	UR`
 70484	Primitive culture, vol. 2 (of 2)	Edward B. Tylor	:H
 79381	Evidence	Murray Leinster	
 18444	The Story of the Hymns and Tunes	Hezekiah Butterworth, Theron Brown	]KH
@@ -1416,6 +1440,7 @@
 21112	The Causes of the Corruption of the Traditional Text of the Holy Gospels Being the Sequel to The Traditional Text of the Holy Gospels	John William Burgon	]H
 23344	The Magic Fishbone A Holiday Romance from the Pen of Miss Alice Rainbird, Aged 7	Charles Dickens	94>
 38187	Aviation Engines: Design—Construction—Operation and Repair	Victor Wilfred Pagé	
+40623	Private Sex Advice to Women: For Young Wives and those who Expect to be Married	Robert B. Armitage	TR`
 40798	A History of the Reformation (Vol. 2 of 2)	Thomas M. Lindsay	[W]
 45975	The Little Lame Prince and His Travelling Cloak	Dinah Maria Mulock Craik	940
 69074	The uncivilized races of men in all countries of the world; vol. 2 of 2 Being a comprehensive account of their manners and customs, and...	J. G. Wood	_
@@ -1499,6 +1524,7 @@
 6764	Army Life in a Black Regiment	Thomas Wentworth Higginson	CY\
 9776	Cicero's Brutus or History of Famous Orators; also His Orator, or Accomplished Speaker.	Marcus Tullius Cicero	DUG
 12216	The pirates own book	Charles Ellms	3_
+17779	The Choise of Valentines; Or the Merie Ballad of Nash His Dildo	Thomas Nash	;8>`
 26491	The Sand-Hills of Jutland	H. C. Andersen	0
 59830	History of the Conquest of Mexico; vol. 3/4	William Hickling Prescott	_W
 60067	Leave it to Psmith	P. G. Wodehouse	80>
@@ -1973,6 +1999,7 @@
 4203	Wake-Robin	John Burroughs	DP
 20752	The Journal of Negro History, Volume 2, 1917	Various	YXE
 24947	Mediæval Wales Chiefly in the Twelfth and Thirteenth Centuries: Six Popular Lectures	A. G. Little	[V
+31352	Sex-education A series of lectures concerning knowledge of sex in its relation to human life	Maurice A. Bigelow	R`
 37039	The Red Room	August Strindberg	0
 42723	The Unmasking of Robert-Houdin	Harry Houdini	C_
 42997	Castes and tribes of Southern India. Vol. 7 of 7	Edgar Thurston	O
@@ -2322,6 +2349,7 @@
 61689	The Home Life of the Ancient Greeks	Hugo Blümner	U
 21261	The Attempted Assassination of ex-President Theodore Roosevelt	Oliver E. Remey, Wheeler P. Bloodgood	YX\
 22187	Chambers's Edinburgh Journal, No. 452 Volume 18, New Series, August 28, 1852	Various	50>
+23680	Sex: Avoided subjects Discussed in Plain English	Henry Stanton	RIO`
 28422	Lives of the most Eminent Painters Sculptors and Architects, Vol. 06 (of 10) Fra Giocondo to Niccolo Soggi	Giorgio Vasari	CWJ
 16672	The Last Journals of David Livingstone, in Central Africa, from 1865 to His Death, Volume I (of 2), 1866-1868	David Livingstone	CF_
 21609	Society: Its Origin and Development	Henry K. Rowe	O
@@ -3117,6 +3145,7 @@
 24922	The Honourable Mr. Tawnish	Jeffery Farnol	580>
 27434	Doctor Jones' Picnic	S. E. Chapman	430
 27484	Journal of a Visit to Constantinople and Some of the Greek Islands in the Spring and Summer of 1833	John Auldjo	F
+29903	The sexual question	Auguste Forel	RIO`
 30073	Encyclopaedia Britannica, 11th Edition, "Destructors" to "Diameter" Volume 8, Slice 3	Various	
 33757	The Elements of Botany, For Beginners and For Schools	Asa Gray	
 40227	The love letters of Abelard and Heloise	Peter Abelard, Héloïse	D2
@@ -3267,6 +3296,7 @@
 10993	The World's Greatest Books — Volume 05 — Fiction	Arthur Mee, J. A. Hammerton	02
 27441	The Children's Garland from the Best Poets	Coventry Patmore	9;
 27602	The True Story Book	Andrew Lang	93_
+31732	The sex side of life	Mary Ware Dennett	R`
 38680	The Thirteenth, Greatest of Centuries	James J. Walsh	V
 44316	Kobo: A Story of the Russo-Japanese War	Herbert Strang	73>
 48244	Montreal, 1535-1914. Vol. 2. Under British Rule, 1760-1914	William H. Atherton	Z[X
@@ -3521,6 +3551,7 @@
 47766	The Propaganda for Reform in Proprietary Medicines, Vol. 1 of 2	Council on Pharmacy and Chemistry	R
 48927	The Dream of Gerontius	John Henry Newman	;>H
 55555	The Golden Rule Cook Book: Six hundred recipes for meatless dishes	M. R. L. Sharpe	QG
+56779	The Erotic Motive in Literature	Albert Mordell	BDI`
 71887	Advice to a wife and mother in two parts	Pye Henry Chavasse	TR
 73397	Vasari on technique	Giorgio Vasari	LJ
 77819	Theory and practice of the confessional	Caspar E. Schieler	
@@ -3967,34 +3998,3 @@
 21943	Peter Schlemihl	Adelbert von Chamisso	40@
 22537	Mr. Dooley in Peace and in War	Finley Peter Dunne	8D=
 22721	Northern Nut Growers Association Report of the Proceedings at the Thirty-Eighth Annual Meeting Guelph, Ontario, September 3, 4, 5, 1947	Northern Nut Growers Association	
-22771	Cattle and Their Diseases Embracing Their History and Breeds, Crossing and Breeding, and Feeding and Management; with the Diseases to...	Robert Jennings	R
-23727	The Lost Girl	D. H. Lawrence	0>
-29888	The Hunting of the Snark: An Agony, in Eight Fits	Lewis Carroll	;83>
-34520	Bible Readings for the Home Circle		H
-37876	Teutonic Mythology: Gods and Goddesses of the Northland, Vol. 1	Viktor Rydberg	:
-42880	Philosophy and the Social Problem	Will Durant	DGO
-42890	The Paris Sketch Book of Mr. M. A. Titmarsh; and the Irish Sketch Book	William Makepeace Thackeray	8DF>
-43352	A History of English Versification	J. Schipper	;
-44900	The Life of Sir John Falstaff	Robert B. Brough	80>
-45968	The art of the book	Charles Holme, August Brunius	J
-71805	Woman	Anthony M. Ludovici	G
-441	New Poems, and Variant Readings	Robert Louis Stevenson	;>
-1439	Dreams	Olive Schreiner	;>
-2744	Mary Stuart Celebrated Crimes	Alexandre Dumas	7?
-8688	The Eleven Comedies, Volume 1	Aristophanes	8<2
-16900	The First Book of Farming	C. L. Goodrich	T
-19400	History Of Egypt, Chaldæa, Syria, Babylonia, and Assyria, Volume 1 (of 12)	G. Maspero	U
-20982	Memoirs of the Courts and Cabinets of George the Third From the Original Family Documents, Volume 1	Richard Plantagenet Temple Nugent Brydges Chandos Grenville, Duke of Buckingham and Chandos	ZX^
-22186	For the Liberty of Texas	Edward Stratemeyer	730=
-24842	The Defence of Duffer's Drift	E. D. Swinton	<\
-32308	Library of the World's Best Literature, Ancient and Modern — Volume 12	Charles Dudley Warner, Hamilton Wright Mabie	2
-39581	Life of Frederick Courtenay Selous, D.S.O., Capt. 25th Royal Fusiliers	John Guille Millais	C3>
-46451	Nasby in Exile or, Six Months of Travel in England, Ireland, Scotland, France, Germany, Switzerland and Belgium, with many things not of...	David Ross Locke	8F=
-46954	The Story of Siena and San Gimignano	Edmund G. Gardner	F[V
-47757	A Manual of Philippine Birds	Richard C. McGregor	P
-50008	The Kacháris	Sidney Endle	
-52168	Godey's Lady's Book, Vol. 48, February, 1854	Various	>E
-61428	With Lawrence in Arabia	Lowell Thomas	C_[X\
-79013	Spring fire	Vin Packer	
-680	The Golden Threshold	Sarojini Naidu	;
-1599	Cinderella; Or, The Little Glass Slipper, and Other Stories	Anonymous	9:
