@@ -15,7 +15,7 @@ Community-maintained JavaScript extensions for [Mangayomi](https://github.com/ko
 | [MangaOni](https://manga-oni.com) | Manga | Spanish (`es`) | `0.2.0` | Functional |
 | [Marmota Comics](https://marmota.me) | Manga (comics) | Spanish (`es`) | `0.1.0` | Functional |
 | [ReadComicsOnline](https://readcomicsonline.lol) | Manga (comics) | English (`en`) | `0.1.0` | Functional |
-| [MegaBanana](https://megabanana.mx) | Manga (comics) | Spanish (`es`) | `0.1.0` | Experimental |
+| [MegaBanana](https://megabanana.mx) | Manga (comics) | Spanish (`es`) | `0.1.0` | Functional |
 | [JKAnime](https://jkanime.net) | Anime | Spanish (`es`) | `0.3.0` | Working / Tested in-app |
 | [Project Gutenberg](https://www.gutenberg.org) | Novel (books) | Spanish (`es`) by default, plus English and others | `0.1.1` | Functional |
 
@@ -245,7 +245,7 @@ Tested on Mangayomi 0.9.97 for Android and Windows (beta). Also verified with a 
 
 **Version:** `0.1.0`  
 **Language:** Spanish (`es`)  
-**Status:** Experimental  
+**Status:** Functional  
 **Content rating:** NSFW / 18+ (some comics are for adults; the site does not flag them)
 
 A JavaScript extension integrating MegaBanana's comics in Spanish (Marvel, DC, Image, and other publishers) into Mangayomi through the site's public API.
@@ -258,7 +258,7 @@ A JavaScript extension integrating MegaBanana's comics in Spanish (Marvel, DC, I
 
 #### Tested Functionality
 
-Verified with a Node.js test harness against the live site: full catalog, search, filter, details, and chapter images. Not yet tested in the app.
+Verified with a Node.js test harness against the live site: full catalog, search, filter, details, and chapter images. Also tested in the app.
 
 #### Known Limitations
 
