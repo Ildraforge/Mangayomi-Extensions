@@ -152,5 +152,27 @@
     "additionalParams": "",
     "sourceCodeLanguage": 1,
     "notes": "Anime subtitulado en español. Catálogo completo con filtros y servidor Magi."
+  },
+  {
+    "name": "Project Gutenberg",
+    "id": 846203175,
+    "baseUrl": "https://www.gutenberg.org",
+    "lang": "es",
+    "typeSource": "single",
+    "iconUrl": "https://www.gutenberg.org/gutenberg/apple-icon.png",
+    "dateFormat": "",
+    "dateFormatLocale": "",
+    "isNsfw": true,
+    "hasCloudflare": false,
+    "sourceCodeUrl": "https://raw.githubusercontent.com/Ildraforge/Mangayomi-Extensions/main/javascript/novel/src/es/gutenberg.js",
+    "apiUrl": "",
+    "version": "0.1.1",
+    "isManga": false,
+    "itemType": 2,
+    "isFullData": false,
+    "appMinVerReq": "0.5.0",
+    "additionalParams": "",
+    "sourceCodeLanguage": 1,
+    "notes": "Libros de dominio público. Abre en español; el filtro Idioma da acceso al catálogo en inglés y otros idiomas."
   }
 ]

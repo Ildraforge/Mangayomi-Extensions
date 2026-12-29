@@ -1,0 +1,96 @@
+#1	95	2026-12-28
+78123	Un pis al ensanche	José Feliú y Codina	
+76140	L'esca del pecat	M. Figuerola Aldroféu	60
+27142	Contes D'Andersen	H. C. Andersen	19:?
+56856	L'auca del senyor Esteve ab redolins dibuixats per en Ramón Casas; escrits per en Gabriel Alomar	Santiago Rusiñol	0
+75328	Els vells	Ignasi Iglesias	<
+30890	Les Aventures De Tom Sawyer	Mark Twain	9302=
+73278	Lo catalanisme	Valentí Almirall	[OM
+19664	Els Deu Mil And Vida D'artaxerxes, Per Plutarc	Xenophon, Plutarch	U\
+52409	Visions & Cants	Joan Maragall	;:
+17219	La creació d'Eva i altres contes	Josep Carner	1
+74649	El meu amic Pellini i altres contes	Prudenci Bertrana	
+76248	La reina del cor	Ignasi Iglesias	5<
+73408	Josafat	Prudenci Bertrana	0
+17046	Les alegres comares de Windsor	William Shakespeare	<2
+75809	Jesús que torna	Angel Guimerá	<
+29944	Tres Homes Dins D'una Barca (Sense comptar-hi el gos)	Jerome K. Jerome	80>
+74729	La colla d'en Pep Mata; o, "Els martirs de l'Inquisició"	Ignasi Iglesias	8<
+74541	Les ales d'Ernestina	Prudenci Bertrana	
+11306	Catalanisches Streitgedicht zwischen En Buc und seinem Pferd	Wendelin Foerster	;8
+20253	Llibre D'històries	Raimón Casellas	1
+75635	La resclosa	Ignasi Iglesias	<
+76026	Lo rondallayre, Tercera série	Francesc Maspons i Labrós	1:
+63871	El "Tirant lo Blanch" i "D. Quijote de La Mancha"	J. Givanel Mas	B
+74468	Lladres	Ignasi Iglesias	
+74159	Els aucells més útils a la agricultura de Catalunya	Emili Tarré	P
+73457	L'apotecari de Malgrat	Teodoro Baró	8<
+76390	Matrimonis a Montserrat ó Buscant la perduda	Conrad Roure	8<
+74795	Gala Placidia	Angel Guimerá	7<
+22045	La festa dels reis Lo que vulgueu	William Shakespeare	58<2>
+52673	Els habitants de la lluna	Joseph Morató	0
+75521	Les gràcies de l'Empordà	Pere Coromines	DF
+75701	Els sots feréstechs	Raimón Casellas	0
+75409	Lo rondallayre	Francesc Maspons i Labrós	1:
+14816	La Mare-Balena	Víctor Català	0
+72977	La barca dels afligits	Apeles Mestres	<
+75136	La orfaneta de Menargues; o, Catalunya agonisant	Antoni de Bofarull	70
+72794	El cor del poble	Ignasi Iglesias	<
+74410	Horacianes	Miquel Costa i Llobera	;
+75945	Vilaniu	Narcís Oller	0
+76831	Cap al tard	Joan Alcover	;
+77486	Aigües encantades	Joan Puig i Ferreter	
+26502	Tres anglesos s'esbargeixen	Jerome K. Jerome	80
+75308	La pena de mort	Gabriel Alomar	G
+17583	Els Herois	Prudenci Bertrana	0
+23021	Sang Nova Novel, la muntanyenca (Volumes 1 and 2)	Marià Vayreda	0
+73060	La bona gent	Santiago Rusiñol	<
+73777	Andrónica	Angel Guimerá	7<
+73676	La montanya d'amethystes	Guerau de Liost	;
+35817	Tradicions religiosas de Catalunya	Agna de Valldaura	:]H
+74097	El mètode objectiu	Ramón Turró	IG
+76894	Llibre d'horas	Apeles Mestres	;
+75037	Escenas de la vida pagesa	Joaquim Riera i Bertran	0
+76957	Ja hi van al África	J. A. Ferrer Fernández	<
+77581	L'ignoscenta	Joan Puig i Ferreter	
+15346	Pinya de Rosa. Volume 1, Books 1-3	Joaquín Ruyra	0
+20658	En Pere i altres contes	Claudi Planas i Font	1
+15347	Pinya de Rosa. Volume 2, Book 4	Joaquín Ruyra	30
+73961	Costums típicas de la ciutat de Valls	Josep Aladern	:_
+75579	La morta	Pompeu Crehuet i Pardas	<
+76492	L'heréu Noradell	Carles Bosch de la Trinxeria	0
+72925	L'hostal de la Bolla	Miquel dels Sants Oliver	0
+24729	Paulina Buxareu	Josep Maria de Sagarra	0
+32691	El Tresor del Vell Cavaller	Erckmann-Chatrian	30
+14768	La Parada	Joaquín Ruyra	0
+73502	Las esposallas de la morta	Víctor Balaguer	<
+56866	Enllà: Poesies	Joan Maragall	;
+78837	Lo ferrer de tall	Frederic Soler i Hubert	
+77624	Mariners catalans célebres	Lluís Maria Soler y Puig	
+27536	El Marxant de Venecia	William Shakespeare	<2>
+77439	Gent d'ara	Eduard Coca i Vallmajor	
+17819	L'amic Fritz	Erckmann-Chatrian	80?
+77084	La peste gròga	Pere d'Alcàntara Penya	8<
+72856	L'escanya-pobres	Narcís Oller	0
+77061	Nausica	Joan Maragall	<:
+77233	La mare eterna	Ignasi Iglesias	
+73161	La Montserrat	Dolores Monserdá de Maciá	0
+77352	La neboda	Teodoro Baró	
+34249	Los Cent Conçeyls del Conçeyl de Cent	Pompeyo Gener	DVGH
+18198	Els camins del paradís perdut	Llorenç Riber	0:
+22296	Un tros de paper Two Volumes	Carles Riba, Conrad Roure	8D[
+25443	Arran del Cingle	Joseph Morató	0
+78990	En Mitja-galta	Joan Pons i Massaveu	
+36231	L'Abrandament	Carles Soldevila	0
+77135	Narracions estranyes	Antoni Careta y Vidal	
+79083	Arrels mortes	Joan Puig i Ferreter	
+74977	La taverna intel·lectual	Pompeyo Gener	C
+77898	Lo Rector de Vallfogona	Frederic Soler i Hubert	
+17410	Ànimes atuïdes	Josep Roig i Raventós	0
+18737	Argelaga florida	Josep Roig i Raventós	0
+77962	Els fills	J. Puig I.	
+78597	La Sirena	Josep Pin i Soler	
+78392	L'estudiant de la Garrotxa	Josep Berga i Boix	
+78279	¡Africa!	A. Ferrer i Codina	
+78712	Una nit de carnaval	Joaquín Dimas	
+78453	Els idols	Carme Karr	

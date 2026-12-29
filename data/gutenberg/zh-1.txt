@@ -1,0 +1,443 @@
+#1	442	2026-12-28
+23962	西遊記	Cheng'en Wu	43:
+24264	紅樓夢	Xueqin Cao	0
+23950	三國志演義	Guanzhong Luo	73:2
+23863	水滸傳	Nai'an Shi	7:2
+23839	論語	Confucius	2G
+4094	The Chinese Classics — Volume 1: Confucian Analects	James Legge	GH
+49965	Dao De Jing: A Minimalist Translation	Laozi	
+23910	封神演義	Xixing Lu	7:
+27166	吶喊	Xun Lu	1
+25328	豆棚閒話	Ainajushi	D
+24183	宋史	Tuotuo	_U^\
+7337	道德經	Laozi	GH
+24032	儒林外史	Jingzi Wu	7
+25271	朝花夕拾	Xun Lu	D
+25288	山海經	Anonymous	:
+25501	易經	Anonymous	2GH
+25124	老殘遊記	E Liu	0
+24226	史記	Qian Sima	_
+52200	金瓶梅	Xiaoxiaosheng	0
+51828	聊齋志異	Songling Pu	1:
+24141	警世通言	Menglong Feng	1:
+27582	喻世明言	Menglong Feng	70
+23864	孫子兵法	Sunzi	U\G
+23818	鏡花緣	Ruzhen Li	0:
+24239	醒世恆言	Menglong Feng	1:
+25332	阿Ｑ正傳	Xun Lu	0
+23873	詩經	Anonymous	;
+24230	今古奇觀	Baowenglaoren	0:
+52323	唐诗三百首	Hengtangtuishi	;
+25192	浮生六記	Fu Shen	7
+25245	子不語	Mei Yuan	1:
+25606	三國志	Shou Chen	U
+24178	孟子	Mencius	UG
+24042	徬徨	Xun Lu	0
+24047	世說新語	Yiqing Liu	1G
+25142	王陽明全集	Yangming Wang	DGH
+23835	隋唐演義	Renhu Chu	7
+23850	老殘遊記	E Liu	0
+23817	閱微草堂筆記	Yun Ji	:D
+25130	夜雨秋燈錄	Ding Xuan	0
+24049	韩非子	Fei Han	GM
+25716	灵历集光	Shangjie Song	C_H
+25349	東周列國志	Menglong Feng	7
+25376	三俠五義	Yukun Shi	70
+24059	淮南子	An Liu	DGH
+23841	漢書	Gu Ban	_
+3100	The Chinese Classics: with a translation, critical and exegetical notes, prolegomena and copious indexes (Shih ching. English) — Volume 1	James Legge	2GH
+25327	兒女英雄傳	Wenkang	70
+25273	天工開物	Yingxing Song	WT
+24156	中國十大禁書之國色天香	Jingsuo Wu	0
+24099	二十年目睹之怪現狀	Jianren Wu	70
+25559	中國小說史略	Xun Lu	B_
+25362	搜神記	Bao Gan	:
+25225	古文觀止	Chengquan Wu, Dazhi Wu	DU
+12479	三字經	Anonymous	9G
+25128	孽海花	Pu Zeng	0
+25517	傳習錄	Yangming Wang	G
+24138	官場現形記	Boyuan Li	0
+23876	徐霞客遊記	Hongzu Xu	3F
+24050	菜根譚	Zicheng Hong	DG
+27686	狄公案	Anonymous	60
+23825	施公案	Anonymous	76
+26729	二刻拍案驚奇	Mengchu Ling	1:
+7209	鬼谷子	Guiguzi	DGM
+24039	老子	Laozi	GH
+25242	野草	Xun Lu	D
+27016	Eight dwelling places of Buddhist immortals	Five colors stone	7:
+24162	二刻拍案惊奇	Mengchu Ling	1
+23822	文心雕龍	Xie Liu	BDG
+25393	施公案	Anonymous	760
+24137	東京夢華錄	Yuanlao Meng	U
+27636	沉沦	Dafu Yu	0
+24240	墨子	Di Mo	G
+23849	牡丹亭	Xianzu Tang	45<
+24272	傷寒論	Zhongjing Zhang	R
+25162	池北偶談	Shizhen Wang	_X
+38585	Study of Inner Cultivation	Anonymous	GH
+57248	初刻拍案驚奇	Mengchu Ling	12
+25262	日知錄	Yanwu Gu	_GH
+24136	左傳	Ming Zuoqiu	U\
+26161	醒世姻緣	Songling Pu	0:
+24048	禮記	Anonymous	GH
+24169	李太白集	Bai Li	;
+23906	西廂記	Shifu Wang	5<
+25314	荀子集解	Xianqian Wang	DG
+25146	山水情	Anonymous	750
+25286	歡喜冤家	Xihuyuyinzhuren	70
+26872	海上花列傳	Bangqing Han	0
+24112	人間詞話	Guowei Wang	D
+27292	夢溪筆談	Kuo Shen	_
+12408	周髀算經	Unknown	
+7341	列子	Liezi	GH
+25401	陶庵夢憶	Dai Zhang	CD
+25217	水滸後傳	Chen Chen	7
+25377	鏡花緣	Ruzhen Li	40:
+52206	隨園詩話	Mei Yuan	;D
+23844	六祖壇經	Huineng	H
+25423	狂人日記	Xun Lu	0
+54756	官場現形記	Boyuan Li	0
+25297	狂人日記	Xun Lu	0
+24225	戲中戲	Aiyuezhuren	0
+27332	後西游記	Xuahua Biao	40:
+26970	彭公案	Tanmengdaoren	70
+25202	補紅樓夢	Langhuanshanqiao	0:
+23938	木蘭奇女傳	Anonymous	70
+25346	南腔北調集	Xun Lu	D
+23833	商君書	Yang Shang	UGM
+23824	說唐	Guanzhong Luo	7:
+27026	豔異編	Shizhen Wang	50:
+27218	臺灣外紀	Risheng Jiang	_X\
+12407	兵法 (Bīng Fǎ)	Sunzi	U\
+27107	金雲翹傳	Qingxincairen	7
+24041	洛神賦	Zhi Cao	;:
+25397	論衡	Chong Wang	G
+7367	管子	Zhong Guan	GM
+24098	金剛般若波羅蜜經	Kumārajīva, Kunshan Huang	GH
+25379	文明小史	Boyuan Li	0
+25350	蕩寇志	Wanchun Yu	70
+25315	續子不語	Mei Yuan	1:
+24231	韓湘子全傳	Erzeng Yang	4:
+26739	雪月梅傳	Lang Chen	7
+7376	中庸 章句	Xi Zhu	GH
+25696	抱朴子	Hong Ge	GH
+27330	綠牡丹	Anonymous	70
+27858	黄帝宅經	Unknown	LGH
+23585	佛說四十二章經	Buddha	GH
+24234	桃花扇	Shangren Kong	7<
+24027	醉醒石	Donglugukuangsheng	7
+25521	玉梨魂	Zhenya Xu	0
+25196	百家姓	Anonymous	;
+26920	鹽鐵論	Kuan Huan	UGMN
+25229	飛龍全傳	Xuan Wu	7
+24051	李娃傳	Xingjian Bai	70
+57227	平妖傳	Guanzhong Luo, Menglong Feng	430:
+25252	貞觀政要	Jing Wu	_VG
+23877	玉嬌梨	Tianhuazangzhuren	7
+7317	夢溪筆談, Volume 01-26	Kuo Shen	DUG
+24037	顔氏家訓	Zhitui Yan	UG
+24185	比目魚	Aiyuezhuren	0
+7375	大學 章句	Xi Zhu	GH
+25134	九尾狐	Pinghuazhuren	0:
+25558	呻吟語	Kun Lü	G
+23855	明夷待訪錄	Zongxi Huang	_G
+24028	東坡樂府	Shi Su	;
+24060	李太白集	Bai Li	;
+24038	孫子算經	Sunzi	
+25187	花月痕	Zi'an Wei	0
+25392	西湖二集	Qingyuan Zhou	7:
+25602	蘭花夢奇傳	Yinmeishanren	0
+23838	楊家將	Damu Xiong	_^\
+23907	無聲戲	Yu Li	0
+25249	近思錄	Xi Zhu, Zuqian Lü	_GH
+54494	海公案	Anonymous	70
+24114	東坡志林	Shi Su	DF
+25391	甌北詩話	Yi Zhao	D
+24233	東度記	Qingxidaoren	0G
+25422	玉樓春	Baiyundaoren	70
+25375	諧鐸	Qifeng Shen	0:
+7458	顔氏家訓	Zhitui Yan	DG
+25380	閒情偶寄	Yu Li	0
+27414	好逑傳	Mingjiaozhongren	7
+25352	長恨歌	Juyi Bai	;2
+54433	西海紀遊草	Zhen Lin	FYX
+24021	杜騙新書	Yingyu Zhang	168
+24111	竹書紀年	Unknown	U
+54567	二十年目睹之怪現狀	Jianren Wu	0
+24184	千字文	Xingsi Zhou	;G
+7406	茶經	Yu Lu	VQTG
+24229	舊唐書	Xu Liu	_^\
+25471	闲情偶寄	Yu Li	D
+26888	本草備要	Ang Wang	RP
+25543	蜃樓志	Yulinglaoren	0
+7420	幽夢影	Chao Zhang	G
+23823	弟子規	Yuxiu Li	GH
+23913	莊子的故事	Ye Song	:G
+28714	唐才子傳	Wenfang Xin	;C_
+26904	天豹圖	Unknown	7
+52276	竇娥冤	Hanqing Guan	B<
+7219	尉繚子	Liao Wei	\G
+25421	圍爐夜話	Yongbin Wang	DG
+7217	人物志	Shao Liu	GO
+25246	琵琶記	Ming Gao	<
+43009	古詩十九首	Tong Xiao	;
+24029	冷眼观	Junqing Wang	0
+4580	粉妝樓	Guanzhong Luo	70
+25399	石點頭	Tianranchisou	70
+25160	三字經	Yinglin Wang	9G
+27329	唐鍾馗平鬼傳	Dongshanyunzhongdaoren	74:
+24327	何典	Nanzhuang Zhang	80:
+7221	文淵閣四庫全書	Various	_G
+24273	西湖佳話	Langzi, pseud. Mo	7:
+25414	列仙傳	Xiang Liu	C:
+2090	Peach Blossom Shangri-la: Tao Hua Yuan Ji	Qian Tao	:2
+7260	搜神記 volume 1-3	Bao Gan	:
+27165	西湖夢尋	Dai Zhang	DF_
+24232	孝經	Unknown	GH
+23865	恨海	Jianren Wu	70
+25168	鬼谷子	Guiguzi	G
+7271	搜神記 volume 11-14	Bao Gan	:
+7349	孫子兵法道家新註解	Jingwu Tang	\G
+24224	平山冷燕	Tianhuazangzhuren	70
+27399	麟兒報	Anonymous	0:
+23949	茶經	Yu Lu	_Q
+25360	孟子字義疏證	Zhen Dai	GH
+7216	公孫龍子	Long Gongsun	G
+27082	楊家將演義	Damu Xiong	7:
+27403	清代野记	Zuoguanlaoren	_^
+24110	歐遊雜記	Ziqing Zhu	F
+56202	拾遺記	Jia Wang, Zhiping Qi	:U
+24058	穆天子传	Pu Guo	:U
+7340	六韜	Shang Lü	\G
+24733	辛棄疾詞選	Qiji Xin	;
+25137	玉蟾記	Tongyuanzi	74:
+23911	國語	Ming Zuoqiu	_UG
+24040	菜根譚前後集	Zicheng Hong	G
+23814	賈誼新書	Yi Jia	UGM
+23816	朱子治家格言	Yongchun Zhu	G
+52275	孔雀東南飛	Unknown	;:
+24139	官場現形記	Boyuan Li	0
+7218	三略	Shigong Huang	U\GM
+23915	虬髯客傳	Guangting Du	7
+23983	斷鴻零雁記	Manshu Su	0
+25367	漱玉詞	Qingzhao Li	;
+52271	漢武帝別國洞冥記	Xian Guo	:U
+23908	夢中緣	Xiuxing, jin shi Li	750
+7332	說苑	Xiang Liu	G
+25385	春秋繁露	Zhongshu Dong	UGH
+24004	竇娥寃	Hanqing Guan	<
+30460	出師表	Liang Zhuge	DU
+25368	西京雜記	Hong Ge	U^
+24316	花間集	Chongzuo Zhao	;
+27145	殘唐五代史演義傳	Guanzhong Luo	7:
+25323	狐狸緣全傳	Zuiyueshanren	0:
+52270	長生殿	Sheng Hong	<:
+25250	合錦回文傳	Yu Li	70
+25417	李賀詩選	He Li	;
+27092	括異志	Shizheng Zhang	:
+25125	明皇雜錄	Chuhui, jin shi Zheng	V^
+7266	搜神後記	Qian Tao	:
+24228	列女傳	Xiang Liu	CU
+27459	耳食錄	Jun Yue	14:
+23867	斬鬼傳	Zhang Liu	0:
+25260	豐收	Zi Ye	0
+25263	周禮	Gong Zhou	UM
+23981	瀛涯勝覽	Huan Ma	F_
+27216	斬鬼傳	Zhang Liu	430:
+25228	樂章集	Yong, jin shi Liu	;
+52280	明鏡公案	Unknown	60
+67976	故事新讀本: 第一冊	Yiming Wang	9:
+27217	牛郎織女傳	Mingshi Zhu	0:
+25287	續世說	Pingzhong Kong	_G
+26746	分甘余話	Shizhen Wang	CD
+25131	吳越春秋	Ye Zhao	:U
+25431	歸田錄	Xiu Ouyang	C_
+7290	韓詩外傳, Complete	Ying Han	DUG
+26979	海島算經	Hui Liu	
+25298	郁離子	Ji Liu	DG
+25347	貞觀政要	Jing Wu	_G
+23854	文子	Jian Xing	GH
+25247	李義山詩集	Shangyin Li	;
+52269	幼學瓊林	Yunsheng Cheng	_GH
+25289	滄浪詩話	Yu Yan	;D
+27263	張載集	Zai Zhang	DG
+25248	平妖傳	Guanzhong Luo	74:
+27207	封氏聞見記	Yan, jin shi Feng	_]GH
+25226	負曝閒談	Quyuan	0
+27581	吳船錄	Chengda Fan	F
+24068	燕丹子	Anonymous	7:
+7454	顔氏家訓 — Volume 01 and 02	Zhitui Yan	VG
+23878	人間樂	Tianhuazangzhuren	0
+27088	南部新書	Yi, jin shi Qian	_G
+23909	韓詩外傳	Ying Han	DUG
+23945	新序	Xiang Liu	UGH
+23951	西京雜記	Xin Liu	U
+7273	搜神記 volume 18-20	Bao Gan	:
+27398	雞肋編	Chuo Zhuang	_G
+25381	幽夢影	Chao Zhang	DG
+25123	脾胃論	Gao Li	R
+23912	千字文	Xingsi Zhou	;
+26931	風月夢	Hanshangmengren	0
+29032	海國春秋	Ji Wang	7
+25369	金石緣	Jingtianzhuren	0
+25402	九命奇冤	Jianren Wu	60
+7270	搜神記 volume 4-10	Bao Gan	:
+24295	遊仙窟	Zhuo Zhang	450:
+25251	八段錦	Xingshijushi	0
+26922	春柳鶯	Nanbeiheguanshizhe	0
+27060	Qing Lou Meng Qi Hong Xiao Shi	Tao Zor	0
+7313	夢溪筆談, Volume 07-10	Kuo Shen	_G
+25147	黃繡球	Yisuo	0
+25365	顔氏家訓	Zhitui Yan	DG
+23840	近思錄	Xi Zhu	GH
+27017	尹文子	Wen Yin	GM
+25280	大唐新語	Su Liu	_G
+7483	管子 — Volume 01 : Chapters 1-5	Zhong Guan	UGM
+25324	玉台新詠	Ling Xu	;
+27023	白圭志	Xiangchuan Cui	7
+24422	定情人	Tianhuazangzhuren	50
+27123	水調歌頭	Shi Su	;
+27291	文中子中說	Tong Wang	UG
+27294	方言	Xiong Yang	
+25284	五鳳吟	Yunyangchichidaoren	0
+25169	關尹子	Xi Yin	GH
+4572	粉妝樓1-10回	Guanzhong Luo	70
+25329	春秋配	Unknown	0
+27122	老學庵筆記	You Lu	D_V
+24079	商界現形記	Tianzhuisheng	0
+27402	風流悟	Zuohuasanren	70
+26738	畫圖緣	Tianhuazangzhuren	70
+26921	引鳳蕭	Banyunyou	7
+27331	飛跎全傳	Zou Bixian	30
+4579	粉妝樓71-80回	Guanzhong Luo	70
+7316	夢溪筆談, Volume 22-26	Kuo Shen	D_
+25219	花月痕	Zi'an Wei	70
+25321	蘇洵集	Xun Su	GM
+7220	竹齋集	Mian Wang	;
+27596	隋唐嘉話	Su Liu	_
+7215	鄧析子	Xi Deng	GM
+25236	筠州黃檗山斷際禪師傳法心要	Huangbo	GH
+4578	粉妝樓61-70回	Guanzhong Luo	70
+25167	司馬法	Rangju Sima	\G
+23843	明月台	Gui Weng	0:
+24075	千字文	Xingsi Zhou	;G
+24170	常言道	Luopodaoren	0
+26871	粉妝樓全傳	Guanzhong Luo	73
+27119	比目魚	Aiyuezhuren	0
+54784	大唐三藏取經詩話	Various	;3:
+24294	警悟鐘	Yunyangchichidaoren	80
+25214	劍俠傳	Shizhen Wang	30
+7418	幽夢影 — Part 1	Chao Zhang	DG
+26997	朝野僉載	Zhuo Zhang	_
+4574	粉妝樓21-30回	Guanzhong Luo	7
+23834	青箱雜記	Chuhou, jin shi Wu	_
+56291	老殘遊記續集	E Liu	0
+23948	高士傳	Mi Huangfu	_G
+25194	飲水詞集	Xingde Nalan	;
+25243	海遊記	Wugenzi	30
+4573	粉妝樓11-20回	Guanzhong Luo	7:
+7331	說苑, Volume 17-20	Xiang Liu	G
+27172	庚巳編	Can Lu	7:
+43010	竹葉亭雜記	Yuanzhi Yao	_
+24143	星槎勝覽	Xin Fei	F_
+25561	癡人說夢記	Sheng Lü	80
+7455	顔氏家訓 — Volume 03 and 04	Zhitui Yan	G
+25259	公墓	Shiying Mu	1
+25374	孔叢子	Fu Kong	GH
+23842	楊家將	Damu Xiong	73
+24144	瀛涯勝覽	Huan Ma	FW
+25348	雙鳳奇緣	Xueqiaozhuren	75
+25366	慎子	Dao Shen	G
+7272	搜神記 volume 15-17	Bao Gan	:
+27104	歸蓮夢	Su'anzhuren	70
+24113	九命奇冤	Jianren Wu	76
+29079	五色石	ju ren Wuseshizhuren	750:
+52278	幽明錄	Yiqing Liu	:
+24227	情變	Jianren Wu	0:
+25173	北夢瑣言	Guangxian Sun	U
+26748	幻中游	Yanxiazhuren	7
+27753	一枕奇	Huayangsanren	0:
+7408	申鑒	Yue Xun	GM
+23982	星槎勝覽	Xin Fei	FW
+25223	俗話傾談	Binru Shao	0
+24154	癡人說夢記	Sheng Lü	80
+25237	快士傳	ju ren Wuseshizhuren	70
+25279	錦香亭	Su'anzhuren	75
+51620	爾雅	Unknown	
+54777	天妃顯聖錄	Yao Yu Lin, Qi You Huang	:]
+26877	珍珠舶	Yuanhuyanshuisanren	0
+25195	風月鑒	Yitang Wu	0
+25218	六一詞	Xiu Ouyang	;
+4577	粉妝樓51-60回	Guanzhong Luo	73:
+7315	夢溪筆談, Volume 17-21	Kuo Shen	D_JG
+52267	鶯鶯傳	Zhen Yuan	50
+7312	夢溪筆談, Volume 01-06	Kuo Shen	D_GH
+27108	醒夢駢言	Juqizi	0
+27204	滿江紅	Fei Yue	;
+38580	True Heart/Mind	Sengcan	;GH
+26932	治世餘聞	Hongmo Chen	_^
+26887	桯史	Ke Yue	_VW]G
+57278	青樓夢	Da Yu	50
+23947	蜀碧	Zunsi, jin shi Peng	_\
+7330	說苑, Volume 13-16	Xiang Liu	UG
+25498	佛說無量壽經	Sanghavarman	H
+4575	粉妝樓31-40回	Guanzhong Luo	0
+25649	巧聯珠	Yanxiayishi	70
+27734	合浦珠	Yuanhuyanshuisanren	70
+7329	說苑, Volume 9-12	Xiang Liu	UG
+26886	梁公九諫	Unknown	U^\
+7457	顔氏家訓 — Volume 07	Zhitui Yan	JG
+24142	轟天雷	Guxiang Tenggu	0
+52238	枕中記	Jiji Shen	0:
+7314	夢溪筆談, Volume 11-16	Kuo Shen	_VMN
+43014	晁氏儒言 一卷	Yuezhi Chao	UG
+23914	山水小牘	Mei Huangfu	1:
+27768	瞎騙奇聞	Jianren Wu	0
+7419	幽夢影 — Part 2	Chao Zhang	;G
+23827	胡涂世界	Jianren Wu	0
+25460	詩品	Rong Zhong	D
+7407	棋經	Ni Zhang	TSG
+24052	玉壺淸話	Wenying	W]^
+25636	玉雙魚	Tianhuazangzhuren	0
+24223	小爾雅	Fu Kong	
+27059	Hu Die Mei Yuan Yang Meng	Nanyuedaoren	0
+7328	說苑, Volume 5-8	Xiang Liu	UG
+25557	臺灣通史 唐山過海的故事	Heng Lian	_UWX
+7289	韓詩外傳, Vol. 9-10	Ying Han	DG
+27105	玉支机	Tianhuazangzhuren	0
+24106	安樂集	Daochuo	VH
+26873	龍川詞	Liang Chen	;
+7286	韓詩外傳, Vol. 3-4	Ying Han	DUG
+24193	燕子箋	Dacheng Ruan	75
+26737	幽閨記	Hui Shi	<
+7456	顔氏家訓 — Volume 05 and 06	Zhitui Yan	G
+25231	遊仙窟	Zhuo Zhang	50:
+27185	宛如約	Xihuazhuren	0
+7285	韓詩外傳, Vol. 1-2	Ying Han	UG
+7383	商子	Yang Shang	GM
+30544	五孝傳	Qian Tao	CGH
+54670	裨海紀遊	Yonghe Yu	FW
+27148	蕉葉帕	Ben Shan	450:
+25253	杜陽雜編	E, jin shi Su	:U
+25161	魏鄭公諫錄	Fangqing Wang	_V
+27328	駐春園小史	Wuhangyeke	70
+27415	殺子報	Lingyanqiaozi	70
+25121	花外集	Yisun Wang	;
+27302	鄰女語	Youhuanyusheng	70
+4576	粉妝樓41-50回	Guanzhong Luo	7
+27171	鬼谷四友志	Jingchang Yang	7:
+7342	詩品	Rong Zhong	;D
+7288	韓詩外傳, Vol. 7-8	Ying Han	UG
+7468	搜神後記. Selections. 1985	Qian Tao	1:
+7287	韓詩外傳, Vol. 5-6	Ying Han	;UG
+52199	漢宮秋	Zhiyuan Ma	7<:
+7484	管子 — Volume 02 : Chapters 6-10	Zhong Guan	UGM
+7327	說苑, Volume 1-4	Xiang Liu	UG
+26876	文子	Unknown	GH
+27184	癡人福	Plum Rocky Mountain	80
+30465	御製廣寒殿記	Emperor of China Ming Xuanzong, Jiao Wei	W^LG
+27087	Wu De Ji	Guang Wei Liu	:_
+54820	Brief Account of the English Character	Charles Marjoribanks	Z[X
+62791	滬語開路 = Conversational Exercises in the Shanghai Dialect	Jay William Crofoot, Frank Joseph Rawlinson	
+57238	白兔記	I Ming	7<

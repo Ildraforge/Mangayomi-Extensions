@@ -1,0 +1,655 @@
+#1	654	2026-12-28
+62383	A Biblia Sagrada, Contendo o Velho e o Novo Testamento	João Ferreira d' Almeida	H
+55752	Dom Casmurro	Machado de Assis	0
+31552	Novo dicionário da língua portuguesa	Cândido de Figueiredo	
+3333	Os Lusíadas	Luís de Camões	;2
+54829	Memorias Posthumas de Braz Cubas	Machado de Assis	0
+23400	A Lenda da Meia-Noite	Manuel Pinheiro Chagas	50:
+40409	Os Maias: episodios da vida romantica	Eça de Queirós	0
+22044	Indice chronologico dos factos mais notaveis da Historia do Brasil desde seu descobrimento em 1500 até 1849	Agostinho Marques Perdigão Malheiro	_
+33056	Historias Sem Data	Machado de Assis	B1
+21406	Novelas do Minho	Camilo Castelo Branco	0
+23145	A Illustre Casa de Ramires	Eça de Queirós	0
+22015	As Minas de Salomão	H. Rider Haggard	30
+24919	Amor Crioulo vida argentina	Abel Acácio de Almeida Botelho	0
+23687	A Morte Vence	João José Grave	0
+25537	Paisagens da China e do Japão	Wenceslau de Moraes	B:
+26850	Viriatho: Narrativa epo-historica	Teófilo Braga	7
+31347	Contos	Eça de Queirós	1
+57001	Papeis Avulsos	Machado de Assis	1
+55682	Quincas Borba	Machado de Assis	0
+18220	A Cidade e as Serras	Eça de Queirós	0
+31971	O crime do padre Amaro, scenas da vida devota	Eça de Queirós	0
+23203	Scenas Contemporaneas	Camilo Castelo Branco	0
+24401	Viagens na Minha Terra (Completo)	João Batista da Silva Leitão de Almeida Garrett, Visconde de Almeida Garrett	F
+20874	Raios de extincta luz poesias ineditas (1859-1863)	Antero de Quental	;
+67740	Iracema com uma noticia biographica do auctor	José Martiniano de Alencar	70:
+26777	A Revolução Portugueza: O 5 de Outubro (Lisboa 1910)	Francisco Jorge de Abreu	[X^
+42942	O Primo Bazilio: Episodio Domestico	Eça de Queirós	0
+31509	Obras Completas de Luis de Camões, Tomo II	Luís de Camões	;C
+25925	Poesias	Alexandre Herculano	;
+27725	Saudades: história de menina e moça	Bernardim Ribeiro	0
+21581	Contos d'Aldeia	Alberto Leal Barradas Monteiro Braga	1
+23346	O Arrependimento	Camilo Castelo Branco	0
+69187	O Cortiço	Aluísio Azevedo	0
+27964	Portugal e Brazil: emigração e colonisação	D. A. Gomes Pércheiro	_
+28399	Four Plays of Gil Vicente	Gil Vicente	<
+28341	Da terra à lua, viagem directa em 97 horas e 20 minutos	Jules Verne	402
+22658	Visitas ao Santissimo Sacramento e a Maria Santissima para todos os dias do mez	Unknown	H
+26605	A Casa dos Fantasmas - Volume II Episodio do Tempo dos Francezes	Luiz Augusto Rebello da Silva	70
+23345	A Gratidão	Camilo Castelo Branco	0
+26338	Alguns homens do meu tempo: impressões litterarias	Maria Amalia Vaz de Carvalho	CD
+16425	Amor de Perdição: Memorias d'uma familia	Camilo Castelo Branco	0
+9654	Lendas e Narrativas (Tomo I)	Alexandre Herculano	70
+27637	A correspondência de Fradique Mendes memórias e notas	Eça de Queirós	0
+26988	Amor de Salvação	Camilo Castelo Branco	0
+20940	Claridades do sul	António Duarte Gomes Leal	;
+21290	Os Bravos do Mindello Romance Historico	Faustino da Fonseca	70
+25945	Transviado	Jaime de Magalhães Lima	50
+53101	A Mao e A Luva	Machado de Assis	0
+22622	Aves Migradoras	Fialho de Almeida	0
+26025	Carlota Angela	Camilo Castelo Branco	50
+27599	Flores do Campo	João de Deus	;
+71031	Principios e questões de philosophia politica (Vol. 1 of 2)	António Cândido	GOM
+27541	Agulha em Palheiro Quinta edição	Camilo Castelo Branco	0
+20841	Os Pobres Precedido de uma Carta-Prefacio de Guerra Junqueiro	Raul Brandão	0
+26913	O Assassino de Macario: Comedia em tres actos	Camilo Castelo Branco	8<
+67535	Triste Fim de Polycarpo Quaresma	Lima Barreto	0
+22678	13 Sonetos	Arnaldo Forte	;
+28154	Petronio Peça livremente extrahida do romance Quo Vadis de Henryk Sienkiewicz	Marcelino Mesquita	7<
+44540	Cinco minutos	José Martiniano de Alencar	0
+79326	Pau brasil	Oswaldo de Andrade	
+67724	O Guarany: romance brazileiro, Vol. 1 (of 2)	José Martiniano de Alencar	73
+38496	Ubirajara: Lenda Tupi	José Martiniano de Alencar	0:
+28122	Tractado da terra do Brasil no qual se contem a informação das cousas que ha nestas partes feito por P.º de Magalhaes	Pero de Magalhães Gandavo	F_W
+25641	Cartas de Inglaterra	Eça de Queirós	DZXM
+27155	Infelizes: Historias Vividas	Ana de Castro Osório	1
+55797	Memorial de Ayres	Machado de Assis	0
+23526	A Velhice do Padre Eterno	Abílio Manuel Guerra Junqueiro	;
+30510	Perolas e Diamantes: Contos Infantis	Jacob Grimm, Wilhelm Grimm	19:
+61653	Poesias Completas	Machado de Assis	;
+70819	Contos	Fialho de Almeida	1
+16384	O Mandarim	Eça de Queirós	0
+21209	Pátria	Abílio Manuel Guerra Junqueiro	;
+20142	Os sonetos completos de Anthero de Quental	Antero de Quental	;
+17515	A Relíquia	Eça de Queirós	0
+24833	Nova academia de pintura dedicada às senhoras portuguezas que amão ou se applicão ao estudo das Bellas Artes	Cirilo Volkmar Machado	JT
+25987	Chronica de El-Rei D. Affonso V (Vol. I)	Rui de Pina	_[X^
+27236	Os Lusíadas	Luís de Camões	;2
+37192	Obras Completas de Luis de Camões, Tomo III	Luís de Camões	;
+46860	O Napoleão de Notting Hill	G. K. Chesterton	480>
+46334	Cartilha Maternal; ou, Arte de Leitura	João de Deus	9
+24824	Os deputados brasileiros nas Côrtes Geraes de 1821	Manuel Emílio Gomes de Carvalho	YX
+30070	Bom-senso e bom-gosto carta ao excelentissimo senhor Antonio Feliciano de Castilho	Antero de Quental	DG
+26371	Nova Sapho: Tragedia Extranha	Bento de Oliveira Cardoso, Visconde de Villa-Moura	0
+15047	Bases da ortografia portuguesa	A. R. Gonçalves Viana, G. de Vasconcellos Abreu	
+67767	A Mãe	Maksim Gorky	0A
+34387	Historia de Portugal: Tomo I	J. P. Oliveira Martins	[
+67162	Helena	Machado de Assis	0
+17591	Frei Luiz de Sousa	João Batista da Silva Leitão de Almeida Garrett, Visconde de Almeida Garrett	<
+29120	A Morgadinha dos Cannaviaes (Chronica da aldeia)	Júlio Dinis	0
+25667	Hamlet: Drama em cinco Actos	William Shakespeare	<2>
+75473	Brazil, the land of rubber	Exposição internacioncal de borracha de New York Brazil. Commissão, Associação Comercial do Amazonas	_XLN
+2837	Lendas do sul	J. Simões Lopes Neto	:
+39086	Educação nova: As bases	Augusto Joaquim Alves dos Santos	I
+67780	Yayá Garcia	Machado de Assis	0
+27276	Judas: Romance lirico em quatro jornadas	Augusto de Lacerda	5<H
+8698	O Livro de Cesario Verde	Cesário Verde	;
+16429	Contos para a infância Escolhidos dos melhores auctores por Guerra Junqueiro	Abílio Manuel Guerra Junqueiro	19
+17503	Os meus amores: contos e balladas	Trindade Coelho	1
+23620	Orpheu Nº1 Revista Trimestral de Literatura	José de Almada Negreiros, Alvaro de Campos	;<0E
+63080	A cidade do vicio	Fialho de Almeida	1
+45840	Historias de Reis e Principes	Alberto Pimentel	_[X^
+23621	Orpheu Nº2 Revista Trimestral de Literatura	Alvaro de Campos, Violante Cisneiros	;E
+57895	Os Trabalhadores do Mar	Victor Hugo	0?
+67725	O Guarany: romance brazileiro, Vol. 2 (of 2)	José Martiniano de Alencar	30
+29394	Historia alegre de Portugal: leitura para o povo e para as escolas	Manuel Pinheiro Chagas	_
+20783	Como eu atravessei Àfrica do Atlantico ao mar Indico, volume segundo	Alexandre Alberto da Rocha de Serpa Pinto	F_
+20508	Como eu atravessei Àfrica do Atlantico ao mar Indico, volume primeiro	Alexandre Alberto da Rocha de Serpa Pinto	F_
+17610	Livro de Máguas	Florbela Espanca	;
+69459	Noticias de Portugal	Manoel Severim de Faria	_
+69878	Mappa de Portugal antigo, e moderno, tomo 1 (of 3): Parte I, II	João Bautista de Castro	[
+24508	Chronica de el-rei D. Affonso V (Vol. III)	Rui de Pina	[V\
+17927	A Queda d'um Anjo: Romance	Camilo Castelo Branco	0
+56737	Esau e Jacob	Machado de Assis	0
+29040	Como e porque sou romancista	José Martiniano de Alencar	CD
+74854	Cantos	Antônio Gonçalves Dias	;
+26776	A philosophia da natureza dos naturalistas	Antero de Quental	G
+31905	Contos	João da Câmara	1
+63258	Viagem ao norte do Brazil feita nos annos 1613 a 1614, pelo Padre Ivo D'Evreux	d'Evreux Yves	FYX
+36163	Memoria dos feitos macaenses contra os piratas da China e da entrada violenta dos inglezes na cidade de Macáo	José Ignacio de Andrade	_[X\
+25148	Memoria sobre a cultura, e productos da cana de assucar	José Caetano Gomes	
+24625	Os Filhos do Padre Anselmo	António José da Costa Couto Sá de Albergaria	0
+45461	Ultimatum	Alvaro de Campos	D
+68541	O Atheneu (chronica de saudades)	Raul Pompéia	0
+17186	Noções elementares de archeologia	Joaquim Possidónio Narciso da Silva	
+20574	O Mysterio da Estrada de Cintra. Cartas ao Diário de Noticias	Eça de Queirós, Ramalho Ortigão	60
+30359	Contos e Lendas	Luiz Augusto Rebello da Silva	1:
+14296	As Farpas: Chronica Mensal da Politica, das Letras e dos Costumes (1882-11/12)	Eça de Queirós, Ramalho Ortigão	8D
+45966	Eurico, o presbytero	Alexandre Herculano	70
+74475	A escrava Isaura	Bernardo Guimarães	
+25330	A Casa dos Fantasmas - Volume I Episodio do Tempo dos Francezes	Luiz Augusto Rebello da Silva	70
+27443	A Lucta Civil Brazileira e o Sebastianismo Portuguez	José Soares da Cunha e Costa	_[X
+17193	Só	António Pereira Nobre	;
+67935	Reliquias de Casa Velha	Machado de Assis	1
+62624	O Bem e o Mal: Romance	Camilo Castelo Branco	0
+18026	Chronica de el-rei D. Affonso Henriques	Duarte Galvão	[V^
+31657	Um club da Má-Lingua	Fyodor Dostoyevsky	0A
+21567	Miniaturas Romanticas	S. de Magalhães Lima	50
+36927	Ensaio sobre a inconstitucionalidade das leis no direito português	João Maria Tello de Magalhães Collaço	[X
+70886	Introdução á archeologia da peninsula Iberica	Augusto Filipe Simões	U
+63655	Inicios da Renascença em Portugal: Quinta e Palacio da Bacalhôa em Azeitão, monographia historico-artistica	Joaquim Rasteiro	[WLJ
+32387	Poetas do Minho I - João Penha	Alberto Pimentel	C
+32072	Algumas lições de psicologia e pedologia	António Aurélio da Costa Ferreira	I
+22509	O poeta Chiado (Novas investigações sobre a sua vida e escriptos)	Alberto Pimentel	C
+24710	A Senhora Viscondessa	S. de Magalhães Lima	50
+44211	Nocturnos	Gonçalves Crespo	;
+22826	Chronica de El-Rey D. Affonso II	Rui de Pina	_^
+41389	Memoria sobre o melhoramento da cultura da Beira e da navegação do Mondego	António de Almeida	_
+69239	Era uma vez...	Júlia Lopes de Almeida	90:
+27762	Sá de Miranda e a sua Obra	Décio Carneiro	C
+30161	A agua profunda	Paul Bourget	0?
+21283	Santarenaida: poema eroi-comico	Francisco de Paula de Figueiredo	;8
+16633	Chronica de el-rei D. Pedro I	Fernão Lopes	[^
+14904	Constituição politica da Monarchia portugueza	Portugal	[XM
+39618	Humus	Raul Brandão	0
+69343	Neves de antanho	António Maria José de Melo César e Meneses, conde de Sabugosa	_
+29484	A Revolução Portugueza: O 31 de Janeiro (Porto 1891)	Francisco Jorge de Abreu	[X\
+16428	Os fidalgos da Casa Mourisca Chronica da aldeia	Júlio Dinis	0
+71405	Verdadeiro metodo de estudar (Vol. I)	Luís António Verney	DW
+23961	Manifesto anti-Dantas e por extenso por José de Almada Negreiros poeta d'Orpheu futurista e tudo	José de Almada Negreiros	D
+35762	Memórias	Raul Brandão	C
+25845	Sá de Miranda Com uma carta ácerca da "Bibliographia Camilliana" de Henrique Marques	Antero de Quental, Joaquim de Araújo	;C
+12579	As Farpas: Chronica Mensal da Politica, das Letras e dos Costumes (1883-06)	Eça de Queirós, Ramalho Ortigão	8D
+71724	Obras poeticas de Gregorio de Mattos Guerra - Tomo I	Gregório de Matos	;
+37879	O culto do chá	Wenceslau de Moraes	_G
+7384	Carta da Companhia de Jesus para o seráfico São Francisco	José de Anchieta	;WH
+14620	As Farpas: Chronica Mensal da Politica, das Letras e dos Costumes (1873-01/02)	Eça de Queirós, Ramalho Ortigão	8DM
+25898	A politica intercolonial e internacional e o tratado de Lourenço Marques Additamento á influencia europea na Africa	Carlos Testa	XGM
+27535	Despedidas: 1895-1899	António Pereira Nobre	;
+30176	O Carrasco de Victor Hugo José Alves	Camilo Castelo Branco	7
+32002	A Chave do Enigma	Antonio Feliciano de Castilho	0
+13092	As Farpas: Chronica Mensal da Politica, das Letras e dos Costumes (1878-01)	Eça de Queirós, Ramalho Ortigão	8D
+27364	A Filha do Arcediago Terceira Edição	Camilo Castelo Branco	0
+26103	Annos de Prosa; A Gratido; O Arrependimento	Camilo Castelo Branco	0
+22330	Clepsydra Poêmas de Camillo Pessanha	Camilo Almeida Pessanha	;
+28902	José Estevão	Jaime de Magalhães Lima	C[XM
+30068	Descripçaõ sobre a cultura do Canamo ou Canave	M. Duhamel du Monceau	T
+16111	Opúsculos por Alexandre Herculano - Tomo 01	Alexandre Herculano	D
+70764	Parnaso portuguez moderno	Teófilo Braga	;
+34952	Nas trevas: Sonetos sentimentaes e humoristicos	Camilo Castelo Branco	;
+32646	Contos Phantasticos segunda edição correcta e ampliada	Teófilo Braga	1
+68986	Prosas barbaras com uma introducção por Jayme Batalha Reis.	Eça de Queirós	D
+21563	Octavia: Tragedia em 5 Actos	Vittorio Alfieri	7<
+21799	Dispersão 12 poesias por Mario de Sá-Carneiro	Mário de Sá-Carneiro	;
+71274	A triste canção do sul (subsidios para a historia do fado)	Alberto Pimentel	_K
+24129	Monólogo do Vaqueiro	Gil Vicente	<
+26110	O Olho de Vidro	Camilo Castelo Branco	7
+24411	Miragaia: Romance Popular	João Batista da Silva Leitão de Almeida Garrett, Visconde de Almeida Garrett	753:
+61665	A mudança que é possivel na vida	Henry Drummond	H
+29968	Quatro Novelas	Ana de Castro Osório	0
+29999	Costumes Madrilenos Notas de um Viajante	S. de Magalhães Lima	F
+30926	Notas d'arte	António de Lemos	DJ
+22977	Lagrimas Abençoadas	Camilo Castelo Branco	0
+25934	Portugal e Marrocos perante a historia e a politica europea	Carlos Testa	_[X
+32519	Christovam Colombo e o descobrimento da America	J. M. Pereira da Silva	Y[W
+18082	Marilia de Dirceo	Tomás António Gonzaga	;
+24533	O Infante D. Henrique e a arte de navegar dos portuguezes	Vicente de Almeida de Eça	[W^
+28364	Bases para a unificação da ortografia que deve ser adoptada nas escolas e publicações oficiais	Anonymous	
+13630	As Farpas: Chronica Mensal da Politica, das Letras e dos Costumes (1882-06/07)	Eça de Queirós, Ramalho Ortigão	D
+28526	Othello	Gustave Dubarry, William Shakespeare	<2>
+39992	Poesias	A. A. Soares de Passos	;
+70664	O sangue	Camilo Castelo Branco	0
+28055	Memorias sobre a influencia dos descobrimentos portuguezes no conhecimento das plantas I. - Memoria sobre a Malagueta	Francisco Manuel de Melo, Conde de Ficalho	[W
+68691	Livro de "Soror Saudade"	Florbela Espanca	;
+24463	Noites de insomnia, offerecidas a quem não póde dormir. Nº 01 (de 12)	Camilo Castelo Branco	D
+29435	O que fazem mulheres: Romance philosophico	Camilo Castelo Branco	0
+26326	Sonetos de Anthero	Antero de Quental	;
+28584	O Inferno	Auguste Callet	GH
+16443	Uma família ingleza: Scenas da vida do Porto	Júlio Dinis	0
+34756	Livro de Consolação: Romance	Camilo Castelo Branco	0
+69353	A flor secca: romance	Manuel Pinheiro Chagas	50
+25635	A Influencia Europea na Africa perante a Civilisação e as Relações Internacionaes Considerações ácerca do tratado de 30 de maio de 1879...	Carlos Testa	_[
+41293	Principios e questões de philosophia politica (Vol. 2 of 2)	António Cândido	GM
+70672	Scenas do século XVIII em Portugal	Maria Amalia Vaz de Carvalho	C[X^
+17005	Lendas e Narrativas (Tomo II)	Alexandre Herculano	1:
+52170	Memorias de José Garibaldi, volume 2 Traduzidas do manuscripto original por Alexandre Dumas	Giuseppe Garibaldi	CX\
+22894	Tratado do processo criminal preparatorio ou d'instrucção e pronuncia	Unknown	[X
+24748	A Democracia Estudo sobre o governo representativo	Jaime de Magalhães Lima	XGM
+62101	Robur, o Conquistador	Jules Verne	40
+24190	No Paiz dos Yankees	Adolfo Ferreira Caminha	0
+14622	As Farpas: Chronica Mensal da Politica, das Letras e dos Costumes (1873-10/11)	Eça de Queirós, Ramalho Ortigão	D
+24344	O Descobrimento do Brazil Prioridade dos Portugueses no Descobrimento da America	Manuel Ferreira Garcia Redondo	_
+29740	A Neta do Arcediago	Camilo Castelo Branco	0
+49367	Os Cataventos	Rocha Peixoto	:_L
+13093	As Farpas: Chronica Mensal da Politica, das Letras e dos Costumes (1878-02/05)	Eça de Queirós, Ramalho Ortigão	D
+37757	Côrte na aldeia e noites de inverno (Volume I)	Francisco Rodrigues Lobo	0
+69423	O retrato de Venus e estudos de historia litterária	João Batista da Silva Leitão de Almeida Garrett, Visconde de Almeida Garrett	;
+24455	Resumo elementar de archeologia christã	Joaquim Possidónio Narciso da Silva	]JH
+31694	Estrellas Funestas	Camilo Castelo Branco	0
+22742	A Harpa do Crente Tentativas poeticas pelo auctor da Voz do Propheta	Alexandre Herculano	;H
+24164	Viagens na Minha Terra (Volume I)	João Batista da Silva Leitão de Almeida Garrett, Visconde de Almeida Garrett	DF
+75220	Historias das Ilhas	Maximiliano de Azevedo	50
+19062	Eco da Voz Portugueza por Terras de Santa Cruz	Antonio Feliciano de Castilho	;X^
+68905	A brazileira de Prazins: scenas do Minho.	Camilo Castelo Branco	0
+21287	Pranto de Maria Parda Porque vio as ruas de Lisboa com tão poucos ramos nas tavernas, e o vinho tão caro e ella não podia passar sem elle	Gil Vicente	8<
+39107	Noções botanicas das especies de Nicociana mais usadas nas fabricas de tabaco, e da sua cultura	Felix de Avellar Brotero	_
+63439	Romanceiro III: Romances Cavalherescos Antigos	João Batista da Silva Leitão de Almeida Garrett, Visconde de Almeida Garrett	;:
+67831	A Pata da Gazella: romance brasileiro.	José Martiniano de Alencar	0
+32020	Serão inquieto : contos	António Patrício	1
+27387	Biographia do Padre José Agostinho de Macedo Seguida d'um catalogo alfabetico de todas as suas obras	Joaquim Lopes Carreira de Melo	C
+30071	Paginas Archeologicas III - Situação conjectural de Talabriga	Félix Alves Pereira	U
+30404	Pelo mundo fóra	Maria Amalia Vaz de Carvalho	F
+22632	Á ventura	Teixeira de Pascoais	;
+23110	A Morte de D. Ignez de Castro Cantata por Manoel Maria Barbosa du Bucage; A Que Se Ajunta o Episódio, Ao Mesmo Assumpto, do Immortal...	Manuel Maria Barbosa du Bocage, Luís de Camões	;:
+31917	A Divorciada	José Augusto Vieira	0
+32793	Historia de um beijo	Enrique Pérez Escrich	50
+16214	As Farpas: Chronica Mensal da Politica, das Letras e dos Costumes, (1877-08/09)	Eça de Queirós, Ramalho Ortigão	D
+21011	Tratado das Ilhas Novas E descobrimento dellas e outras couzas	Francisco de Sousa	F[X
+24847	Ramo de Flores acompanhado de varias criticas das Flores do Campo	João de Deus	;
+30777	A Casa do Saltimbanco	Mme. de Stolz	90
+52847	Memorias de José Garibaldi, volume 1 Traduzidas do manuscripto original por Alexandre Dumas	Giuseppe Garibaldi	C[X
+21289	Album chulo-gaiato ou collecção de receitas para fazer rir	Anonymous	1;8
+27311	Chronica de El-Rei D. Sancho II	Rui de Pina	[V^
+30461	A Morgadinha de Val-D'Amores/Entre a Flauta e a Viola Theatro Comico de Camillo Castello Branco	Camilo Castelo Branco	5<
+15668	Breves instrucções aos correspondentes da Academia das Sciencias de Lisboa sobre as remessas dos productos, e noticias pertencentes a'...	Unknown	T
+16922	Opúsculos por Alexandre Herculano - Tomo 02	Alexandre Herculano	D_J
+19189	A virtude laureada Drama Recitado no Theatro do Salitre	Manuel Maria Barbosa du Bocage	<
+20581	Trovas do Bandarra natural da Villa de Trancoso, apuradas e impressas por ordem de um grande senhor de Portugal	Gonçalo Anes Bandarra	;
+17639	A Alma Nova	Guilherme Avelino Chave de Azevedo	;
+23486	Folhas cahidas, apanhadas na lama por um antigo juiz das almas de Campanhan	Camilo Castelo Branco	;
+30341	Contos Paraenses	João Marques de Carvalho	1
+29567	As obras dos Jeronymos parecer apresentado à Commissão dos Monumentos Nacionaes em sessão de 7 de Novembro de 1895	Luciano Cordeiro	[LJ
+19046	Sonetos	Antero de Quental	;
+25437	D. Joanna de Portugal (A Princesa Santa) Esboço Biographico	Marques Gomes	C[V^H
+27545	Maldita felicidade	Alexandre da Costa	8<
+16218	As Farpas: Chronica Mensal da Politica, das Letras e dos Costumes (1877-01/02)	Eça de Queirós, Ramalho Ortigão	8DM
+21855	A Fome de Camões	António Duarte Gomes Leal	;
+24462	O desastre de Lisboa em 1755: poesia	Augusto de Oliveira Cardoso Fonseca	;X
+14621	As Farpas: Chronica Mensal da Politica, das Letras e dos Costumes (1873-03/04)	Eça de Queirós, Ramalho Ortigão	8D
+18974	Primeira origem da arte de imprimir dada à luz pelo primeiros characteres	João Villeneuve	W
+24514	Luiz de Camões: notas biograficas Prefacio da setima edição do Camões de Garrett	Camilo Castelo Branco	C
+40093	Memoria sobre a cultura da Urumbeba e sobre criação da Cochonilha	Nicolas-Joseph Thiéry de Menonville, Claude-Louis Berthollet	FWN
+63664	Estudo de Guitarra	Antônio da Silva Leite	KT
+23851	A gravura em Portugal: breves apontamentos para a sua história	Francisco Marques Sousa Viterbo	_J
+23919	Cartas sobre a educação da mocidade	António Nunes Ribeiro Sanches	DWG
+27413	Á Ilha da Madeira	José Ramos Coelho	;
+18982	Manuel da Maya e os engenheiros militares portugueses no Terramoto de 1755	Christóvam Ayres de Magalhães Sepúlveda	[XL
+24701	A dissolução do regimen capitalista	Teixeira Bastos	XOMN
+26676	Diffinição da sécia	Anonymous	B8
+27350	Noites de insomnia, offerecidas a quem não póde dormir. Nº 06 (de 12)	Camilo Castelo Branco	[^
+67594	A Intrusa	Júlia Lopes de Almeida	0
+27689	Jaime de Magalhães Lima	José Agostinho	C
+70576	Felicidade pela Agricultura (Vol. II)	Antonio Feliciano de Castilho	
+34275	Da Loucura e das Manias em Portugal	Júlio César Machado	8I
+69229	A fallencia	Júlia Lopes de Almeida	0
+27412	Lendas dos Vegetaes	Eduardo Henrique Vieira Coelho de Sequeira	:
+33588	Manhãs de Cascaes	Alberto Pimentel	8D
+70662	Cultura e opulencia do Brasil por suas drogas e minas	André João Antonil	_YWN
+27242	O Oraculo do Passado, do presente e do Futuro (1/7) Parte Primeira: O oraculo da Noite	Bento Serrano	GH
+22614	A Pavorosa Illusão	Manuel Maria Barbosa du Bocage	;G
+28207	Noites de insomnia, offerecidas a quem não póde dormir. Nº 12 (de 12)	Camilo Castelo Branco	_G
+32174	Historia da Grecia	Fernandes Costa	U
+21911	Chronica de el-rei D. Affonso V (Vol. II)	Rui de Pina	[^
+22801	A Invenção do Dia Claro	José de Almada Negreiros	DJG
+73440	Canto heróico sobre as façanh. dos portugueses na expedição de Tripoli	José Francisco Cardoso	7;
+22299	Cantos Sagrados	Manuel de Arriaga	;
+22730	O Jardim da Pierrette	José de Almada Negreiros	58<
+24853	Habitações Operarias	Teixeira Bastos	XROM
+34718	Diccionario de João Fernandes Lições de lingua portugueza pelos processos novos ao alcance de todas as classes de Portugal e Brazil	Francisco Gomes de Amorim	8D
+71745	Crónicas imorais	Albino Forjaz de Sampaio	D
+19013	Sciências Naturaes Pela Redacção da «Educação Nacional»	Anonymous	R
+22870	Epistola de Heloysa a Abaylard composta no idioma Inglez por Pope	Alexander Pope	;5>
+34155	Floresta de varios romances	Teófilo Braga	:
+68121	Pelos suburbios e visinhanças de Lisboa	Gabriel Pereira	F[
+22970	Queixumes do Pastor Elmano Contra a Falsidade da Pastora Urselina Egloga	Manuel Maria Barbosa du Bocage	;
+24412	O credito agricola em Portugal	Jaime de Magalhães Lima	XN
+53463	Textos biblicos arranjados de maneira a que possam facilitar o processo de examinar as Escripturas Sagradas e achar de prompto qualquer...	Anonymous	H
+25479	Theóphilo Braga e a lenda do Crisfal	Delfim de Brito Guimarães	D
+29550	Mulheres e creanças: notas sobre educação	Maria Amalia Vaz de Carvalho	O
+25593	Contos escolhidos de D. Antonio de Trueba	Antonio de Trueba	1
+21429	Portugal e Ilhas Adjacentes: Exposição Ethnografica Portugueza	Adolfo Coelho	_
+25840	Versos de Bulhão Pato	Raimundo António de Bulhão Pato	;
+21779	Luiz de Camões marinheiro	Vicente de Almeida de Eça	C
+28155	Noites de insomnia, offerecidas a quem não póde dormir. Nº 09 (de 12)	Camilo Castelo Branco	D
+29377	Historia diplomatica do Brazil: O Reconhecimento do Imperio	Oliveira Lima	Y[X
+69122	Felicidade pela Agricultura (Vol. I)	Antonio Feliciano de Castilho	G
+24957	Noites de insomnia, offerecidas a quem não póde dormir. Nº 03 (de 12)	Camilo Castelo Branco	D
+25844	Voltareis ó Christo?	Camilo Castelo Branco	0
+62766	As donatarias d'Alemquer Historia das Rainhas de Portugal e da sua casa e estado	João Pereira Franco Monteiro	C[^
+17534	Os Simples	Abílio Manuel Guerra Junqueiro	;
+24289	Ley, porque V. Magestade ha por bem restituir aos indios do Grão Pará, e Maranhão a liberdade das suas pessoas, e bens etc.	Anonymous	_]
+11299	O cancioneiro portuguez da Vaticana	Teófilo Braga	;V
+34750	Mysterio do Natal	Henrique Coelho Netto	0:H
+74392	Historia da litteratura portugueza [Vol. I]	Teófilo Braga	
+30091	Itinerario da viagem, que fez a Jerusalem o M.R.P.	Francisco Guerrero	F]H
+63317	Os contos do tio Joaquim	Rodrigo Paganino	1
+69209	Os jardins ou a arte de aformosear as paisagens: Poema	Jacques Delille	;JP
+22508	Nova Castro: tragedia	João Baptista Gomes Júnior	<
+24291	O doido e a morte	Teixeira de Pascoais	0G
+63438	Romanceiro I: Romances da Renascença	João Batista da Silva Leitão de Almeida Garrett, Visconde de Almeida Garrett	;
+22395	O Melro (Fragmento)	Abílio Manuel Guerra Junqueiro	;
+34040	Relatorio de uma viagem ás terras do Changamira	Joaquim Carlos Paiva de Andrada	F_
+42762	Memoria historica sobre as ilhas dos Açores como parte componente da Monarchia Portugueza, com ideias politicas relativas à reforma do...	Francisco Affonso Da Costa Chaves E Mello	_[
+63434	Rainha sem reino (Estudo historico do seculo XV)	Alberto Pimentel	[V^
+29417	D. Antonio Alves Martins: bispo de Vizeu: esboço biographico	Camilo Castelo Branco	C[]
+62574	A guerrilha de Frei Simão: romance historico	Alberto Pimentel	70
+25113	Centenario do Revolução de 1820 Integração de Aveiro nesse glorioso movimento	Marques Gomes	_[X
+26017	O Regicida	Camilo Castelo Branco	75
+31906	Memorias de um pobre diabo	Bruno Seabra	80
+18519	Manifesto da Serenissima Sra. Rainha de Hungria, e Bohemia, Arquiduqueza de Austria, &c. mandado publicar e divulgar pelas provincias,...	Johann Daniel von Menzel	W^\
+20998	A fundação da monarchia portugueza narração anti-iberica	António Augusto Teixeira de Vasconcelos	[^
+24691	O vinho do Porto: processo de uma bestialidade ingleza exposição a Thomaz Ribeiro	Camilo Castelo Branco	8D
+24774	Cidades e Paisagens	Jaime de Magalhães Lima	F
+52808	Vida de Don Duarte de Meneses, tercero Conde de Viana, y sucessos notables de Portugal en su tiempo	Agostinho Manuel de Vasconcelos	C[\
+60194	Echos de Pariz	Eça de Queirós	8D
+68932	O esqueleto: Romance	Camilo Castelo Branco	0
+20725	Os Primeiros Amores de Bocage Comedia em Cinco Actos	José da Silva Mendes Leal	5<
+67561	A nossa Gente	Teixeira de Queiroz	0
+33238	Nervosos, Lymphaticos e Sanguineos	Alberto Pimentel	BDI
+22634	Versos em honra do grande poeta Manoel Maria Barbosa du Bocage	Elisino Sadão	;
+25240	As theocracias litterarias Relance sobre o estado actual da litteratura portugueza	Teófilo Braga	DG
+25846	O General Carlos Ribeiro Recordações da Mocidade	Camilo Castelo Branco	0
+28691	Contos do Norte	João Marques de Carvalho	1
+28928	O Conde de S. Luiz	Thomaz José de Mello	0
+31576	Memoria sobre a descoberta das ilhas de Porto Santo e Madeira 1418-1419 (Fragmento de um livro inedito)	Emiliano Augusto de Bettencourt	[W
+24319	Viagens na Minha Terra (Volume II)	João Batista da Silva Leitão de Almeida Garrett, Visconde de Almeida Garrett	0
+29243	Descobrimento das Filippinas pelo navegador portuguez Fernão de Magalhães	Caetano Alberto da Silva	C_[X
+25239	Homenagem ao Marquez De Pombal 1782-1882	Maximiliano de Azevedo	;[
+29428	O descobrimento da Australia pelos portuguezes em 1601	Richard Henry Major	_W
+30543	Nas Cinzas	Eugène Berthoud	0?
+32791	Considerações sobre a Philosophia da Historia Litteraria Portugueza (a proposito d'alguns livros recentes)	Antero de Quental	D_G
+19663	Reprezentação à Academia Real das Ciências sobre a refórma da ortografia	Anonymous	
+21545	Trovas Inedìtas de Bandarra	Gonçalo Anes Bandarra	;:
+24464	Noites de insomnia, offerecidas a quem não póde dormir. Nº 02 (de 12)	Camilo Castelo Branco	0
+24846	A Saudade: Canto elegiaco	Henrique Ernesto de Almeida Coutinho	;
+17036	Opúsculos por Alexandre Herculano - Tomo 07	Alexandre Herculano	_M
+29213	Vamiré: Romance dos tempos primitivos	J.-H., aîné Rosny	430
+29884	Rogações de Eremita	Jaime de Magalhães Lima	;
+17177	Opúsculos por Alexandre Herculano - Tomo 04	Alexandre Herculano	D[GM
+27540	Vasco da Gama Livro de Leitura para familias e escolas	David Corazzi	CW
+33067	Chronicas de Viagem	Alberto Pimentel	DF
+33752	Os netos de Camillo	Alberto Pimentel	CD
+16571	Chronica d'el rei D. Diniz (Vol. I)	Rui de Pina	[V^
+26914	Do que o fogo não queima	Jaime de Magalhães Lima	X\G
+69103	Saudades de D. Ignez de Castro	Maria de Lara e Meneses	;:
+31190	Tratado das Cores Que consta de tres partes: analytica, synthetica, hermeneutica	Diogo de Carvalho e Sampaio	J
+20570	A penalidade na India segundo o Código de Manu	Cândido de Figueiredo	UH
+20149	Paródia ao primeiro canto dos Lusíadas de Camões por quatro estudantes de Évora em 1589	Manuel Luiz Freire, Manuel do Valle de Moura	;8
+28127	O presbyterio da montanha	Antonio Feliciano de Castilho	0
+30699	Alexandre Herculano	Jaime de Magalhães Lima	C_
+33611	Scenas de viagem Exploração entre os rios Taquary e Aquidauana no districto de Miranda : memoria descriptiva	Alfredo d'Escragnolle Taunay, Visconde de Taunay	F_
+18330	Opúsculos por Alexandre Herculano - Tomo 09	Alexandre Herculano	D
+22378	Cervantes e Portugal	Carlos Barroso	D
+29819	Manuel de Moraes: Chronica do Seculo XVII	J. M. Pereira da Silva	7
+32868	A Biblia da Humanidade	Antero de Quental	GH
+62896	Ao Entardecer (Contos Varios)	Alfredo d'Escragnolle Taunay, Visconde de Taunay	1
+68807	A confissão de Lucio,: Narrativa.	Mário de Sá-Carneiro	0
+21082	Salmos do prisioneiro	Jaime de Magalhães Lima	;
+21961	A Filha do Cabinda	Alfredo Campos	50
+29997	Soldados da Revolução	Antero de Quental	DG
+34041	Relatorio de uma viagem ás terras dos Landins	Joaquim Carlos Paiva de Andrada	F_
+63461	O Romance de um Homem Rico	Camilo Castelo Branco	0
+23201	Apontamentos sobre a via de communicação do rio Madeira	Antonio Pereira Rebouças	FYXN
+62352	Julião e a Biblia	Emilio Martínez	0H
+19532	Sol de Inverno ultimos versos : 1915	António Joaquim de Castro Feijó	;
+23109	Improvisos de Bocage Na Sua Mui Perigosa Enfermidade Dedicados a Seus Bons Amigos	Manuel Maria Barbosa du Bocage	;
+33377	A architectura religiosa na Edade Média	Augusto Fuschini	V]LJ
+27497	Napoleão no Kremlin	José da Silva Mendes Leal	0
+32379	O Primeiro de Maio	S. de Magalhães Lima	XGOM
+30456	O culto da arte em Portugal	Ramalho Ortigão	[LJ
+15674	Chronica d'El-Rei D. Affonso III	Rui de Pina	[^\
+21433	O congresso de Roma (Conferência realisada pelo delegado portuguez do congresso do livre-pensamento)	S. de Magalhães Lima	[GHM
+22615	A Scena do Odio	José de Almada Negreiros	;
+25336	A Traviata: Operetta buffa em 1 acto em verso	Nicolau T. Leroy	58<K
+29804	O thesouro do rei Fernando historia anecdotica de um tratado inedito	Luciano Cordeiro	[V^
+33749	O Annel Mysterioso, Scenas da Guerra Peninsular	Alberto Pimentel	7
+17895	Opúsculos por Alexandre Herculano - Tomo 05	Alexandre Herculano	D_
+19375	A senhora Rattazzi	Camilo Castelo Branco	80
+27390	Apotheose Camoneana	Xavier de Carvalho	;
+27715	Eucalyptos e Acacias: Vinte annos de experiencias	Jaime de Magalhães Lima	P
+71173	Romanceiro geral	Teófilo Braga	;:
+20042	Relação do formidavel, e lastimoso terremoto succedido no Reino de Valença No dia 23 de Março deste presente anno de 1748 pelas 6....	Anonymous	[W]
+24845	A estatua do poeta Ode nacional	Joaquim de Araújo	;
+76030	Minha formação	Joaquim Nabuco	C
+21786	Ruy o escudeiro: Conto	Luís da Silva Mousinho de Albuquerque	7;3
+34288	Fialho d'Almeida	Bento de Oliveira Cardoso, Visconde de Villa-Moura	C
+34626	Sustos da Vida nos Perigos da Cura	Bento Morganti	DWR
+35131	O descobrimento do Brasil por Pedro Alvares Cabral	António Arthur Baldaque da Silva	_[W
+20999	Á hora do crime	Francisco Luís Coutinho de Miranda	7<
+28707	Na Guella do Leão	António Maria José de Melo César e Meneses, conde de Sabugosa	0
+29995	Galleria dos Vice-reis e Governadores da India Portugueza	José Maria Delorme Colaço	_^\
+71330	Fábulas—folhas cahidas	João Batista da Silva Leitão de Almeida Garrett, Visconde de Almeida Garrett	;:
+27820	Noites de insomnia, offerecidas a quem não póde dormir. Nº 07 (de 12)	Camilo Castelo Branco	[X
+29161	Entre as Nymphéas	João Marques de Carvalho	0
+29996	Manifesto dos Estudantes da Universidade de Coimbra á opinião illustrada do paiz	Antero de Quental	[M
+33592	O Cerco de Corintho, poema de Lord Byron, traduzido em verso portuguez	George Gordon Byron, Baron Byron	;2>
+20701	Viamos e não veremos alegoria moral, acompanhada de outras diversas maximas relativas a nossa liberdade constitucional	Anonymous	[XG
+28639	Talitha: evangelho em tres actos	Pinto da Rocha	<
+31740	O Oraculo do Passado, do presente e do Futuro (4/7) Parte Quarta: O oraculo das Flores	Bento Serrano	PH
+19947	Compendio da relaçam, que veyo da India o anno de 1691	Vicente Barbosa	[X]
+20582	Garatujas	Joaquim de Melo Freitas	;
+24338	O Vegetarismo e a Moralidade das raças	Jaime de Magalhães Lima	G
+27388	Sociologia Chinesa: Autoplastia	Daniel Jerome Macgowan	_O
+32003	A espada de Alexandre Corte profundo da questão do Homem-Mulher e Mulher-Homem	Camilo Castelo Branco	DG
+62525	Historias Brazileiras	Alfredo d'Escragnolle Taunay, Visconde de Taunay	1
+16219	As Farpas: Chronica Mensal da Politica, das Letras e dos Costumes (1877-05/06)	Eça de Queirós, Ramalho Ortigão	8D
+24646	O Livro de Elysa Fragmentos	João de Lemos	;50
+30858	Os Litteratos em Lisboa: Poemeto	A. Ferreira de Freitas	;
+31696	Morte de Yaginadatta Episodio do poema epico - O Ramayana	Valmiki, Cândido de Figueiredo	;:
+21950	Panegyrico de Luiz de Camões	J. M. Latino Coelho	CD
+23156	Trovas: Canções de Amor	António Florêncio Ferreira	;5
+25690	O Federalismo	S. de Magalhães Lima	M
+22802	Litoral A Amadeo de Souza Cardoso	José de Almada Negreiros	;
+22898	Elegia	Manuel Maria Barbosa du Bocage	;
+23133	K4 O Quadrado Azul	José de Almada Negreiros	;
+28310	Scenas da Foz	Camilo Castelo Branco	0
+30413	Mundanismos	Almachio Diniz	1
+25114	Noites de insomnia, offerecidas a quem não póde dormir. Nº 04 (de 12)	Camilo Castelo Branco	D
+28206	Noites de insomnia, offerecidas a quem não póde dormir. Nº 11 (de 12)	Camilo Castelo Branco	0
+29529	Historia Antiga	Unknown	U
+26411	Villa Nova de Gaia	João Vaz	75
+27543	Effeitos do Hypnotismo	A. Armando	8<
+31379	Oliveira Martins: Estudo de Psychologia	Moniz Barreto	CI
+34964	A Nuvem: Peça dramatica, em verso, com prologo, dois actos e epilogo	Luís Couceiro	<
+25238	A batalha de Toro	António Francisco Barata	[V\
+32156	Julio Diniz (Joaquim Guilherme Gomes Coelho) Esboço Biographico	Alberto Pimentel	C
+32586	O condemnado, drama em tres actos e quatro quadros; Seguido do drama em um acto, Como os anjos se vingam	Camilo Castelo Branco	<
+18167	Chronica d'el rei D. Diniz (Vol. II)	Rui de Pina	[^
+23105	Elegias	Teixeira de Pascoais	;
+26848	Newton: Poema	José Agostinho de Macedo	;
+33788	Estrellas Propícias	Camilo Castelo Branco	0
+23525	As Saudades do Bardo Orthodoxo	Henrique Ernesto de Almeida Coutinho	;
+31346	Camillo Castello Branco	Antonio da Silva Pinto	C
+61554	Tres capitaes	José Augusto Corrêa	_
+30462	O Oraculo do Passado, do presente e do Futuro (3/7) Parte Terceira: O oraculo dos Segredos	Bento Serrano	:_T
+32872	Liga Patriotica do Norte	Antero de Quental	D[M
+33182	Entre o caffé e o cognac	Alberto Pimentel	DJ
+63534	Os descobrimentos portuguezes e os de Colombo: Tentativa de coordenação historica	Manuel Pinheiro Chagas	[UW
+19641	Relaçam dedicada A Serenissima Senhora Rainha da Gram Bretanha da Jornada que fes de Lixboa the Por-ts Mouth	Sebastião da Fonseca	FW
+23590	Alexandre Herculano	Manoel Caldas Cordeiro	C
+33581	Vinte Annos de Vida Litteraria	Alberto Pimentel	CD
+61936	Sinapismos	Francisco Pires Zinão	80
+24619	O passeio dos bardos ao Baldeador	Floriano Alves da Costa	;3F
+24844	O Ensino da Historia da Arte nos Lyceus e as excursões escolares	Joaquim de Vasconcellos	J
+28128	Noites de insomnia, offerecidas a quem não póde dormir. Nº 08 (de 12)	Camilo Castelo Branco	D
+62461	A Reforma	Thomas M. Lindsay	[WX]
+62706	As Netas do Padre Eterno Romance original	Alberto Pimentel	50
+63406	Contos e Phantasias	Maria Amalia Vaz de Carvalho	1
+22772	Camões e o amor no aniversario 304 da morte do poeta	Ernesto Pires	;
+25436	Uma scena conjugal Comedia—lever de rideau	Luís Couceiro	58<
+28414	Theatro de João d'Andrade Corvo - I O Alliciador - O Astrologo	João de Andrade Corvo	<
+29998	Ultimatum de 11 de Janeiro	Antero de Quental	DM
+30946	Amôres d'um deputado	Hippolyte Buffenoir	50?
+31654	Oliveira Martins O critico litterario, o economista, o historiador, o publicista, o politico	Antero de Quental	DGO
+33068	Da importancia da Historia Universal Philosophica na esphera dos conhecimentos humanos	Alberto Pimentel	_G
+25594	O Engeitado	Alberto Leal Barradas Monteiro Braga	0
+26915	A Guerra: Depoimentos de Herejes	Jaime de Magalhães Lima	_XG
+28640	O amor offendido, e vingado	Unknown	50?
+28962	Tribunaes de Arbitros-Avindores	Teixeira Bastos	[N
+35073	Flirts	Henrique de Vasconcellos	158
+23879	A Engomadeira: Novela Vulgar Lisboeta	José de Almada Negreiros	0
+20495	Um meeting na parvonia: poemeto escripto num canto	Anonymous	;
+29342	Astucias de Namorada, e Um melodrama em Santo Thyrso	Manuel Pinheiro Chagas	50
+30069	Bom-senso e bom-gosto Folhetim a proposito da carta que o senhor Anthero do Quental dirigiu ao senhor Antonio Feliciano de Castilho	Manuel Pinheiro Chagas	D
+30805	Espada da Justiça Sobre os Reos do Horroroso Delicto Praticado no Navio Pelos que Morreraõ Enforcados aos 14 de Agosto de 1781	José Daniel Rodrigues da Costa	;<:
+32871	Leituras Populares	Antero de Quental	DO
+33159	Os dialectos romanicos ou neo-latinos na África, Ásia e América	Adolfo Coelho	
+62954	Novos contos 4º volume da Comedia do Campo	Bento Moreno	1
+27992	Descobrimentos dos Portuguezes nos Seculos XV e XVI	A. F. Marx de Sori	[WX
+30806	Apontamentos para a Biographia do Cidadão José da Silva Passos	Manuel Joaquim Pereira da Silva	C_[X
+63943	Ás Mulheres Portuguêsas	Ana de Castro Osório	D
+27361	As concessões de direitos magestaticos a emprezas mercantis para o ultramar representações ao governo	Sociedade de Geografia de Lisboa	_[X
+30566	Opúsculos por Alexandre Herculano - Tomo 03	Alexandre Herculano	D[]
+34625	Juizo Verdadeiro sobre a carta contra os Medicos, Cirurgioens e Boticarios	Bento Morganti	8R
+63488	Ambições: Romance	Ana de Castro Osório	0
+22468	Cintra	Mário Pires Gomes Beirão	;
+22817	Mágoas Amorosas de Elmano Idyllio Por Bocage	Manuel Maria Barbosa du Bocage	;5
+31093	Memória sobre a plantação dos algodões e sua exportação sobre a decadencia da lavoura de mandiocas, no termo da villa de Camamú, Comarca...	José de Sá Bettencourt	WN
+34388	Colonisação de Lourenço Marques: Conferencia feita em 13 de março de 1897	Alfredo Augusto Freire de Andrade	_
+22969	Exposição Amadeo de Souza Cardoso - Liga Naval de Lisboa	José de Almada Negreiros	DJ
+25697	Lord Palmerston: a opinião e os factos um brado a pró da verdade	Carlos Testa	Z[XM
+30801	Opúsculos por Alexandre Herculano - Tomo 06	Alexandre Herculano	D[]
+63195	A menina Lisa	Paul de Kock	50?
+65021	A Primavera	Antonio Feliciano de Castilho	;
+22679	Canções	António Tomás Boto	;
+28201	Noites de insomnia, offerecidas a quem não póde dormir. Nº 10 (de 12)	Camilo Castelo Branco	0
+31741	O Oraculo do Passado, do presente e do Futuro (6/7) Parte Sexta: O oraculo da Magica	Bento Serrano	14
+20103	A princeza na berlinda Rattazzi a vol d'oiseau, com a biographia de sua Alteza	Urbano de Castro	80
+24339	Suicida	Camilo Castelo Branco	0
+68635	Innocencia	Alfredo d'Escragnolle Taunay, Visconde de Taunay	30
+14503	A Paranoia	Júlio de Matos	I
+21780	Galatéa Egloga Primeira e Segunda Parte	António Joaquim de Carvalho	;:
+30919	A mulher; Os Portuguezes em Tanger	J. J. Rodrigues de Matos	0[
+69596	Instrvcçam sobre a cvltvra das amoreiras, & criaçaõ dos bichos da seda dirigida a conseruaçaõ, & augmento das manufacturas da seda,...	Rafael Bluteau	TN
+22412	Duas Paginas Dos Quatorze Annos Poesias Por Abilio Guerra Junqueiro	Abílio Manuel Guerra Junqueiro	;
+22469	A morte do athleta	António Duarte Gomes Leal	;
+28692	Vida de Takla Haymanot	Manuel de Almeida, F. M. Esteves Pereira	C]H
+30859	Questão do Palheiro: Coimbrões e Lisboetas	Urbano Loureiro	;8
+24657	Noticia de livreiros e impressores de Lisbôa na 2ª metade do seculo XVI	Gomes de Brito	[W
+62115	Arte de louceiro: Tratado sobre o modo de fazer as louças de barro mais grossas	Nicolas-Christiern de Thy, comte de Milly	JT
+18628	Oração funebre recitada nas exequias do Illm.^o e Exm.^o Sr. Pedro Alexandrino da Cunha	António Augusto Teixeira de Vasconcelos	CD_
+22907	Elegia da solidão	Teixeira de Pascoais	;
+28914	Paz e Arbitragem	S. de Magalhães Lima	X\GM
+33817	Ensino intuitivo livro destinado às mães e paes de familia e às professoras e professores de instrucção primária	João José de Sousa Telles	
+63235	Historia Pitoresca: Palavras e frases celebres	Alfredo Campos	D_
+70121	A capital federal (impressões de um sertanejo)	Henrique Coelho Netto	0
+20482	A José Estevão	Raimundo António de Bulhão Pato	;
+25313	Um conto portuguez: episodio da guerra civil: a Maria da Fonte	Miguel J. T. Mascarenhas	7
+34960	A Verdade a Passo Lento ou Guerra do Escaravelho contra a Borboleta Constitucional do Porto	Unknown	DW
+68985	Infanta: tragédia	Manuel de Figueiredo	<
+78897	Elementos de geometria	Alexis-Claude Clairaut	
+24245	A viagem da Índia: poemeto em dois cantos	Fernandes Costa	7;
+18528	Carta de hum cidadam de Genova a hum seu correspondente em Londres	Anonymous	[W
+25241	Surpreza Entre-acto original	Miguel J. T. Mascarenhas	<
+27544	Epistola de Manoel Mendes Fogaça Dirigida de lisboa a hum amigo da sua terra, em que lhe refere como de repente se fez poeta, e lhe...	José Agostinho de Macedo	;
+28354	O Renegado a António Rodrigues Sampaio carta ao Velho Pamphletario sobre a perseguição da imprensa	António Duarte Gomes Leal	;
+33572	Breves palavras sobre a cultura da Oliveira	Avelino Nunes d'Almeida	T
+21684	Opúsculos por Alexandre Herculano - Tomo 08	Alexandre Herculano	DGM
+27084	Noites de insomnia, offerecidas a quem não póde dormir. Nº 05 (de 12)	Camilo Castelo Branco	7C
+30571	Fanny: estudo	Ernest Feydeau	50?
+27691	Silva Porto e Livingstone manuscripto de Silva Porto encontrado no seu espólio	António Francisco Ferreira da Silva Porto	_[X
+32381	Christo não volta (Resposta ao «Voltareis, ó Christo?» de Camillo Castello-Branco)	Alberto Pimentel	0D
+32645	Anthero do Quental, e Ramalho Ortigão	Alvaro do Carvalhal	D
+34289	Influencia da Religião sobre a Politica do Estado	Inácio José de Macedo	[GHM
+22729	Testamento Poetico-Anachreontico	João de Figueiredo Maio e Lima	;
+24843	As ratices da Rattazzi: O pello nacional	Ramalho Monteiro	8D
+26325	A Mulher Portugueza	Eduardo Shwalbach Lucci	_
+27310	O Oraculo do Passado, do presente e do Futuro (2/7) Parte Segunda: O oraculo das Salas	Bento Serrano	TH
+32295	Scenas da Roça: Poema de costumes nacionaes	António Corrêa	;
+29347	As Noites do Asceta	Alberto Pimentel	750
+31573	Um novo mundo	Guilherme Read Cabral	43
+32873	Portugal perante a revolução de Hespanha Considerações sobre o futuro da politica portugueza no ponto de vista da democracia iberica	Antero de Quental	[GM
+34276	A Vista Alegre: apontamentos para a sua historia	Marques Gomes	[XJ
+34293	A tentação do Mar	Augusto Casimiro	;
+16385	Obras poéticas de Nicoláo Tolentino de Almeida, Tom. II	Nicolau Tolentino	;
+19974	Verdades amargas estudo politico dedicado às classes que pensam, que possuem e que trabalham	Cláudio José Nunes	DM
+31656	Os factos	J. G. de Barros e Cunha	[XMN
+68751	Estudos sobre criminalidade e educação (philosophia e anthropagogia)	Manuel Antonio Ferreira-Deusdado	IG
+17962	Luar de Janeiro	Augusto Gil	;
+24661	Camilleana Collecção das obras de Camillo Castello Branco	João Xavier da Mota	CD
+29275	O Christão novo Romance Historico do Seculo XVI	Diogo de Macedo	7
+31693	O Padroado Portuguez na China	Alberto Feliciano Marques Pereira	[X]
+63606	Lupe	Affonso Celso de Assis Figueiredo, conde de Affonso Celso	0
+33245	Sermão contra o Filosofismo do Seculo XIX	José Agostinho de Macedo	DWGH
+22723	Os Sinos Poesia Narrativa	Raul Sangreman Proença	;
+27542	O Centenario de José Estevão: Homenagem da Maçonaria Portugueza	S. de Magalhães Lima	CDXM
+28348	Inscripções portuguezas	Luciano Cordeiro	_
+34292	Ramalho Ortigão	Hemetério Arantes	C
+34719	Noites de Cintra	Alberto Pimentel	0
+36404	Memoria hydrografica das ilhas de Cabo Verde para servir de instrucção a carta das mesmas ilhas, publicada em o anno de 1790	F. A. Cabral	F
+32792	Um contemporaneo do Infante D. Henrique	Alberto Pimentel	C[VW^\
+22643	Santa Rita Pintor In Memoriam	Carlos Parreira	CJ
+31744	Continuação do Portugal enfermo por vicios, e abusos de ambos os sexos	José Daniel Rodrigues da Costa	;8
+34622	A Bibliotheca Nacional de Lisboa Suas deficiencias e remedios d'essas deficiencias	Xavier da Cunha	
+35324	Isabel d'Aragão a Rainha Santa Historia sucinta da sua vida, morte e excelsas virtudes	Anonymous	CV]^
+35982	A ultima ceia do Doutor Fausto	Alberto Pimentel	0
+27940	Musa Velha	Francisco Palha	;
+32794	Necessidade de um Ministerio de Instrucção Publica	Antonio da Costa de Souza de Macedo	XOM
+30424	As relações luso-brasileiras a immigração e a «desnacionalização» do Brasil	José Barbosa	_
+30921	Quadros de historia portugueza	I. F. Silveira da Mota	[VW
+59620	Quéda que as Mulheres Têm para os Tolos	Victor Hénaux	DG
+31743	Portugal enfermo por vicios, e abusos de ambos os sexos	José Daniel Rodrigues da Costa	D
+32869	Factos Notaveis da Historia Portugueza e Biographia do Marquez de Pombal	Josephina Pinto Carneiro Perestrello	C[WX]
+34621	Alocução ao Senhor Presidente da República	João Duarte Oliveira	DXM
+31197	Os jesuitas e o ensino	João Pandiá Calógeras	_]
+34386	Castilho e Quental: Reflexões sobre a actual questão litteraria	Augusto Malheiro Dias	D
+30355	O senhor Dom Miguel I, e a senhora Dona Maria II Comparações, reflexões, desengano	João Augusto Novaes Vieira	[X^
+34963	Ao de Leve	Brito Camacho	0
+31742	O Oraculo do Passado, do presente e do Futuro (7/7) Parte Setima: O oraculo dos Astros	Bento Serrano	_GH
+22616	Salve, Rei! Poesia de Camillo Castello Branco	Camilo Castelo Branco	;
+72793	Côrte na aldeia e noites de inverno (Volume II)	Francisco Rodrigues Lobo	0
+30856	Bom senso e bom gosto : resposta à carta que o sr. Antero de Quental dirigiu ao sr. Antonio Feliciano de Castilho Segunda edição...	Manuel, barão de Roussado Rousaddo	D
+32378	O Marquez de Pombal Lance d'olhos sobre a sua sciencia; politica e systema de administração; ideias liberaes que o dominavam; plano e...	Manuel Emídio Garcia	C[WXM
+36608	Obras posthumas	Nicolau Tolentino	;
+71871	Portugal contemporaneo, Vol. 2 (of 2)	J. P. Oliveira Martins	_[X
+29898	O Máo Rei e o Bom Subdito: Um Trecho da Historia Portugueza	Unknown	[^
+27941	Supplemento ao n.º 7 das Insomnias de Camillo Castello Branco	Anselmo de Moraes	CD
+30857	O Oraculo do Passado, do presente e do Futuro (5/7) Parte Quinta: O oraculo das Sinas	Bento Serrano	:H
+32790	Carta de Elmano da Cunha em resposta a outra Bom-senso e Bom-gosto, dirigida por Anthero do Quental ao excellentissimo senhor Antonio...	Elmano da Cunha	D
+34291	Quanto basta a respeito do dia 25 de abril de 1828	Manuel Cipriano da Costa	_[X^
+34624	Elogio Historico do Conde de Ficalho	Eduardo Burnay	C_
+30920	Musa Cerula	Augusto Gil	;
+35325	Memorandum ácerca das expedições realizadas na Zambesia septentrional durante os annos de 1885 a 1891	Carl Wiese	_[X
+63145	Electra: Drama em cinco actos	Benito Pérez Galdós	<
+31166	A India Portugueza Conferencia feita em 16 de março de 1908	Hypacio de Brion	_
+31575	A Pata no Choco	Anonymous	18
+34287	Crates Mallotes ou Critica Dialogistica dos Grammaticos Defuntos contra a pedantaria do tempo	Robert Guliver	8<
+63034	Comedia do Campo volume III (Scenas do Minho)	Bento Moreno	0
+23442	Lyra da Mocidade Primeiros Versos	Faustino Fonseca Júnior	;
+27255	O Marquez de Pombal á luz da Philosophia	Angelina Vidal	[G
+32789	Camões e a Fisionomia Espiritual da Pátria	Leonardo Coimbra	;G
+34961	O Bispo: Nova «Heresia», em verso	Guilherme Braga	;
+22648	O trophéo	C. Afonso dos Santos	;
+34755	O Romance da Rainha Mercedes	Alberto Pimentel	7
+34039	Aquela Família: Tipos, caricaturas e episódios provincianos	Ladislau Patrício	80
+30947	Scenas da Aldeia	A. Augusto de Miranda	0
+34286	Alexandre Herculano Conferencia pública realizada no Atheneu Commercial de Lisboa, na noite de 15 de Julho de 1900	Diogo Rosa Machado	C
+36560	Memoria sobre as diversas salgas da sardinha com o methodo de aproveitar as enxovas, e sobre a salga dos peixes grossos, como atum,...	Clemente Ferreira França	T
+27498	Dôr e Luz (Versos de um seminarista)	Acúrcio Correia da Silva	;
+32870	Guelfos e Gibelinos: Tentativa critica sobre a actual polemica litteraria	Eduardo Augusto Vidal	D
+34742	As Cinzas de Camillo	Bento de Oliveira Cardoso, Visconde de Villa-Moura	CD
+35130	Uma visita ao primeiro romancista portuguez em S. Miguel de Seide	Alberto Pimentel	DF
+29979	Os tripeiros romance-chronica do seculo XIV	Antonio José Coelho Louzada	75
+32647	O Infante Navegador: Poemeto	Alfredo Campos	;
+22647	A velha disciplina: Versos	Júlio Dumont	;
+34290	A Situação Política Conferência realizada no Salão Nobre da Liga Naval Portuguesa, na noite de 26 Fevereiro de 1918	Alfredo Pimenta	[M
+62853	Idyllios á beira d'agua Romance original	Alberto Pimentel	0
+30945	Memoria ácerca dos Portuguezes na Abyssinia	Luiz Augusto Pinto Soveral, visconde de Soveral	[W]
+33276	Viagem ao Parnaso Impressões da leitura da Velhice do Padre Eterno, poema notavel do distincto poeta Guerra Junqueiro	Frei Ugedio	;8
+31695	Folhas Soltas	Alberto Dias Guimarães	;
+32001	Delenda est Carthago!	Eduardo C. N. Pereira	GHOM
+29039	Um brado contra as monterias de cerco aos Lobos na Provincia do Alemtejo	José Paulo de Mira	_P
+33838	Descripção de algumas especies novas ou pouco conhecidas de crustaceos e arachnidios de Portugal e possessões portuguezas do ultramar	Felix Antonio de Brito Capello	
+34274	Liberdade de Imprensa	José Maria Barbosa de Magalhães	M
+33057	O Marquez de Pombal (folheto para poucos)	Manoel Caldas Cordeiro	[
+32296	Pero da Covilhan: Episodio Romantico do Seculo XV	Zephyrino Brandão	753
+24620	José Estevão (Edição do centenario)	Eduardo de Sousa	C[M
+32380	O Romance d'uma cantora	Alfred Sirven	0
+79776	A saudade portuguesa	Carolina Michaëlis de Vasconcellos	
+34623	O Claro Riso Medieval	João de Lebre e Lima	8V
+79584	Da vida e feitos d'El Rei D. Manoel	Jerónimo Osório	
+79619	Historia geral da invasão dos francezes em Portugal e da restauração deste reino (Volume II)	José Acúrsio das Neves	
+79564	Historia geral da invasão dos francezes em Portugal e da restauração deste reino (Volume I)	José Acúrsio das Neves	
+79650	Historia geral da invasão dos francezes em Portugal e da restauração deste reino (Volume IV)	José Acúrsio das Neves	
+79695	Arte da grammatica da lingua do Brasil	Luis Figueira	
