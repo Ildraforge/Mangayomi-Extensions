@@ -1,0 +1,24 @@
+#1	23	2026-12-28
+30027	Sult	Knut Hamsun	0
+43724	Markens grøde, Første del	Knut Hamsun	0
+13041	Vildanden	Henrik Ibsen	<
+43725	Markens grøde, Anden del	Knut Hamsun	0
+32245	Jenny: Roman	Sigrid Undset	0
+77368	Skum	Edith Øberg	
+43788	Vrakets hemmelighet	Robert Louis Stevenson, Lloyd Osbourne	30
+16665	Catilina	Henrik Ibsen	<
+53978	Veien til Skjønhed, Sundhed og et Langt Liv	Boyd Laynard	TR
+63200	Baron von Münchhausens merkværdige reiser og eventyr	Rudolf Erich Raspe	83:
+14686	Hærmændene på Helgeland Med anmerkninger av stud. mag. Birger Knudsen	Henrik Ibsen	7<
+15291	Gildet på Solhaug	Henrik Ibsen	<2
+15669	Fru Inger til Østråt	Henrik Ibsen	7<
+15748	Kærlighedens Komedie	Henrik Ibsen	<
+12844	Den engelske Lods	Henrik Arnold Wergeland	;
+56863	Onkel Toms Hytte	Harriet Beecher Stowe	02=
+59635	Norsk literaturhistorie for gymnasiet, lærerskoler og høiere folkeskoler Med et tillæg om de forskjellige literaturarter	Chr. Broch, M. Seip	_
+20550	Presten som ikke kunde brukes	Carl E. Nordberg	0
+34239	Buffalo Bill: Helten Fra Prærien	Roger Nielsen	CY
+34062	Luftseilerens Skat	Claude Grahame-White, Harry Harper	73
+76450	Boblen	Edith Øberg	0
+11293	Jan van Huysums Blomsterstykke: En Buket	Henrik Arnold Wergeland	;J
+34183	S/S "Styggen"	Burchard Jessen	30

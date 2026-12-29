@@ -1,0 +1,32 @@
+#1	31	2026-12-28
+31536	Pan Tadeusz Czyli Ostatni Zajazd na Litwie. Historja Szlachecka z r. 1811 i 1812 we Dwunastu Księgach Wierszem	Adam Mickiewicz	;2
+34079	Tajemnica Baskerville'ów: dziwne przygody Sherlocka Holmes	Arthur Conan Doyle	60>
+6000	Ironia Pozorów	Maciej Łubieński	0
+28044	Kopciuszek: Baśń fantastyczna	Jacob Grimm, Wilhelm Grimm	9:
+15201	Szachy i Warcaby: Droga do mistrzostwa	Edward Lasker	TS
+8119	Sklepy cynamonowe	Bruno Schulz	B1
+28014	Jeden miesiąc życia: utwory prozą	Ludwik Bruner	0
+17473	Przyjaciel Dziatek Wierszyki dla — Dziatwy Polskiej w Ameryce	Karol Wachtl	9;
+27178	Na śmierć, 1863	Jan Gnatowski	0
+28049	Balady i romanse	Adam Mickiewicz	;:
+27729	Bajki	Adam Mickiewicz	;:
+27081	Sonety Adama Mickiewicza	Adam Mickiewicz	;
+33598	Język Polski, 1920, nr 3 (maj/czerwiec)	Kazimierz Nitsch, Jan Łoś	;E
+27208	Threny	Jan Kochanowski	;
+27928	Pobudka: zbiorek poezji	Adam Asnyk	;
+27062	Romeo i Julia Tragedya w 5 Aktach	William Shakespeare	<2>
+27937	Wiersz do Króla Pruskiego Napisany Przy Zdobyciu Arsenału Dnia 14 Czerwca 1848 W Berlinie	Wł. L. Anczyc	;@M
+28153	Grażyna: Powieść Litewska	Adam Mickiewicz	7
+34635	Menazerya ludzka	Gabriela Zapolska	0
+28009	Szopka Wiersz Or-Ota	Artur Oppman	;:
+27871	Moja Beatrice	Zygmunt, hrabia Krasiński	;
+30407	O odkryciach i wynalazkach Odczyt popularny wypowiedziany dnia 23 marca 1873 r.	Bolesław Prus	D
+28121	Anhelli	Juliusz Słowacki	;
+35301	Łąka	Bolesław Leśmian	;
+27723	Moja Pierwsza Bitwa: Opowiadanie Sierżanta	Adam Mickiewicz	70
+38459	Bez przewodnika	Cecylia Niewiadomska	30
+27835	Wiesław sielanka krakowska w pięciu aktach	Kazimierz Brodziński	;
+36526	Legendy i pieśni ludu polskiego nowo odkryte	Wacław Aleksander Maciejowski	:
+28168	Żywila: Powiastka z Dziejów Litewskich	Adam Mickiewicz	7:
+28296	Rozmowa Pòlocha z Kaszëbą	Florian Stanisław Ceynowa	_
+31531	O Sprawie Glodowej W Galicyi 1866 Luzne Uwagi	Karol Langie	[X

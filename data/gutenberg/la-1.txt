@@ -1,0 +1,142 @@
+#1	141	2026-12-28
+227	Aeneidos	Virgil	;:2
+28233	Philosophiae Naturalis Principia Mathematica	Isaac Newton	G
+47001	De Officiis	Marcus Tullius Cicero	G
+23306	Meditationes de prima philosophia	René Descartes	G
+50280	Latin Phrase-Book	Carl Meissner	
+16564	Amphitryo, Asinaria, Aulularia, Bacchides, Captivi Amphitryon, The Comedy of Asses, The Pot of Gold, The Two Bacchises, The Captives	Titus Maccius Plautus	<2
+72396	The complete works of John Gower, volume 4	John Gower	;2>
+218	C. Iuli Caesaris De Bello Gallico, I-IV	Julius Caesar	U\
+46938	The Works of Horace, with English Notes Twentieth Edition	Horace	;2
+54243	Demoniality; or, Incubi and Succubi	Ludovico Maria Sinistrari	:GH
+13316	The Theological Tractates and The Consolation of Philosophy	Boethius	2GH
+24967	First Oration of Cicero Against Catiline with Notices, Notes and Complete Vocabulary	Marcus Tullius Cicero	DU
+33849	Confessiones	of Hippo, Saint Augustine	C2GH
+16439	Apicii librorum X qui dicuntur De re coquinaria quae extant	Apicius	UQ
+226	Cicero's Orations	Marcus Tullius Cicero	DU
+21827	M. Fabi Quintiliani institutionis oratoriae liber decimus	Quintilian	DG
+231	Georgicon	Virgil	;2P
+14945	Cato Maior de Senectute with Introduction and Notes	Marcus Tullius Cicero	G
+229	The Bucolics and Eclogues	Virgil	;2
+39355	Speeches against Catilina	Marcus Tullius Cicero	DU
+25861	Stories from Aulus Gellius Being Selections And Adaptations From The Noctes Atticae	Aulus Gellius	9DUG
+7466	The Principal Navigations, Voyages, Traffiques and Discoveries of the English Nation — Volume 02	Richard Hakluyt	FZW
+43789	La Germanie Texte latin avec introduction, notes et lexique des noms propres	Cornelius Tacitus	[U
+8738	Fasti	Ovid	;:2
+33311	Selections from Viri Romae	C. F. L'Homond	9:
+14970	Academica	Marcus Tullius Cicero	2G
+52692	Homeri Carmina et Cycli Epici Reliquiæ. Pars Prima: Ilias	Homer	:2
+18837	Commentarii de Bello Gallico, Libri V-VIII	Julius Caesar	U\
+27672	Punicorum Libri Septemdecim	Tiberius Catius Silius Italicus	;2U
+22119	The Satires of A. Persius Flaccus	Persius	;
+14959	The Hymns of Prudentius	Prudentius	;H
+51812	Vitruvii De architectura libri decem	Vitruvius Pollio	L
+7402	C. Sallusti Crispi De Bello Catilinario Et Jugurthino	Sallust	U
+20771	Species Plantarum, Sections I-III	Carl von Linné	
+69275	Haririus latinus sive Mohammedis Alcasemi, filius Alii, filius Mohammedis, filius Otmani, Hariri bazrensis, haramensis, narrationes...	Hariri	B
+52693	Homeri Carmina et Cycli Epici Reliquiæ. Pars Secunda: Odyssea	Homer	:2U
+51444	Claudian, volume 2 (of 2) With an English translation by Maurice Platnauer	Claudius Claudianus	;2
+63139	Fratris Felicis Fabri Evagatorium in Terrae Sanctae, Arabiae et Egypti Peregrinationem. Volumen Tertium	Felix Fabri	F]
+38503	The Oxford Book of Latin Verse From the earliest fragments to the end of the Vth Century A.D.	H. W. Garrod	;
+27050	De Canibus Britannicis: Of Englishe Dogges	John Caius	P
+71280	Lexicon Latinum	Franz Wagner	
+23294	Catulli Carmina	Gaius Valerius Catullus, Robinson Ellis	;2
+60772	Fratris Felicis Fabri Evagatorium in Terrae Sanctae, Arabiae et Egypti peregrinationem. Volumen Secundum	Felix Fabri	FV]
+58528	Fratris Felicis Fabri Evagatorium in Terrae Sanctae, Arabiae et Egypti peregrinationem. Volumen Primum	Felix Fabri	FV]H
+9175	The Art of Poetry: an Epistle to the Pisos Q. Horatii Flacci Epistola Ad Pisones, De Arte Poetica.	Horace	;D2
+9090	Germania and Agricola	Cornelius Tacitus	C[U
+51443	Claudian, volume 1 (of 2) With an English translation by Maurice Platnauer	Claudius Claudianus	;2
+9646	Horace: Odes and Epodes	Horace	;2
+33197	Döderlein's Hand-book of Latin Synonymes	Ludwig von Doederlein	
+46768	Julius Cæsar	William Shakespeare	<2>U
+27049	Species Plantarum, Sections IV-V	Carl von Linné	
+8997	Ritchie's Fabulae Faciles: A First Latin Reader	Francis Ritchie	9:
+56312	Rules and Examples of Perspective proper for Painters and Architects, etc. In English and Latin: Containing a most easie and expeditious...	Andrea Pozzo	LJT
+76193	Mr. Ray's travels, Vol. 2	John Ray, Leonhard Rauwolf	FW
+50732	Rebilius Cruso: Robinson Crusoe, in Latin; a book to lighten tedium to a learner	Daniel Defoe	0>
+51139	Platonis Apologia Socratis	Plato	2UG
+22919	Le procès des Templiers, Tome I.	Jules Michelet	[V]
+825	Latin Vulgate, Bible Book Titles and Names	Anonymous	H
+20356	Hero and Leander and Other Poems	Christopher Marlowe, George Chapman	;>
+66595	Monumentum Ancyranum: The Deeds of Augustus	Emperor of Rome Augustus	CU
+73700	Manuel de synonymie Latine	Ludwig von Doederlein	
+237	Sexti Properti Elegiarvm: Liber Primvs	Sextus Propertius	;2
+35803	De Latino sine Flexione; Principio de Permanentia	Giuseppe Peano	
+8400	Selections from Erasmus: Principally from his Epistles	Desiderius Erasmus	D[
+31010	Species Plantarum, Sections XI-XIII	Carl von Linné	
+25055	The Odes of Casimire, Translated by G. Hils	Maciej Kazimierz Sarbiewski	;
+56842	Herodoti Historiarum Libri IX	Herodotus	U
+38937	Sertum Anglicum, seu, Plantae Rariores quae in Hortis Juxta Londinum Imprimis in Horto Regio Kewensi excoluntur, ab anno 1786 ad annum...	Charles Louis L'Héritier de Brutelle	P
+30345	Octavia Praetexta	Lucius Annaeus Seneca, Carl Hosius	<2
+43686	De la démonialité des animaux incubes et succubes	Ludovico Maria Sinistrari	VGH
+70468	Rebilius Crūsō	Daniel Defoe	30>
+34733	Hymni ecclesiae	John Henry Newman	;H
+607	Die Augsburger Confession	Philipp Melanchthon	W]H
+30104	Species Plantarum, Sections VI-X	Carl von Linné	
+51220	Crito	Plato	2G
+73030	Robinson Crusoëus	Joachim Heinrich Campe, Daniel Defoe	30@
+70713	Colloquia, sive Confabulationes tyronum literatorum	Hermannus Schottennius	
+52691	Homeri Carmina et Cycli Epici Reliquiæ. Pars Tertia: Hymni	Homer	;:2
+27219	Punicorum Libri Septemdecim	Tiberius Catius Silius Italicus	;2U
+74851	The story of Robinson Crusoe in Latin	Joachim Heinrich Campe, Daniel Defoe	9302
+22920	Le procès des Templiers, Tome II.	Jules Michelet	V]^
+53315	Hesiodi Carmina	Hesiod	;:2
+49764	Aristophanis Lysistrata	Aristophanes	<2
+48681	Pericla Navarchi Magonis; sive, Expeditio Phoenicia Annis Ante Christum Mille	David-Léon Cahun	73:
+16400	De M. Terenti Varronis Libris Grammaticis	Marcus Terentius Varro	U
+51045	Ephemerides Barometricae Mutinenses (anni M.DC.XCIV) Cum Disquisitione Causae ascensus ac descensus Mercurii in Torricelliana fistula...	Bernardino Ramazzini, Giovan Battista Boccabadati	W
+17859	Colloquium heptaplomeres de rerum sublimium arcanis abditis	Jean Bodin	GH
+66977	[Pausaniou Ellados periegesis] = Pausaniae Descriptio Græciæ	Pausanias	:FU
+41255	Prodromus Florae Norfolkicae Sive, Catalogus stirpium quae in insula Norfolk annis 1804 et 1805 a Ferdinando Bauer collectae et...	Stephan Endlicher	P
+18331	De Graecorum Medicis Publicis	Rudolf Pohl	UR
+39534	Tentamen Botanicum de Filicum Generibus Dorsiferarum Mémoires de l'Académie Royale des Sciences de Turin vol. 5, 401-422	James Edward Smith	
+15680	De Usu Ratiocinii Mechanici in Medicina	Herman Boerhaave	WR
+19072	Opuscula Selecta Neerlandicorum Nederlandsch Tijdschrift voor Geneeskunde	Hector Treub, Herman Boerhaave	DXR
+49697	Dissertationem de hominibvs post mortem sangvisvgis, vvlgo sic dictis Vampyren	Johann Christoph Pohl, Johann Gottlob Hertel	WI
+56744	Puer romanus	R. B. Appleton, W. H. S. Jones	9U
+828	Latin Vulgate, Daniel: Prophetia Danielis	Anonymous	UH
+36186	Florulae Insularum Australium Prodromus	Georg Forster	F
+41763	Dissertatio inauguralis physico-medica de respiratione quam consensu & auctoritate gratiosissimi medicorum ordinis in universitate...	Daniel Bernoulli	R
+33786	Readings from Latin Verse; With Notes	Curtis C. Bushnell	;
+45527	Omnia Opera Sancti Patricii All the Works of Saint Patrick	Saint Patrick	CUH
+16562	Chemiam artibus academicis jure esse inserendam	Hieronymus David Gaubius	DW
+29645	The Gate to Cæsar	Julius Caesar	U
+17713	Ars grammaticae Iaponicae linguae	Diego Collado	
+64146	Mons Spes, et novellæ aliæ	E. Parmalee Prentice, Edward Bulwer Lytton, Baron Lytton	1
+826	Latin Vulgate, Esther: Liber Esther	Anonymous	:H
+39186	Charta Sancti Patricii	Saint Patrick	]H
+34914	De Plantis Esculentis Insularum Oceani Australis Commentatio Botanica	Georg Forster	_P
+56651	Primus Annus	W. L. Paine, Cyril Lyttleton Mainwaring	
+68935	Insula thesauraria	Robert Louis Stevenson	30
+827	Latin Vulgate, Esther: Liber Esther	Anonymous	:H
+10054	Nova analysis aquarum Medeviensium	Jöns Jakob, friherre Berzelius	R
+16561	Encomium artis medicae	Desiderius Erasmus	R
+58978	Galeni pergamensis de temperamentis, et de inaequali intemperie	Galen	WRG
+31894	Two Latin Plays for High-School Students	Susan Paxson	<U
+37641	In Illud: Omnia mihi tradita sunt a Patre A Homily on Matthew 11:27, In Latin and the Original Greek	Saint, Patriarch of Alexandria Athanasius	H
+46456	Mysterium Arcae Boulé	Burton Egbert Stevenson	60
+38708	De Tribus Habitaculis Liber	Saint Patrick	VGH
+73440	Canto heróico sobre as façanh. dos portugueses na expedição de Tripoli	José Francisco Cardoso	7;
+18976	Encomium Artis Medicae: De Lof Der Geneeskunde	Desiderius Erasmus	DR
+57232	Pons tironum	R. B. Appleton, W. H. S. Jones	
+57615	Fabulae, virginibus puerisque aut narrandae aut recitandae	R. B. Appleton	19:
+32549	Declaration of Faith, in Latin and the Original Greek	Saint, Patriarch of Alexandria Athanasius	U]GH
+29495	Sancti Hilarii: Pictaviensis Episcopi Opera Omnia Patrologiae Cursus Completus; Tomus X	Saint, Bishop of Poitiers Hilary, J. A. Giles	]GH
+27655	De Rariorum Animalium atque Stirpium Historia	John Caius	WP
+34078	Dissertatiunculae Quaedam Critico-Theologicae	John Henry Newman	]GH
+23143	Sancti Hilarii: Epistola Ad Abram Filiam Suam (Circa Finem Anni 558 Missa.) Patrologiae Cursus Completus; Tomus X	Saint, Bishop of Poitiers Hilary	DH
+74617	S. Patricii Confessio, in epistola ad Hibernos explicata	Saint Patrick	
+26570	De Pronunciatione Graecae & Latinae Linguae	John Caius	
+74516	De Duodecim Abusionibus Sæculi	Saint Patrick	
+59357	Introduction to Anatomy, 1532 With English translation and an introductory essay on anatomical studies in Tudor England by C.D. O'Malley...	David Edguard	WR
+19955	L'institution des enfans, ou conseils d'un père à son fils Imités des vers que Muret a écrits en latin, pour l'usage de son neveu, et...	Nicolas Louis, comte François de Neufchâteau	;?
+59382	Secreta Monita Societatis Jesu. The Secret Counsels of the Society of Jesus, in Latin and English	Robert J. Breckinridge	]
+52593	Dissertatio medica inauguralis de ictero	William Macoubrey	XR
+20371	Le catalogue des livres censurez par la faculté de theologie de Paris	Université de Paris. Faculté de théologie	W]
+4317	Prophetia Ionae	Anonymous	:H
+15582	Chartvlarivm Ecclesiae Sancti Petri de Bvrgo Valentiae Ordinis Sancti Avgvstini	Ulysse Chevalier	V]
+22368	De francicae linguae recta pronuntiatione	Théodore de Bèze	
+74616	Epistola ad Coroticum	Saint Patrick	
+70569	Pvcna porcorvm	Jean-Leo Placentius	;
+34913	De Essentia Patris Et Filii Patrologiae Cursus Completus; Series Latini; Tomus X; Columns 887-888	J.-P. Migne	WGH
+59888	Termini medici in lingua fennica occurrentes Dissertatio academica	Johannes Agapetus Törngren	R

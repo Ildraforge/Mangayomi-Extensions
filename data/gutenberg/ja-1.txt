@@ -1,0 +1,22 @@
+#1	21	2026-12-28
+1982	羅生門	Ryūnosuke Akutagawa	1
+35018	雲形紋章	John Meade Falkner	70>
+41325	幽霊書店	Christopher Morley	0=
+31617	刺靑	Jun'ichiro Tanizaki	0
+31757	お目出たき人	Saneatsu Mushanokoji	0
+32978	下宿人	Marie Belloc Lowndes	0>
+32941	何處へ	Hakuchō Masamune	0
+35327	あめりか物語	Kafu Nagai	0
+34158	入れかわった男	E. Phillips Oppenheim	60>
+39287	苦悶の欄	Earl Derr Biggers	560=
+2592	マルチン・ルターの小信仰問答書	Martin Luther	H
+34013	血笑記	Leonid Andreyev	0\
+34636	腕くらべ	Kafu Nagai	0
+36459	羹	Jun'ichiro Tanizaki	0
+37605	惡魔	Jun'ichiro Tanizaki	0
+33307	友情	Saneatsu Mushanokoji	0
+37626	續惡魔	Jun'ichiro Tanizaki	0
+38697	殉情詩集	Haruo Sato	;
+36976	裁判	Elmer Rice	6<
+34084	法螺男爵旅土産	Kuni Sasaki	830
+36358	火星の記憶	Raymond F. Jones	40

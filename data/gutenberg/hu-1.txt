@@ -1,0 +1,656 @@
+#1	655	2026-12-28
+41504	Petőfi Sándor összes költeményei Hazai művészek rajzaival díszített negyedik népies kiadás	Sándor Petőfi	;
+66263	Don Quijote de la Mancha	Miguel de Cervantes Saavedra	02
+42020	Székelyföldi gyüjtés; Magyar népköltési gyüjtemény 3. kötet	János Kriza, Elek Benedek	;:
+42286	Álomvilág: Elbeszélések	Zoltán Ambrus	14
+40039	A magyar nép művészete (1. kötet) A kalotaszegi magyar nép művészete	Dezső Malonyay	J
+43324	Csongrádmegyei gyüjtés; Magyar népköltési gyüjtemény 2. kötet	Károly Török	;:
+43603	Népmesék Heves- és Jász-Nagykun-Szolnok-megyéből; Magyar népköltési gyüjtemény 9. kötet	János Berze Nagy	:
+40088	Grimm testvérek összegyüjtött meséi	Jacob Grimm, Wilhelm Grimm	1:
+39737	Magyar népdalok (Magyar remekirók 54. kötet)	Sándor Endrődi	;:
+66903	Emil, vagy a nevelésről	Jean-Jacques Rousseau	G
+56460	Dekameron (3. rész) Száz novella	Mór Jókai	0
+38852	Eredeti népmesék	László Arany	:
+47073	Elegyes gyüjtések Magyarország és Erdély különböző részeiből; Magyar népköltési gyüjtemény 1. kötet	László Arany, Pál Gyulai	;:
+40392	A magyar népköltés gyöngyei: A legszebb népdalok gyüjteménye	Elek Benedek	;:
+42094	Székelyföldi gyüjtés; Magyar népköltési gyüjtemény 7. kötet	Oszkár Mailand	;:
+43653	Mikor a mécses már csak pislog: Elbeszélések	Kálmán Mikszáth	1
+69689	A Pál-utcai fiúk: Regény kis diákok számára	Ferenc Molnár	90
+39352	Gaal György magyar népmese-gyűjteménye (3. kötet)	György Gaal	:
+39649	Népdalok és mondák (3. kötet); Magyar népköltési gyüjtemény	János Erdélyi	;:
+38494	A magunk szerelme: Versek	Endre Ady	;
+43029	Új versek	Endre Ady	;
+42071	Cognac-idillek	Tamás Kóbor	1
+39931	Népdalok és mondák (1. kötet); Magyar népköltési gyüjtemény	János Erdélyi	;:
+38673	Édes anyaföldem! : Egy nép s egy ember története (2. kötet)	Elek Benedek	0
+47027	Nagy magyarok élete (2. kötet)	Elek Benedek	C[^
+45246	Gróf Gvadányi József és Fazekas Mihály (Magyar remekirók 6. kötet)	József, gróf Gvadányi, Mihály Fazekas	;C[
+56591	Az arany ember (1. rész) Regény	Mór Jókai	73
+39699	Magyar népballadák (Magyar remekirók 55. kötet)	Sándor Endrődi	;:
+56592	Az arany ember (2. rész) Regény	Mór Jókai	0
+41699	Buda halála: Hún rege	János Arany	;:
+69347	Drakula: angol regény	Bram Stoker	602>
+43746	Apró regények (1. kötet)	Sándor Bródy	1
+43479	Zágoni Mikes Kelemen törökországi levelei (2. kötet)	Kelemen Mikes	DW
+75674	Valentine	Ernő Szép	50
+43478	Zágoni Mikes Kelemen törökországi levelei (1. kötet)	Kelemen Mikes	D
+42143	Thury Zoltán összes művei (2. kötet) Emberhalál és egyéb elbeszélések	Zoltán Thury	1
+42325	Régi magyar vitézi énekek és elegyes dalok (1. kötet)	Kálmán Thaly	7;
+56057	Hétfalusi csángó népmesék; Magyar népköltési gyüjtemény 10. kötet	Antal Horger	:
+42465	Vidéki hirek, és más elbeszélések	Zsigmond Móricz	1
+56996	Ipolyi Arnold népmesegyüjteménye; Magyar népköltési gyüjtemény 13. kötet	Arnold Ipolyi	:
+46089	Mesék és regék	Mór Jókai	:
+38541	A halottak élén	Endre Ady	;
+39299	Gaal György magyar népmese-gyűjteménye (1. kötet)	György Gaal	:
+47542	Mire megvénülünk (2. kötet)	Mór Jókai	0
+55912	A jövő század regénye, 2. rész	Mór Jókai	40
+76235	Az egri csillagok (I. kötet)	Géza Gárdonyi	732
+5640	Báró Podmaniczky Pál és a norvég Biblia Elbeszélés a 18 nyelvü nagyapáról 77 nyelven és rovásírással	Ilona Kutas	1D
+38914	Válogatott magyar népdalok Képes kiadás	János Erdélyi	;:
+46562	Rejtelmek (1. kötet)	Sándor Bródy	0
+75959	Ázsiai titkok, ázsiai emberek =	Ferdynand Antoni Ossendowski	F
+42379	Öreg szekér fakó hám: Újabb elbeszélések	Kálmán Mikszáth	1
+56458	Dekameron (1. rész) Száz novella	Mór Jókai	70
+68900	Modern költők: Külföldi antológia a költők arcképeivel	Dezső Kosztolányi	;
+55911	A jövő század regénye, 1. rész	Mór Jókai	740
+75946	Feltalálók, felfedezők, nagy emberek	Wilhelm Ostwald	CG
+76236	Az egri csillagok (II. kötet)	Géza Gárdonyi	730
+43777	Az uj földesur (1. kötet)	Mór Jókai	70
+47541	Mire megvénülünk (1. kötet)	Mór Jókai	0
+69391	Utazás a Holdba kilenczvenhét óra és husz percz alatt	Jules Verne	430
+42372	Az igazi humoristák: Cikkek a magyar nép humoráról	Kálmán Mikszáth	8D
+42242	Az akarat szabadságáról	Arthur Schopenhauer	G
+63069	Arab regék (1. kötet)	Mihály Vörösmarty	3:
+38728	Dunamelléki eredeti népmesék (1. kötet)	László Merényi	3:
+27565	Magyar élet: Elbeszélések	István Bársony	1
+43801	Emberek: Elbeszélések	Sándor Bródy	1
+42047	Századunk magyar irodalma képekben: Széchenyi föllépésétől a kiegyezésig	Sándor Endrődi	[
+67249	Kritikai dolgozatok, 1854-1861	Pál Gyulai	CD
+42207	Thury Zoltán összes művei (3. kötet) A kapitány és egyéb elbeszélések	Zoltán Thury	0
+47835	Gróf Kaczaifalvi László avagy a természetes ember	Ferenc Verseghy	0
+38476	A menekülő Élet	Endre Ady	;
+42264	Magyarok: Elbeszélések	Zsigmond Móricz	1
+38563	Sajóvölgyi eredeti népmesék (1. kötet)	László Merényi	3:
+40561	A przemysli repülő: Regény a nagy háborúból	Kurt Matull	73
+40669	Esik a hó: Novellák	Frigyes Karinthy	1
+46563	Rejtelmek (2. kötet)	Sándor Bródy	0
+40801	Giroflé és Girofla: Regény (2. kötet)	Zoltán Ambrus	0
+75143	Világ ura	Jules Verne	430?
+76150	Indiában	Waldemar Bonsels	F@
+39419	Eredeti népmesék (1. rész)	László Merényi	:
+43443	Elbeszélések	Gergely Csiky	0
+40685	Timár Virgil fia	Mihály Babits	0
+76130	Marc. Aurel. Antoninus elmélkedései	Emperor of Rome Marcus Aurelius	D2G
+64403	Antigone	Sophocles	<:2
+66989	Emberi miniatürök	Sándor Tonelli	BCV
+41539	Bukfenc	Gyula Krúdy	0
+68188	Nagy idők, nagy emberek: Regény	Gereben Vas	7
+72478	Múlt és jövő	Gustave Le Bon	X\IO
+42326	Régi magyar vitézi énekek és elegyes dalok (2. kötet)	Kálmán Thaly	7;
+56295	Török világ Magyarországon (1. rész) Történeti regény	Mór Jókai	7
+75779	Két hajó	Frigyes Karinthy	1
+74117	Az alispán úr	György Szemere	0
+66159	Huckleberry Finn kalandjai	Mark Twain	302=
+74013	A vagyon tudománya	J. A. Hobson	N
+39336	Gaal György magyar népmese-gyűjteménye (2. kötet)	György Gaal	3:
+56525	Délvirágok; Oceánia	Mór Jókai	7:
+40577	A Berzsenyi-leányok tizenkét vőlegénye: Tollrajzok a mai Budapestről	Zoltán Ambrus	0
+73813	Játék a kastélyban	Ferenc Molnár	<
+68321	Az emberiség képviselői	Ralph Waldo Emerson	G
+38605	Magyar népmesék Képes kiadás	János Erdélyi	:
+57477	A láthatatlan ember: Regény	Géza Gárdonyi	7
+57213	Hazai rejtelmek: Regény (1. kötet)	Lajos Kuthy	0
+64278	Életbölcseség: Aforizmák	Arthur Schopenhauer	G
+57029	Megtörtént regék: Beszélyek	Mór Jókai	1
+68911	Szent Péter esernyője	Kálmán Mikszáth	0
+43694	Nyomor	Sándor Bródy	0
+66814	Éjfél: Magyar irók misztikus novellái	Aladár Bálint, Mihály Babits	1
+38568	Sajóvölgyi eredeti népmesék (2. kötet)	László Merényi	3:
+38641	Édes anyaföldem! : Egy nép s egy ember története (1. kötet)	Elek Benedek	C_
+56532	Tanár úr kérem: Képek a középiskolából	Frigyes Karinthy	80
+66444	Im-ígyen szóla Zarathustra	Friedrich Wilhelm Nietzsche	G
+67849	Népek az ország használatában	István Tömörkény	D
+43747	Apró regények (2. kötet)	Sándor Bródy	1
+72588	Világok harca	H. G. Wells	402>
+38465	Vadvizek zúgása: Versek, Rodnaborberek, 1921 június-július	Sándor Reményik	;
+57214	Hazai rejtelmek: Regény (2. kötet)	Lajos Kuthy	0
+63070	Arab regék (2. kötet)	Mihály Vörösmarty	:
+40740	Palóc népköltemények	Gyula Pap	;:
+55453	A vénülés elhárítása és az élet meghosszabbítása Célszerű életmóddal és gyógyeszközökkel	Arnold Lorand	TR
+72527	A tömegek lélektana	Gustave Le Bon	IO
+68934	A fáklya	Zsigmond Móricz	0
+69034	A Bakony (2. kötet)	Károly Eötvös	:_
+75960	Állatok, emberek és istenek =	Ferdynand Antoni Ossendowski	3FX
+55632	Vadon virágai	Mór Jókai	0
+56296	Török világ Magyarországon (2. rész) Történeti regény	Mór Jókai	70
+73781	Tolsztoj	Stefan Zweig	CA
+27546	Különféle magyarok meg egyéb népek	István Tömörkény	1
+43778	Az uj földesur (2. kötet)	Mór Jókai	7
+41612	A középkor főbb krónikásai a magyarok honfoglalása koráig	Sándor Márki	[V
+69231	Egy naplopó tünődései	Jerome K. Jerome	80
+40748	Béla, a buta	Dezső Kosztolányi	0
+56189	Erdély aranykora: Regény	Mór Jókai	73
+69015	Közép-ázsiai utazás	Ármin Vámbéry	F
+67773	Elnémult harangok: Regény	Viktor Rákosi	0
+72738	A csudafa	Elek Benedek	0:
+73726	A püspök lelke	H. G. Wells	0>H
+56636	Kárpáthy Zoltán: Regény	Mór Jókai	0
+67140	Légy jó mindhalálig	Zsigmond Móricz	90
+68952	Uj Zrinyiász	Kálmán Mikszáth	78
+72409	Regényirók	Géza Voinovich	DA
+74063	Az egyszeri királyfi	Ernő Szép	4<:
+75135	Az aruvimi erdő titka és egyéb szatirák	Ferenc Molnár	18
+75194	Napnyugati mesék	Ferenc Herczeg	180
+41587	Testamentum és Hat levél	Elek Benedek	D
+42471	A peleskei notárius: Bohózat három szakaszban négy felvonással	József Gaal	8<
+69380	Zord idő (1. kötet): Regény három részben	Zsigmond, báró Kemény	70
+75079	A Gyurkovics-lányok	Ferenc Herczeg	0
+34759	A vörös regina: regény	Árpád Abonyi	70
+40627	Apró regények és esetek	György Szemere	0
+42272	Balgatag szerelem: Elbeszélések	Gábor Oláh	1
+41601	Magyarhon szépségei; A legvitézebb huszár	Mór Jókai	70
+65055	A báróné ténsasszony: Regény	Lajos Tolnai	0
+66149	Két város: Regény három könyvben	Charles Dickens	702>
+39450	Erdély hegyei közt	László Tompa	;
+64538	Utazás a föld központja felé (1. rész)	Jules Verne	430
+38461	Csak így... : Versek, 1918-20.	Sándor Reményik	;
+75236	Magdolna és egyéb elbeszélések	Ferenc Molnár	1
+55711	Egy az Isten (1. rész)	Mór Jókai	70
+66741	Vámbéry Ármin vázlatai Közép-Ázsiából Ujabb adalékok az oxusmelléki országok népismereti, társadalmi és politikai viszonyaihoz	Ármin Vámbéry	F
+67952	Kant-breviarium: Kant világnézete és életfelfogása	Immanuel Kant	G
+69033	A Bakony (1. kötet)	Károly Eötvös	_
+74073	Vérben, vasban	Zsigmond Móricz	DX\
+43194	A fészek regényei: Elbeszélések	Kálmán Mikszáth	1
+69738	A vén gazember	Kálmán Mikszáth	0
+41683	Figurák. (Furcsa emberekről furcsa históriák.)	Géza Gárdonyi	18
+67875	Anatole: Regény	István Toldy	0
+75774	Arcképek a zenevilágból	Viktor Papp	CDK
+76042	Gulliver utazásai	Jonathan Swift	302>
+66603	A babonák könyve	János Varga	_GO
+69520	Capillária: Regény	Frigyes Karinthy	40
+75866	Találkozásaim az antiszemitizmussal	Lajos Nagy	CDO
+56922	Rab Ráby: Regény	Mór Jókai	70
+64502	Életemből (II. rész) Igaz történetek. Örök emlékek. Humor. Utleirás.	Mór Jókai	8CF[\
+45147	Éjszaka	Sándor Bródy	0
+55647	Fekete gyémántok	Mór Jókai	40
+76136	Tanulmányok II.	Ferenc Herczeg	DM
+56912	Novellák	Mór Jókai	17
+68945	Pesti album: Krúdy Gyula feljegyzései és elbeszélései	Gyula Krúdy	1D
+72590	Éhség	Knut Hamsun	0
+76315	Az örök film	Mária Berde	0
+76175	"... és a felelősségtől való rettegés"	Émile Faguet	D?M
+38744	Dunamelléki eredeti népmesék (2. kötet)	László Merényi	:
+75811	Nagy tudósok	Jenő Cholnoky	C
+66219	Uzoni Margit: Regény fiatal leányok számára	Elek Benedek	90
+40494	A könyv története (1. rész) A magyar könyvnyomtatás és könyvkereskedelem rövid története a legrégibb időktől napjainkig	Károly Steinhofer	_[
+72674	Őszi csillagok	Knut Hamsun	0
+75311	Petúr meg a dinnye és más 30 humor	Andor Gábor	18
+55712	Egy az Isten (2. rész)	Mór Jókai	0
+77642	Az ördög	Ferenc Molnár	
+68227	A szultána árnyéka és egyéb elbeszélések	Gyula Pekár	10
+66999	Az időgép	H. G. Wells	42>
+68216	Kant prolegomenái minden leendő metafizikához	Immanuel Kant	G
+68633	A tragikum	Zsolt Beöthy	G
+76283	A marxizmus társadalomelmélete	László Ottlik	GOMN
+56417	Két mosoly	Frigyes Karinthy	0
+68025	A természettudomány fejlődésének története (1. kötet)	Wilhelm Bölsche	:_
+74917	Pán	Knut Hamsun	0
+19040	Takáts Sándor Szalai Barkóczy Krisztina 1671-1724 czímű könyvének ismertetése	Dávid Angyal	C[VX^
+19744	A mester	Miklós Surányi	0
+67563	A slemíl keservei	Ignotus	0
+67793	A csehek Magyarországban (1. kötet): Korrajz első Mátyás király idejéből	Miklós, báró Jósika	7
+73764	A szerelem és Lewisham úr	H. G. Wells	50>
+57414	Rákóczy fia: Regény	Mór Jókai	7
+63512	A' bölcseség vigasztalásai	Boethius	2G
+73883	Riviera	Ferenc Molnár	8<
+43779	Az uj földesur (3. kötet)	Mór Jókai	0
+55607	Bálványos-vár: Történeti regény	Mór Jókai	7
+66512	Vidéki emberek (novellák)	István Petelei	1
+72649	A gondolkodók és egyéb elbeszélések	Margit Kaffka	1
+55985	Névtelen vár (2. rész) Történelmi regény	Mór Jókai	7
+68816	Szindbád ifjusága: próza	Gyula Krúdy	0
+75987	Véres napok, cári rabok =	Ferdynand Antoni Ossendowski	C_[X\
+20942	Vasárnapi Könyv. 1914. Első félév 10. füzet	Kálmán Árkay	[N
+30060	Vasárnapi Könyv. 1914. Első félév 9. füzet	Various	[XON
+75819	Az arany hegedű	Ferenc Herczeg	0
+68114	Kálozdy Béla: Regény (1. kötet)	Zsolt Beöthy	0
+75286	Szerelmesek	Ferenc Herczeg	0
+66578	Vándorlásaim és élményeim Persiában	Ármin Vámbéry	F
+67305	Célszerű szegény emberek	István Tömörkény	1
+68026	A természettudomány fejlődésének története (2. kötet)	Wilhelm Bölsche	WX
+68740	Görbe tükör	Frigyes Karinthy	80
+72623	A négy György	William Makepeace Thackeray	ZWX^
+64463	Pákh Albert humoros életképei	Albert Pákh	8
+75582	A fehér páva	Ferenc Herczeg	0
+76118	Szegény emberek	Zsigmond Móricz	1
+62576	Tinta	Dezső Kosztolányi	0
+68183	A világegyetem élete és megismerésének története a legrégibb időtől napjainkig	Svante Arrhenius	_UX
+68475	Esztike kisasszony professzora: Regény	Albert Pálffy	0
+75626	Böske, Erzsi, Erzsébet	Ferenc Herczeg	0
+67157	A láthatatlan ember: Fantasztikus regény	H. G. Wells	40
+68644	A falu jegyzője (1. kötet): Regény	József, báró Eötvös	0
+69771	Rabok	Ferenc Molnár	0
+68814	A szegény kisgyermek panaszai	Dezső Kosztolányi	;
+69853	Andor: Regény	Ferenc Molnár	0
+77629	Kék mesekönyv	Elek Benedek	
+70712	Egy haditudósító emlékei	Ferenc Molnár	X\
+72829	Mit ültök a kávéházban?	Andor Gábor	80
+30232	Giroflé és Girofla: Regény (1. kötet)	Zoltán Ambrus	0
+73971	Ciklámen	Andor Gábor	<
+67540	Egy mérnök regénye	Albert Pálffy	0
+41670	Carinus; A nagyenyedi két fűzfa	Mór Jókai	7
+64304	A nagy háboru anekdotakincse	Endre Nagy	8X
+64750	Fráter György: Történelmi regény (1. rész)	Mór Jókai	7
+76022	Emlékeimből	Mór Jókai	C[J
+40715	A három galamb: Regény	Lehel Kádár	0
+66319	Honszerző Árpád: Elbeszélés a honfoglalás idejéből	Elek Benedek	7
+66561	Megtörténtek és megtörténhetők (2. kötet)	Gusztáv Lauka	1
+62136	A leányvári boszorkány: Regény	Károly Lovik	0
+62945	A két ördög vára és egyéb elbeszélések	Károly Eötvös	70
+64501	Életemből (I. rész) Igaz történetek. Örök emlékek. Humor. Utleirás.	Mór Jókai	C[
+67887	A lángban álló szigettenger	Jules Verne	73
+68115	Kálozdy Béla: Regény (2. kötet)	Zsolt Beöthy	0
+72792	Csodálatos történetek	H. G. Wells	14
+67492	Hagyományok (2. kötet)	Lajos Kálmány	:
+68770	Francia kastély: Regény	Gyula Krúdy	530
+73823	Liliom	Ferenc Molnár	<
+76165	Pascal gondolatai	Blaise Pascal	D2?GH
+64328	Glória és más novellák	Lajos Biró	1
+67225	Tengerkisasszony: Vázlat, holdfényben	H. G. Wells	40>
+68784	Egyszerű emberek	István Tömörkény	0
+30430	Vasárnapi Könyv. 1914. Első félév 15. füzet	Various	XRP
+66692	Munka	Tamás Kóbor	1
+64221	Leányok, asszonyok	Zoltán Ambrus	1
+64539	Utazás a föld központja felé (2. rész)	Jules Verne	430
+69381	Zord idő (2. kötet): Regény három részben	Zsigmond, báró Kemény	7
+75782	Túl a láthatáron	Mór Jókai	1
+65332	1913: Történelmi szinmű három felvonásban	Lajos Biró	7<
+65797	A balatoni utazás vége	Károly Eötvös	C_
+66777	Kultúra füzértánccal: Elbeszélés	Zoltán Ambrus	0
+73897	Jézusfaragó ember	József Nyirő	0
+18365	Az arany szalamandra	Ferenc Donászy	0
+34788	Jocus és Momus	Mór Jókai	80
+39386	Eredeti népmesék (2. rész)	László Merényi	3:
+62862	Törpék és óriások	Zoltán Ambrus	0
+56459	Dekameron (2. rész) Száz novella	Mór Jókai	180
+66370	A régi ház: Regény	Cécile Tormay	0
+64751	Fráter György: Történelmi regény (2. rész)	Mór Jókai	7
+75035	Az élet kapuja	Ferenc Herczeg	0
+75828	Öregszem mégis…	Andor Gábor	D
+64872	Magyar írók: Irodalmi arcképek és tollrajzok	Aladár Schöpflin	BD
+62736	Régi magyar élet	Pál Móricz	70
+62938	A ki örökké bujdosott és egyéb elbeszélések	Károly Eötvös	1
+77256	Álmok éjszakája	Arthur Schnitzler	
+77780	Abafi	Miklós, báró Jósika	
+67945	A nagy katasztrófa: 1914-1920	H. G. Wells	[X
+76238	Kelet nagy gondolkodói	János Mester	GH
+61979	Igy is történhetik: Novellák	Endre Ady	1
+62041	Sienai Szent Katalin vőlegénye: Elbeszélések	Endre Nagy	1
+62872	Ne bántsuk egymást: Ujabb tréfák	Frigyes Karinthy	18
+66118	Bazsarózsák	István Tömörkény	0:
+67818	Az alföldi vadászok tanyája: Regény	Frigyes, báró Podmaniczky	0
+64859	Török népmesék	Ignácz Kúnos, Ármin Vámbéry	:
+70724	Emberek a kövek között	Cécile Tormay	0
+72509	Mohács, vagy, Két árva gyermek vergődése	Gyula Krúdy	7
+75686	Van még új a nap alatt	Mór Jókai	1
+62029	Harminc novella	Lajos Biró	0
+64580	Nagyvárosi képek: Tollrajzok	Zoltán Ambrus	0
+68571	Budapest	Tamás Kóbor	0
+75966	Az én életem regénye	Mór Jókai	C[X
+30346	Vasárnapi Könyv. 1914. Első félév 12. füzet	Various	DR
+76088	A tükör – Szegény kicsi Jula – Borzhistória	Mária Berde	1:
+61960	Farkasvér	Jack London	30=
+62955	Magyar alakok	Károly Eötvös	7
+65019	A nap lovagja: regény	Sándor Bródy	0
+67002	Dr. Moreau szigete: Regény	H. G. Wells	40>
+68696	Dramaturgiai dolgozatok (2. kötet, 1864-1881)	Pál Gyulai	<D
+74030	Doktor Senki (1. kötet)	Andor Gábor	0
+75255	Napváros	Ferenc Herczeg	0
+76255	Forradalom alatt irt művek	Mór Jókai	D[XM
+62239	Furcsa emberek: Elbeszélések	Zoltán Ambrus	1
+65888	Ne engedjük a madarat... s más holmik	István Tömörkény	1
+67794	A csehek Magyarországban (2. kötet): Korrajz első Mátyás király idejéből	Miklós, báró Jósika	7V\
+75088	Eros és az evangéliumok	Waldemar Bonsels	0
+66426	Ki látott engem? Versek	Endre Ady	;
+69744	A rablólovag: Szinjáték három felvonásban	Lajos Biró	<
+57519	A fekete vér; Lenczi fráter	Mór Jókai	7
+68808	Pöhölyék	Géza Gárdonyi	0
+72549	A szociológia módszere	Émile Durkheim	O
+55934	A Damokosok	Mór Jókai	73
+55984	Névtelen vár (1. rész) Történelmi regény	Mór Jókai	7
+69161	Akli Miklós cs. k. mulattató története	Kálmán Mikszáth	0
+75932	Télutó	Mária Berde	1
+44216	Téli zöld: Válogatott elbeszélések az ifjuság számára	Mór Jókai	179
+62099	A bűvös erszény és egyéb elbeszélések	Gyula Krúdy	1
+66757	Beszélgetés a házasságról és egyéb elbeszélések	Géza Lampérth	1
+72419	A kontárság kultusza	Émile Faguet	GM
+66100	Oedipus király	Sophocles	<:2
+70682	Emberi problémák	Sándor Tonelli	GO
+72603	Fagy	Tamás Kóbor	B1
+77577	Andor és András	Ferenc Herczeg	
+19749	Thury Zoltán összes művei (1. kötet) Ketty és egyéb elbeszélések	Zoltán Thury	1
+76135	Tanulmányok I.	Ferenc Herczeg	CD[X
+62415	A vörös postakocsi: Regény	Gyula Krúdy	0
+66179	Kenyér és bor: új versek	Dezső Kosztolányi	;
+66589	Az élet értelme és értéke	Rudolf Eucken	G
+66939	Egy magános sétáló álmodozásai	Jean-Jacques Rousseau	DG
+66789	Magyar regék, mondák és népmesék	János Nepomuk Jozsef, gróf Mailáth	;:
+67830	Goldbach & Comp. fűszerkereskedése "A kék macskához": Regény	László Beöthy	0
+56025	Enyim, tied, övé (1. rész) Regény	Mór Jókai	0
+65672	Förgeteg János mint közerő és más elbeszélések	István Tömörkény	18
+66560	Megtörténtek és megtörténhetők (1. kötet)	Gusztáv Lauka	30
+68695	Dramaturgiai dolgozatok (1. kötet, 1850-1863)	Pál Gyulai	<D
+72570	Az angol irodalom története	Géza Voinovich	Z
+75082	Egy pesti leány története	Ferenc Molnár	0
+61488	Népvilág: Elbeszélések	Mór Jókai	1
+64958	A legnagyobb bolond: Regény	Jenő Rákosi	0
+68863	N. N. (Egy szerelem-gyermek): Regényke	Gyula Krúdy	0
+70799	Az éhes város	Ferenc Molnár	0
+73909	Egy gazdátlan csónak története	Ferenc Molnár	0
+76078	Német maszlag, török áfium : regény két részben	Géza Laczkó	70
+62381	Kelet tündér világa, vagy Szaif Züliázán szultán. (2. kötet) Aráb rege	Ali Bey, Samuel L. Knapp	7453
+62851	Elbeszélések és tárcák	Viktor Rákosi	1D
+67754	Az urak: Regény	Lajos Tolnai	0
+77392	Gyulai Pál kritikai dolgozatainak újabb gyüjteménye, 1850-1904	Pál Gyulai	
+30163	Vasárnapi Könyv. 1916. Első félév 20. füzet	Kálmán Árkay	UXHN
+66200	Bevezetés a filozófiába	Wilhelm Jerusalem	G
+77620	Három mester	Stefan Zweig	
+64906	Pusztai találkozás; Patak banya	Sándor Baksay	0
+68795	Mese a zöld füvön: Elbeszélések	Zsigmond Móricz	1
+45615	Magyarország története. Az ifjuság használatára	Elek Peregriny	9_
+75798	Kétfelől angyal	Ernő Szép	1
+55667	Szerelem bolondjai	Mór Jókai	0
+62975	Emlékezések	Károly Eötvös	C[
+67525	Az élet: Történetek, képek	István Petelei	1
+67909	Carmela	Lajos Dóczi	0
+56580	Árnyképek	Mór Jókai	0
+65694	Egy év történelem: Jegyzetek 1914 tavaszától 1915 nyaráig	Ignotus	X\
+64839	Mi erősebb a halálnál?	Géza Gárdonyi	0
+75207	Álomország	Ferenc Herczeg	0
+75636	Nem élhetek muzsikaszó nélkül	Zsigmond Móricz	0
+68427	A pénz legendája; Gányó Julcsa	Zsigmond Justh	0
+77540	Mesék	Ferenc Herczeg	
+40506	A könyv története (2. rész) A könyv történeti fejlődése	Károly Steinhofer	_
+62722	Szindbád utazásai	Gyula Krúdy	0
+64391	Tünemények	Károly Eötvös	70
+66842	Szerelem (2. kötet)	Zsigmond Móricz	<
+67272	Bernát Gáspár adomái, élczei, apró freskóképei és gazsiádái	Gáspár Bernát	80
+69811	Ismerősök (feljegyzések, krónikák)	Ferenc Molnár	D
+20169	A bihari remete, és egyéb történetek	Aurél Kárpáti	1
+57128	Magyar titkok: Regény (2. kötet)	Ignácz Nagy	0
+62692	Ignotus novelláiból	Ignotus	1
+64824	Feljegyzések	Ignotus	D
+68537	Egy régi udvarház utolsó gazdája; Nők a tükör előtt; A vén szinész	Pál Gyulai	0
+72650	Az arany polgár	Károly Lovik	0
+19433	Történet A Lógody-utcáról, a tavaszról, a halálról és a messzeségről	Béla Balázs	0
+27685	Az Atlasz-család	Gergely Csiky	0
+57127	Magyar titkok: Regény (1. kötet)	Ignácz Nagy	0
+61680	A magyar előidőkből; Egy ​asszonyi hajszál	Mór Jókai	7
+62647	Szabadság a hó alatt, vagy: A zöld könyv Történelmi regény	Mór Jókai	7
+66615	Birálatok, 1861-1903	Pál Gyulai	D
+72685	Parent úr	Guy de Maupassant	0?
+76158	Toll	Ferenc Molnár	8CD
+56874	Föld felett és viz alatt; A véres kenyér; A szegénység utja	Mór Jókai	73
+56941	Sárga rózsa; A Kráó	Mór Jókai	0
+64294	Mákvirágok kertje	Gyula Krúdy	0
+64929	Tavaszi ünnep: Dráma három felvonásban	Lajos Biró	<
+66624	Tükör darabok az önismeret és emberismeret világából	Ede Tassy	G
+68645	A falu jegyzője (2. kötet): Regény	József, báró Eötvös	7
+73815	Hangulatok	Béla Lázár	1
+76163	Tanulmányok	Dávid Angyal	D[XM
+68168	A szocziológia vázlata	Georges Palante	O
+68924	Besztercze ostroma	Kálmán Mikszáth	70
+68979	A rajongók (1. kötet): Regény	Zsigmond, báró Kemény	7
+75763	A porosz levél; Madame de Rothe halála	Géza Laczkó	10?
+34726	Vasárnapi Könyv. 1914. Első félév 17. füzet	Anonymous	CDRN
+56026	Enyim, tied, övé (2. rész) Regény	Mór Jókai	0
+62022	Szép Mikhál: Regény	Mór Jókai	7
+62424	Nagy kópé: Regény	Gyula Krúdy	0
+64639	Régi és uj világ: Elbeszélések	Zoltán Ambrus	17
+67712	A Bélteky ház: Tanregény (1. kötet)	András Fáy	0
+76060	Haláltánc	Mária Berde	0
+56723	Eppur si muove – És mégis mozog a föld (1. rész) Regény	Mór Jókai	7
+56755	Virradóra	Mór Jókai	70
+69155	Sárarany	Zsigmond Móricz	0
+75753	A hét sváb	Ferenc Herczeg	70
+62166	Ugor Ágnes	György Szemere	0
+66593	Nem én kiáltok	Attila József	;
+68884	Ballada a néma férfiakról: Novellák	Frigyes Karinthy	1
+62796	Magnéta; Tégy jót	Mór Jókai	0
+72845	Csak egy asszony!	Lajos Tolnai	0
+73913	A gőzoszlop	Ferenc Molnár	0
+76726	Magyar könyv	Ernő Szép	1
+62071	Kunszállási emberek	Lajos Biró	0
+64780	A hazai bölcsészet jelene	János Erdélyi	[G
+64802	Hajnali szerenád: Versek	Árpád Tóth	;
+65905	Olvasás közben (Uj folyam): Ujságcikkek 1913 és 1921 közzül	Ignotus	D[X
+68489	Miniatürök	Béla Révész	0
+75704	Élet, halál	Ernő Szép	1;
+68431	Fuimus	Zsigmond Justh	0
+75975	Bűneim	Ernő Szép	CD
+63531	Hangyaboly: Regény	Margit Kaffka	0
+73846	Olympia	Ferenc Molnár	8<
+75651	Kenyér	Ernő Szép	0
+66087	Pest 1916	Gyula Krúdy	70
+70518	Nippon-ország naposkertje	Ignácz Kúnos	:
+62473	Vezető elmék: Irodalmi karcolatok	Zoltán Ambrus	D
+62727	A három márványfej: Regény, kritikával elegy	Mór Jókai	7
+67713	A Bélteky ház: Tanregény (2. kötet)	András Fáy	0
+73901	Ketten beszélnek	Ferenc Molnár	0
+56745	Elektra	Sophocles	<:2
+61912	Az elátkozott család: Regény	Mór Jókai	7
+62620	Átkozott józanság!	Géza Gárdonyi	0
+74031	Doktor Senki (2. kötet)	Andor Gábor	0
+62725	Jegenyék alatt: Elbeszélések	István Tömörkény	1
+73979	Sok minden	Ernő Szép	D
+77694	Isten igájában I.	József Nyirő	
+64356	Deák Ferencz és családja (1. kötet)	Károly Eötvös	C_
+67578	Emlékbeszédek (1. kötet)	Pál Gyulai	D
+67737	A száműzött leánya: Regény	Alajos Degré	0
+68877	A tóparti gyilkosság és egyéb elbeszélések	Zoltán Ambrus	19
+72853	Az ember helye a természetben	Mihály Lenhossék	G
+55967	Felfordult világ; Észak honából; A debreczeni lunátikus	Mór Jókai	30
+64357	Deák Ferencz és családja (2. kötet)	Károly Eötvös	C[
+55588	Erdélyi képek	Mór Jókai	70
+61580	Politikai divatok: Regény	Mór Jókai	0
+66963	A Molitor-ház: Detektivregény	Lajos Biró	60
+57578	A Noszty fiu esete Tóth Marival (1. kötet)	Kálmán Mikszáth	0
+62379	Kelet tündér világa, vagy Szaif Züliázán szultán. (1. kötet) Aráb rege	Ali Bey, Samuel L. Knapp	43:
+63586	Solus eris	Zoltán Ambrus	0
+64401	A nagy év	Károly Eötvös	7
+67491	Hagyományok (1. kötet)	Lajos Kálmány	:
+61757	Tündérkert: Szépasszonyok hosszú farsangja	Zsigmond Móricz	7
+61893	A kőszivű ember fiai (2. rész): Regény	Mór Jókai	7
+66402	Degré Alajos novellái (3. kötet)	Alajos Degré	1
+70027	Az óriás és egyéb elbeszélések	Ferenc Molnár	1
+72591	A mennyei küldönc	Dezső Szomory	40
+76475	A jázminok illata	Ernő Szép	1
+77489	Egy, kettő, három	Ferenc Molnár	
+62869	Tündér Ilona	Sándor Bródy	0
+68980	A rajongók (2. kötet): Regény	Zsigmond, báró Kemény	0
+56854	A kik kétszer halnak meg (1. rész) Regény	Mór Jókai	7
+62436	Szeretve mind a vérpadig (2. rész) Történeti regény a Rákóczy-korból	Mór Jókai	7
+66497	Keleti életképek	Ármin Vámbéry	F
+67213	Világ folyása (3. kötet): Beszélyek	Károly Bérczy	7:
+77874	Arany mesekönyv	Elek Benedek	
+61493	Philoktetes	Sophocles	<:2
+62674	Sári biró	Zsigmond Móricz	8<
+72709	Tóbiás király városa	Knut Hamsun	0
+73993	A farkas	Ferenc Molnár	<
+56377	Egy magyar nábob (1. rész)	Mór Jókai	0
+56724	Eppur si muove – És mégis mozog a föld (2. rész) Regény	Mór Jókai	0
+63611	Olvasás közben: Jegyzetek és megjegyzések	Ignotus	DG
+75124	Az első fecske, és egyéb elbeszélések	Ferenc Herczeg	1
+77857	Michelangelo élete	Romain Rolland	
+56378	Egy magyar nábob (2. rész)	Mór Jókai	0
+64708	A lélekidomár: Regény (1. rész)	Mór Jókai	0
+65607	Berzsenyi báró és családja: Tollrajzok a mai Budapestről	Zoltán Ambrus	0
+67290	Harcz az alkotmányért	Károly Eötvös	D[M
+68797	A víg ember bús meséi: Elbeszélések	Gyula Krúdy	1
+69462	Komédiák: A magyar társadalom regénye	György Szemere	0
+64921	Kánaán könyve	Gyula Krúdy	0
+65846	Írók, könyvek, emlékek	Aladár Schöpflin	D
+65922	Lilla	Lajos Biró	<
+72608	Miss Harriet	Guy de Maupassant	0?
+56920	Ajas: Szomorujáték	Sophocles	<:2U
+63564	A nagy per, mely ezer éve folyik s még sincs vége (2. kötet)	Károly Eötvös	_[X
+66567	Naplegenda	Miklós Bánffy	0:
+72580	A vörös daru	Sári Ferenczi	7
+78422	Legszebb orosz mesék kisfiuknak, kislányoknak	Leo, graf Tolstoy	
+66841	Szerelem (1. kötet)	Zsigmond Móricz	8<
+73927	A tisztesség nevében	Tamás Kóbor	0
+77654	Szegedi parasztok és egyéb urak	István Tömörkény	
+63563	A nagy per, mely ezer éve folyik s még sincs vége (1. kötet)	Károly Eötvös	[XO
+64390	Ignotus verseiből	Ignotus	;
+64932	Nagy Balogh János élete és művészete (1874-1919) Egy ismeretlenül élt festő emlékkönyve	Artúr Elek	CJ
+67212	Világ folyása (2. kötet): Beszélyek	Károly Bérczy	7
+68791	Irások irókról: Kritikák	Frigyes Karinthy	D
+62775	Utazás a Balaton körül (1. kötet)	Károly Eötvös	F
+62788	A tót atyafiak; A jó palóczok	Kálmán Mikszáth	0
+62122	Magyar tükör (1921)	Gyula Krúdy	0
+62746	A gazdag szegények: Regény	Mór Jókai	0
+67981	Az emberiség jövője	Heinrich Lhotzky	G
+56804	Milyenek a nők?; Milyenek a férfiak? Elbeszélések	Mór Jókai	70
+74648	Tékozlók (Koruk gyermekei)	Knut Hamsun	
+77261	A podolini takácsné	Gyula Krúdy	
+63565	A nagy per, mely ezer éve folyik s még sincs vége (3. kötet)	Károly Eötvös	[X
+64611	Az oszlopbáró: Regény	Lajos Tolnai	0
+66653	Harcz a nemzeti hadseregért	Károly Eötvös	D[X\
+56627	Szélcsend alatt; Az életből ellesve	Mór Jókai	7
+61296	Véres könyv: Csataképek a keleti háboruból	Mór Jókai	7
+64382	Őszi napsugár; A gyanu	Zoltán Ambrus	0
+64431	Vizenjárók és kétkézi munkások	István Tömörkény	0
+77751	Megállt az óra	Cécile Tormay	
+62435	Szeretve mind a vérpadig (1. rész) Történeti regény a Rákóczy-korból	Mór Jókai	7
+64367	A trachisi nők	Sophocles	<:2
+56969	Nincsen ördög; A Magláy család; A ki holta után áll boszut	Mór Jókai	0
+62262	Marie és más asszonyok	Lajos Biró	0
+66348	A podolini kisértet	Gyula Krúdy	0
+65470	A vizözön és egyéb elbeszélések	Lajos Biró	1
+66233	Természet, ember, társadalom: Válogatott tanulmányok	Ralph Waldo Emerson	D=G
+72458	Emberek útja	Waldemar Bonsels	0
+75087	Az uj nemzedék	Knut Hamsun	0
+77650	A vörös malom	Ferenc Molnár	
+77731	Szinház	Ferenc Molnár	
+61780	Az öreg tekintetes: Regény	Géza Gárdonyi	0
+62968	Don Juan három éjszakája: Regény	Lajos Biró	0
+66401	Degré Alajos novellái (2. kötet)	Alajos Degré	1
+72687	Ronda tanár ur (regény)	Heinrich Mann	0
+61879	Bűbájosok (Novellák)	Dezső Kosztolányi	1
+62457	A lőcsei fehér asszony (I. rész) Regény	Mór Jókai	7:
+64619	Az élet diadala: Novellák	Dezső Szomory	1
+67993	A francia irodalom főirányai	Lytton Strachey	D?
+70519	A csókok éjszakája és egyéb elbeszélések	Ferenc Molnár	1
+57394	A czigánybáró; Minden poklokon keresztül	Mór Jókai	7
+63002	Gróf Károlyi Gábor följegyzései (1. kötet)	Károly Eötvös	C[
+64980	Nagyokról és kicsinyekről	Károly Eötvös	CD[
+70786	Hét krajczár	Zsigmond Móricz	1
+72613	Mary	Sári Ferenczi	0
+56740	Még egy csokrot: Elbeszélések	Mór Jókai	17
+61446	Szegény gazdagok: Regény	Mór Jókai	0
+57579	A Noszty fiu esete Tóth Marival (2. kötet)	Kálmán Mikszáth	50
+66662	Fogságom története	Farkas Deák	C[X
+61892	A kőszivű ember fiai (1. rész): Regény	Mór Jókai	70
+62247	A keresztúton	Károly Lovik	0
+63666	Napraforgók: Ujabb beszélyek	Mór Jókai	70
+67508	Vörösmarty életrajza	Pál Gyulai	C
+62058	Apostol a Hódságon: Regény	Endre Nagy	0
+63504	Midás király (1. kötet)	Zoltán Ambrus	0
+66772	A Dobay-ház: Regény	György Szemere	0
+30277	A tanító / Pompei utolsó éje	Andor Kapos, Ákos Horváth	<
+68971	Puder: Elbeszélések	Gyula Krúdy	1
+57233	A kis királyok (1. rész) Regény	Mór Jókai	0
+61337	Hétköznapok: Regény	Mór Jókai	0
+62107	Egész az északi polusig!; A ki a szivét a homlokán hordja	Mór Jókai	30
+63505	Midás király (2. kötet)	Zoltán Ambrus	0
+67211	Világ folyása (1. kötet): Beszélyek	Károly Bérczy	0
+69804	Muzsika: Elbeszélések	Ferenc Molnár	1
+77615	Fenn és lenn	Ferenc Herczeg	
+61192	A janicsárok végnapjai; A fehér rózsa	Mór Jókai	7
+64542	Visszaemlékezéseim (1. kötet)	Alajos Degré	C[
+65038	Két nyár: Novellák	Margit Kaffka	1
+65746	A haldokló oroszlán	Miklós Bánffy	0
+64508	Mágia	Dezső Kosztolányi	;
+77502	Kék róka	Ferenc Herczeg	
+32816	Szirmay Ilona: Történeti regény	József Gaal	70
+63585	A bazini zsidók: Regény	Lajos Biró	70
+66556	A mi édes magyar nyelvünk	Á. Berczik	
+62049	Nyári zivatar: Regény	Lajos Biró	0
+66479	Balázs Sándor beszélyei (2. kötet)	Sándor Balázs	1
+77497	Szeptember	Zoltán Ambrus	
+57129	Magyar titkok: Regény (3. kötet)	Ignácz Nagy	0
+62776	Utazás a Balaton körül (2. kötet)	Károly Eötvös	0F
+64479	Szilágyi és Káldy	Károly Eötvös	C[
+77739	Viaszfigurák	Cécile Tormay	
+68339	Az út a révpart felé: Klinikai képek	István Apáthy	0
+57058	Őszi fény: Ujabb elbeszélések	Mór Jókai	1
+56662	Hangok a vihar után	Mór Jókai	73
+56788	Az élet komédiásai (1. rész) Regény	Mór Jókai	0
+56835	Két kritika	Mihály Babits	D
+66400	Degré Alajos novellái (1. kötet)	Alajos Degré	1
+77758	A jó tündér	Ferenc Molnár	
+68288	Színházi esték	Zoltán Ambrus	<D
+77695	Isten igájában II.	József Nyirő	
+62929	Egy barátságos ház története: Regény	Károly Lovik	0
+63215	Az erkölcsi világ	Zsigmond Bodnár	G
+63513	A nazarénusok	Károly Eötvös	]
+62111	Huszonegy novella	Lajos Biró	1
+62177	A Serpolette: Regény	Lajos Biró	0
+66421	Zeneszerző portrék	Géza Csáth	DK
+63607	Galambos Pál naplója; Jobbadán Amerikában	Viktor Rákosi	30
+66256	A tegnap legendái: Tollrajzok	Zoltán Ambrus	0
+76064	A párizsi regény	Dezső Szomory	0
+34712	Élet. X. évfolyam 19. sz. 1918. május 12	Various	[XE
+62427	A ciklámen és más novellák	Lajos Biró	1
+75724	Délutáni álom	Géza Csáth	1
+64588	A két Trenk; Trenk Frigyes	Mór Jókai	7
+64688	A barátfalvi lévita; Ujabb elbeszélések	Mór Jókai	70
+73939	Lila ákác	Ernő Szép	0
+61824	A régi jó táblabirák: Regény	Mór Jókai	70
+62616	Görög tüz: Elbeszélések mindenféle igazhivo népek történetébol	Mór Jókai	17
+65702	A sajtó	Lajos Biró	D
+66241	Elbeszélések	Zsigmond Sebők	1
+67579	Emlékbeszédek (2. kötet)	Pál Gyulai	CD[
+56649	Egy játékos, a ki nyer: Regény	Mór Jókai	70
+57353	A tengerszemü hölgy	Mór Jókai	50
+62681	A szentlélek lovagja	Lajos Biró	0
+68777	Mécs	Dezső Kosztolányi	0
+77307	A honszerző	Ferenc Herczeg	
+77825	Apró bűnök	Cécile Tormay	
+66478	Balázs Sándor beszélyei (1. kötet)	Sándor Balázs	1
+77462	Az üvegcipő	Ferenc Molnár	
+64543	Visszaemlékezéseim (2. kötet)	Alajos Degré	[X
+64618	Koszorú a román népköltészet virágaiból	Gergely Moldován	;:
+56789	Az élet komédiásai (2. rész) Regény	Mór Jókai	7
+61638	Szomoru napok: Regény	Mór Jókai	0
+62596	Román népdalok és balladák	Gergely Moldován	;:
+64194	A tragikum	Jenő Rákosi	G
+33026	Végzetes tévedés: Regény	Lenke Beniczkyné Bajza	0
+62458	A lőcsei fehér asszony (II. rész) Regény	Mór Jókai	7
+66214	De kár megvénülni! Regény egy vén öcsém-uram élményei után	Mór Jókai	80
+77555	Magdaléna két élete	Ferenc Herczeg	
+63627	Elbukottak	Dezső Szomory	0
+77564	Szabolcs házassága	Ferenc Herczeg	
+61409	A Kont-eset: Fantasztikus regény a XXI. századból	György Szemere	480
+66315	Az élet könyve	Géza Kenedi	G
+78387	Mimózák és krizántémok	Ignácz Kúnos	
+65788	Egy hirhedett kalandor a tizenhetedik századból	Mór Jókai	73
+77726	A hattyú	Ferenc Molnár	
+63003	Gróf Károlyi Gábor följegyzései (2. kötet)	Károly Eötvös	C[XM
+74055	Mindennapi problémák	István Szomaházy	8D
+61252	Csataképek a magyar szabadságharczból	Mór Jókai	7
+62661	Felhők: Elbeszélések	István Petelei	1
+77669	A magyarságért	Jenő Rákosi	
+63291	Az erkölcsi törvény alkalmazása	Zsigmond Bodnár	G
+56855	A kik kétszer halnak meg (2. rész) Regény	Mór Jókai	0
+64844	Mák	Dezső Kosztolányi	;
+66826	A szellemi erők gyüjtése és pazarlása	Elek Szitnyai	I
+62588	Vándormadár: Regény	Károly Lovik	0
+77437	Dániel pap lesz	Lajos Tolnai	
+77409	Arianna	Ferenc Herczeg	
+57234	A kis királyok (2. rész) Regény	Mór Jókai	70
+77268	Képzelet-királyfiak	Margit Kaffka	
+57256	Targallyak	Mór Jókai	70
+56818	Páter Péter; Asszonyt kisér — Istent kisért	Mór Jókai	0
+62894	A pékné	Dezső Szomory	0
+64709	A lélekidomár: Regény (2. rész)	Mór Jókai	70

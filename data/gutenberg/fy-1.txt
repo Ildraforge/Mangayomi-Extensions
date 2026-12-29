@@ -1,0 +1,23 @@
+#1	22	2026-12-28
+40986	The Oera Linda Book, from a Manuscript of the Thirteenth Century	J. G. Ottema, William R. Sandbach	:_
+79282	Ruth	Douwe Kalma	
+79329	Frysk mearkesboek	Janneke Ratsma	
+60480	Rimen en Teltsjes	Justus Hiddes Halbertsma, Eeltsje Halbertsma	1;
+46459	Ljocht en Skaed: In mennich biskôgings	Douwe Kalma	DGO
+30467	Thet Oera Linda Bok, Naar een Handschrift uit de Dertiende Eeuw	J. G. Ottema	:_
+73762	It Jubeljier	Simke Kloosterman	70
+74430	Kening Aldgillis	Douwe Kalma	7<
+74794	Noarderljocht	Douwe Kalma	7;
+75842	De jongfryske biweging	Douwe Kalma	D
+73963	Ut stiltme en stoarm	Douwe Kalma	;
+74907	Fryslân	Douwe Kalma	<
+75044	Nachten en dagen	Douwe Kalma	;:
+73898	Ruth	Simke Kloosterman	0
+74348	Fryske stikken	J. R. Kloosterman	;
+73915	Twiljocht-teltsjes	Simke Kloosterman	19:
+19864	Clipsrymkes	Here Gerrits van der Veen	;8
+77417	De swiere winst	Douwe Kalma	
+74009	Finneblomkes	J. R. Kloosterman	;
+63023	De Hoara's fen Hastings	Simke Kloosterman	0
+73982	Frysce wâldblomkes	J. R. Kloosterman	;
+77495	Fryslân en de wrâld	Douwe Kalma	

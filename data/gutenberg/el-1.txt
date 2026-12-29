@@ -1,0 +1,222 @@
+#1	221	2026-12-28
+40935	A Greek-English Lexicon to the New Testament	William Greenfield	H
+36248	Ιλιάδα	Homer	;:2U
+30613	Ομήρου Οδύσσεια Τόμος Α	Homer	;3:2
+30615	Ομήρου Οδύσσεια Τόμος Γ	Homer	;:2
+39462	Απολογία Σωκράτους	Plato	2G
+38055	Ιστορίαι Ηροδότου, Τόμος 1	Herodotus	U
+39764	Κύρου Ανάβασις Τόμος 1	Xenophon	U
+39963	Αθηναίων Πολιτεία	Aristotle	UGM
+17839	Οιδίπους Τύραννος	Sophocles	<:2
+36205	Η Φόνισσα	Alexandros Papadiamantes	0
+27760	Η Πάπισσα Ιωάννα	Emmanouel D. Rhoides	7
+42598	Πλουτάρχου Βίοι Παράλληλοι - Τόμος 2 Σόλων - Ποπλικόλας - Θεμιστοκλής - Καμίλλος - Περικλής - Φάβιος Μάξιμος	Plutarch	CU
+42031	Διονυσίου Σολωμού - Άπαντα τα Ευρισκόμενα	Dionysios Solomos	;C
+27816	Περί Ψυχής	Aristotle	IG
+42397	Ιστορία της Αρχαίας Ελληνικής Λογοτεχνίας	Gilbert Murray	U
+66595	Monumentum Ancyranum: The Deeds of Augustus	Emperor of Rome Augustus	CU
+17814	Λυσιστράτη	Aristophanes	<2
+28658	Καλαμιές στον άνεμο	Grazia Deledda	0
+30614	Ομήρου Οδύσσεια Τόμος Β	Homer	;:2
+37791	Η νεράιδα του Πάγου	H. C. Andersen	9:
+39382	Οιδίπους επί Κολωνώ	Sophocles	<:2
+39208	Ευμενίδες	Aeschylus	<:2
+39251	Προμηθεύς Δεσμώτης	Aeschylus	<:2
+28626	Ηθικά Νικομάχεια, Τόμος Πρώτος	Aristotle	G
+39536	Αγαμέμνων	Aeschylus	<2
+29833	Πελοποννησιακός Πόλεμος, Τόμος πρώτος	Thucydides	U\
+42454	Πλουτάρχου Βίοι Παράλληλοι - Τόμος 1 Θησεύς - Ρωμύλος - Λυκούργος - Νουμάς	Plutarch	CU
+39409	Πέρσαι	Aeschylus	<2
+37868	Ανάλεκτα Τόμος Πρώτος Διηγήματα - Κοινωνικαί εικόνες και μελέται	Angelos Vlachos	D
+39460	Ο δεκαπενταετής πλοίαρχος	Jules Verne	30?
+39476	Πολιτεία, Τόμος 1	Plato	2G
+38213	Ιστορίαι Ηροδότου, Τόμος 2	Herodotus	[U\
+26731	Αντιγόνη	Sophocles	<:2
+40296	Ο Σάνσελλορ	Jules Verne	30?
+41684	Εγχειρίδιον Βυζαντινής Ιστορίας	Paulos Karolides	[V
+40061	Κύρου Ανάβασις Τόμος 2	Xenophon	U\
+35789	Συμπόσιον : ή περί έρωτος	Plato	2G
+37816	Ηρωδιάς	Gustave Flaubert	7?
+38524	Ιστορία της Ελληνικής Επαναστάσεως, Τόμος Β	Spyridon Trikoupes	[X\
+42516	Ύμνος εις την Αθηνά	Kostes Palamas	;:
+40478	Αττικαί ημέραι	Bampes Anninos	80
+30616	Ομήρου Οδύσσεια Τόμος Δ	Homer	;:2
+39530	Πολιτεία, Τόμος 4	Plato	2G
+39073	Χοηφόροι	Aeschylus	<2
+17996	Επτά επί Θήβας	Aeschylus	<:2
+41868	Ιστορία του Ιωάννου Καποδιστρίου Κυβερνήτου της Ελλάδος	Tryphon E. Euangelides	C[X^
+37098	Το κεφάλαιον Περίληψις Παύλου Λαφάργκ, μετά προλόγου Β. Παρέτο	Karl Marx	GMN
+38915	Άννα Καρένιν	Leo, graf Tolstoy	02A
+42700	Πλουτάρχου Βίοι Παράλληλοι - Τόμος 3 Αλκιβιάδης - Κοριολάνος - Τιμολέων - Αιμίλιος Παύλος - Πελοπίδας - Μάρκελλος	Plutarch	CU
+27895	Μικρά Φυσικά, Τόμος Πρώτος	Aristotle	G
+39493	Πολιτεία, Τόμος 2	Plato	2G
+42509	Ο Βελισάριος	Jean-François Marmontel	7?
+20175	Φθινόπωρο	Kostantinos Chatzopoulos	0
+40150	Η Ευρώπη κατά τον 19ον αιώνα	Paulos Karolides	_[X
+27668	Βάτραχοι	Aristophanes	8<2
+38414	Ιστορία της Ελληνικής Επαναστάσεως, Τόμος Α	Spyridon Trikoupes	[X
+57629	Lucian's Dialogues prepared for schools	of Samosata Lucian	<:
+35453	Τίμαιος, Τόμος Α	Plato	2G
+29011	Ηθικά Νικομάχεια, Τόμος Δεύτερος	Aristotle	2G
+39319	Ορέστης	Euripides	<:2
+42070	Πρωτοχρονιάτικα διηγήματα	Alexandros Papadiamantes	1
+39069	Ιστορία της Ελληνικής Επαναστάσεως, Τόμος Δ	Spyridon Trikoupes	[X\
+39633	Μενέξενоς	Plato	2G
+38765	Ιστορία της Ελληνικής Επαναστάσεως, Τόμος Γ	Spyridon Trikoupes	[X\
+4100	Όραμα και Μεταμόρφωση : Μια εισαγωγή στο Ευγενές Οκταπλό Μονοπάτι του Βούδδα	Bhikshu Sangharakshita	GH
+42511	Οι χαιρετισμοί της Ηλιογέννητης	Kostes Palamas	;:
+40123	Οι ευτράπελες ιστορίες του, Νασρ-εν-ντιν Χότζα	K. Trikoglides	18:
+40329	Ο Γερμανικός Φιλελληνισμός	Paulos Karolides	[X
+17995	Ηλέκτρα	Euripides	<:2
+39600	Ελληνική Εποποιία, Ο Εωσφόρος: [Ιωάννης Τσιμισκής]	Ch. Papantoniou	[V
+26784	Ιφιγένεια εν Αυλίδι	Euripides	<:2
+37641	In Illud: Omnia mihi tradita sunt a Patre A Homily on Matthew 11:27, In Latin and the Original Greek	Saint, Patriarch of Alexandria Athanasius	H
+38851	Η Μάγισσα	Marcel Prévost	0
+30719	Νεφέλαι	Aristophanes	<2
+38800	Μαλβίνα: Ρωμαντικό Μυθιστόρημα του 18ου αιώνος	Madame Cottin	750
+39365	Η φιλοσοφία του Σωκράτους κατά A. Fouillée	Petros Vrailas-Armenes	UG
+39601	Λυρικά αφιερώματα (Γιταντζάλι)	Rabindranath Tagore	;
+29062	Λουκής Λάρας	Demetrios Vikelas	70
+42512	Θάνατος Παλληκαριού	Kostes Palamas	0
+27315	Όρνιθες	Aristophanes	<2
+34874	Φαίδων	Plato	2G
+39224	Ειρηνικά	Ioannes Polemes	;
+31653	Πασχαλινές ιστορίες	Alexandros Papadiamantes	1
+37721	Ο Γάμος του Κρεντσίνσκη, Κωμωδία εις τρεις πράξεις - Πανδρολογήματα, Κωμωδία εις δύο πράξεις	A. Sukhovo-Kobylin, Nikolai Vasilevich Gogol	8<A
+37585	Διηγήματα, Τόμος Γ	Alexandros Moraitides	1
+42962	Παραμύθι χωρίς όνομα	Penelope Stephanou Delta	0:
+29834	Πελοποννησιακός Πόλεμος, Τόμος δεύτερος	Thucydides	U\
+32549	Declaration of Faith, in Latin and the Original Greek	Saint, Patriarch of Alexandria Athanasius	U]GH
+31450	Παραμύθια Δανικά, εκ των του Ανδερσεν	H. C. Andersen, Demetrios Vikelas	9:
+27389	Ίων	Euripides	<:2
+39524	Πολιτεία, Τόμος 3	Plato	2G
+27073	Η Κερένια κούκλα: Αθηναϊκό μυθιστόρημα	Konstantinos Chrestomanos	0
+37629	Διηγήματα, Τόμος Δ	Alexandros Moraitides	1
+31865	Λόγια της Πλώρης: Θαλασσινά Διηγήματα	Andreas Karkavitsas	13
+27301	Συριανά Διηγήματα	Emmanouel D. Rhoides	1
+42510	Ιστορία της Αλώσεως του Βυζαντίου υπό των Φράγκων και της αυτόθι εξουσίας αυτών	Epameinondas I. Stamatiades	[V]\
+28018	Λουκιανός - Άπαντα, Τόμος Τρίτος	of Samosata Lucian	48:2
+35320	Το μυθιστόρημα του Τριστάνου και της Ιζόλδης	Joseph Bédier	75:?
+27429	Εκκλησιάζουσαι	Aristophanes	8<2
+38285	Η Λυγερή	Andreas Karkavitsas	0
+37162	Η Βιογραφία του στρατηγού Γεωργίου Καραϊσκάκη	Demetrios Ainian	C[X\
+31405	Η τρικυμία	William Shakespeare	<2>
+34095	Ιστορία των Εθνικών Δανείων Μέρος Α' - Τα δάνεια της ανεξαρτησίας (1824-1825) - Το Δημόσιον Χρέος επί της Βαυαρικής Δυναστείας	Andreas Andreadis	[XN
+29836	Πελοποννησιακός Πόλεμος, Τόμος τέταρτος	Thucydides	U\
+31446	Διηγήματα	Andreas Karkavitsas	1
+29835	Πελοποννησιακός Πόλεμος, Τόμος τρίτος	Thucydides	U\
+31402	Ευθύδημος	Plato	2G
+40139	Σύντομος αφήγησις του βίου του Ιωάννου Καποδιστρίου	Laurentios S. Vrokines	C[X
+28202	Λουκιανός - Άπαντα, Τόμος Πέμπτος	of Samosata Lucian	82ULG
+40098	Τα ανέκδοτα του Βασιλέως Γεωργίου Α		C[^
+30741	Ερυξίας, Αξίοχος, Αλκυών	Plato	2G
+35280	Ο Αγαθούλης	Voltaire	802?
+33395	Η νοσταλγός	Alexandros Papadiamantes	0
+27946	Άλκηστις	Euripides	<:2
+37131	Συρανό δε Μπερζεράκ	Edmond Rostand	<2
+27592	Ανδρομάχη	Euripides	<2
+32215	Ιστορία της Ρωμιοσύνης, Πρώτος τόμος	Argyris Eftaliotis	_]O
+31808	Σαικσπείρου Τραγωδίαι : Μέρος Α'. Ρωμαίος και Ιουλιέτα	William Shakespeare	<2
+27896	Μικρά Φυσικά, Τόμος Δεύτερος	Aristotle	IG
+30748	Ευθύφρων	Plato	2G
+39007	Μυστικό του Γάμου - Φάρσα της Ζωής	Giannes Kampyses	<I
+28606	Λουκιανός - Άπαντα, Τόμος Έκτος	of Samosata Lucian	2G
+31669	Ιλιάδος Ραψωδία Α: Μεταφρασθείσα εις δημοτικούς στίχους	Homer	:2
+34182	Η Λύρα Ανδρέου Κάλβου και Ανέκδοτος Ύμνος Αντωνίου Μαρτελάου	Andreas Kalvos, Antonios Martelaos	;D
+34951	Σοφιστής	Plato	2G
+31400	Κριτίας, Ίππαρχος, Αντερασταί	Plato	2G
+31631	Ο αρχαιολόγος	Andreas Karkavitsas	0
+27845	Κύκλωψ	Euripides	<:2
+34767	Στοχασμοί	Oscar Wilde	DG
+34577	Έργα Ποιήματα - Πεζά Τόμος Δεύτερος	Kostas Krystalles	;
+27938	Λουκιανός - Άπαντα, Τόμος Δεύτερος	of Samosata Lucian	8<:
+31404	Μύθοι	Ioannes Velaras	:
+31852	Ποιήματα και Πεζά τινα	Ioannes Velaras	;
+32666	Ιδανικός σύζυγος: Δράμα εις τέσσαρας πράξεις	Oscar Wilde	<>
+34820	Πρωταγόρας	Plato	2G
+34881	Μένων	Plato	2G
+35604	Φαίδρος	Plato	2G
+31854	Λόγοι Φιλιππικοί Θεοδώρου : Δεληγιάννη Απαγγελθέντες εντός και εκτός του Συνδερίου Εμμέτρως δε Διασκευασθέντες	Georgios Souris	8DXM
+31436	Φίληβος	Plato	2G
+39085	Ο Ψυχάρης και το έργο του	Kostas Phlores	CX
+36845	Χριστουγεννιάτικα διηγήματα	Alexandros Papadiamantes	1
+31797	Αμλέτος	William Shakespeare	<2>
+31802	Η Νέα Διαθήκη : κατά το Βατικανό Χειρόγραφο	Alexandros Palles	H
+37397	Ιστορίες αλλόκοτες	Edgar Allan Poe	16=
+34723	Η Γυφτοπούλα	Alexandros Papadiamantes	0
+34880	Ιππίας, Μείζων και Ελάσσων	Plato	2G
+36586	Παραμύθια της Χαλιμάς Τόμος 1 Ήτοι Διηγήσεις και Συβεβηκότα λίαν περίεργα και ωραία Συνταχθέντα εις την Αραβικήν υπό του πολυμαθούς...		0:
+37200	Διηγήματα, Τόμος Α	Alexandros Moraitides	1
+32179	Η βοσκοπούλα με τα μαργαριτάρια και άλλες μικρές ιστορίες	Paulos Nirvanas	15
+31435	Ιφιγένεια εν Ταύροις: Δράμα σε πράξεις πέντε	Johann Wolfgang von Goethe	<:@
+28061	Λουκιανός - Άπαντα, Τόμος Τέταρτος	of Samosata Lucian	:2
+32305	Σαικσπήρου Δράματα, Ο Βασιλιάς Ληρ	William Shakespeare	<2>
+35560	Quo Vadis (Πού πηγαίνεις): Μυθιστόρημα της Νερωνικής Εποχής	Henryk Sienkiewicz	70
+35978	Ο Πεντάρφανος	Alexandros Papadiamantes	0
+31442	Γραφτή και Δημοτική και το Γλωσσικό Ζήτημα στην Ελλάδα	Karl Brugman	_
+33442	Ο Αρχοντοχωριάτης	Molière	<2
+34133	Ποίος ήτον ο φονεύς του αδελφού μου	G. M. Vizyenos	0
+32799	Διηγήματα της ξενιτειάς	Christos Christovasilis	1
+34434	Μάκβεθ	William Shakespeare	<2>
+31445	Διηγήματα του Γυλιού	Andreas Karkavitsas	1
+35020	Θεαίτητος	Plato	2G
+32796	Αι δύο διαθήκαι	Polyvios Demetrakopoulos	DG
+34169	Έργα Ποιήματα - Πεζά Τόμος Πρώτος	Kostas Krystalles	;
+33396	Ο Βίος του Χριστού	F. W. Farrar	]H
+31403	Απλοί Τρόποι	Kostantinos Chatzopoulos	;
+32815	Ενώ διέβαινα - Χρονογραφήματα	Ioannes Kondylakes	8D
+33354	Η χολεριασμένη: Τα μετά θάνατον	Alexandros Papadiamantes	1
+36095	Ο Αυτοκράτωρ Ηράκλειος	Paulos Karolides	[V]^\
+36850	Βέρθερος	Johann Wolfgang von Goethe	0@
+36049	Τίμαιος, Τόμος Β	Plato	2UG
+33561	Το βιβλίο του μικρού αδερφού Μυθιστόρημα ενός Γάμου	Gustaf af Geijerstam	0
+36622	Χαλιμά, Τόμος 2 Εξακολούθησις των ιστοριών		7:
+31438	Ο Βασιλιάς Ανήλιαγος	Ioannes Polemes	<
+32529	Διηγήματα	Emmanouel D. Rhoides	1
+32386	Το συναξάρι του Παπά-Παρθένη κι' άλλες νησιώτικες ιστορίες	Paulos Nirvanas	1
+33577	Η μαζώχτρα κι άλλες ιστορίες Ο Βουρκόλακας - Δράμα	Argyris Eftaliotis	1
+37352	Δάφνης και Χλόη	Longus	0:2
+34118	Φυλλάδες του Γεροδήμου	Argyris Eftaliotis	0
+36284	Νόμοι και Επινομίς, Τόμος Δ	Plato	2G
+34879	Κρατύλος	Plato	2G
+36262	Νόμοι και Επινομίς, Τόμος Ε	Plato	G
+31853	Ποιήματα, Τόμος Δεύτερος, Ανέκδοτα	Georgios Souris	;
+36116	Νόμοι και Επινομίς, Τόμος B	Plato	GM
+34851	Ειδύλλια	Theocritus	;2
+31401	Ο Άγιος Δημήτριος: Μυστήριον εις πράξεις 3	Platon Rodokanakes	<:UH
+32797	Οθέλλος Σαικσπείρου Τραγωδίαι Μέρος Β'	William Shakespeare	<2>
+31433	Ρόδα και Μήλα, Τόμος Α'	Ioannis Psicharis	D
+32740	Πεζογραφήματα	Kostas Krystalles	1
+31437	Υπεράνθρωπος: Διήγημα	Kostantinos Chatzopoulos	1
+31562	Το Ταξείδι μου	Ioannis Psicharis	F
+32851	Μοσκιές - Διηγήματα	Kostes G. Pasagiannes	1
+33961	Αντώνιος και Κλεοπάτρα Τραγωδία εις πράξεις 5	William Shakespeare	<2>
+35114	Πεζοί Ρυθμοί	Zacharias L. Papantoniou	;
+36688	Χαλιμά, Τόμος 3 Εξακολούθησις των ιστοριών		530
+36944	Ο κατά φαντασίαν ασθενής	Molière	8<2?
+37395	Διηγήματα, Τόμος Β	Alexandros Moraitides	1
+36096	Ο Αυτοκράτωρ Ιουστινιανός	Paulos Karolides	U^
+34896	Πολιτικός	Plato	G
+32304	Η αγάπη (Τριλογία)	Christos Christovasilis	50
+36129	Μελέται: 10 άρθρα του στον «Νουμά»	Ion Dragoumes	D[M
+32852	Αθανάσης Διάκος - Αστραπόγιαννος	Aristoteles Valaorites	;C[X
+34972	Πρώτη αγάπη	Ioannes Kondylakes	1
+31444	Παλιές Αγάπες	Andreas Karkavitsas	0
+32741	Ποιήματα - Τόμος Πέμπτος - Φασουλής Φιλόσοφος	Georgios Souris	;8G
+28779	Ο Γήταυρος Δράμα	Rigas Golfis	<
+31434	Η Βαβυλωνία ή η κατά τόπους διαφθορά της ελληνικής γλώσσης Κωμωδία εις πέντε πράξεις	D. K. Vyzantios	8<
+32729	Ντόπιες Ζωγραφιές	D. Chatzopoulos	0
+33709	Διηγήματα	Demetrios Vikelas	1
+34336	Ο Πατούχας	Ioannes Kondylakes	0
+32660	Τα Γεωργικά	Virgil	;2
+36088	Νόμοι και Επινομίς, Τόμος Α	Plato	2G
+29015	Η νέα γυναίκα: Δράμα εις πράξεις τέσσαρας	Kalliroe Parren	<
+32211	Η Φωτεινή - Ο μαγευμένος εργαλειός - Η καλή Νεράιδα	Arsinoe Papadopoulou	90
+36191	Νόμοι και Επινομίς, Τόμος Γ	Plato	2G
+36300	Διηγήματα, Νέα Σειρά	Pan. Axiotes	1
+33351	Ο Γεροστάθης; ή Αναμνήσεις της παιδικής μου ηλικίας	Leon Melas	0
+34132	Όταν σπάση τα δεσμά του: Δράμα σε μέρη τρία	Paulos Nirvanas	<
+35655	Η ολοκαύτωσις του Αρκαδίου	Ioannes Kondylakes	[X]\
+36263	Αριστοτέλης Βαλαωρίτης	Emmanouel D. Rhoides	;D
+32214	Αργία : διήγημα	Kostas Faltaits	0
+31443	Ο Σινάνης: Κωμωδία εις πέντε πράξεις	D. K. Vyzantios	8<
