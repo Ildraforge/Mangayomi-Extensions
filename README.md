@@ -15,8 +15,8 @@ Community-maintained JavaScript extensions for [Mangayomi](https://github.com/ko
 | [MangaOni](https://manga-oni.com) | Manga | Spanish (`es`) | `0.2.0` | Functional |
 | [Marmota Comics](https://marmota.me) | Manga (comics) | Spanish (`es`) | `0.1.0` | Functional |
 | [ReadComicsOnline](https://readcomicsonline.lol) | Manga (comics) | English (`en`) | `0.1.0` | Functional |
-| [JKAnime](https://jkanime.net) | Anime | Spanish (`es`) | `0.3.1` | Working / Tested in-app |
-| [Project Gutenberg](https://www.gutenberg.org) | Novel (books) | Spanish (`es`) by default, plus English and others | `0.1.1` | Experimental |
+| [JKAnime](https://jkanime.net) | Anime | Spanish (`es`) | `0.3.0` | Working / Tested in-app |
+| [Project Gutenberg](https://www.gutenberg.org) | Novel (books) | Spanish (`es`) by default, plus English and others | `0.1.1` | Functional |
 
 All eight extensions are listed in this repository's `index.json`.
 
@@ -32,9 +32,9 @@ All eight extensions are listed in this repository's `index.json`.
 
 4. Refresh the extension list.
 5. Find and install your preferred extension.
-6. Open manga extensions from the manga browsing section anime extensions from the anime browsing section, or novel extensions from the novel browsing section.
+6. Open manga extensions from the manga browsing section, anime extensions from the anime browsing section, or novel extensions from the novel browsing section.
 
-**Note:** ManhwaWeb, MangaOni, Marmota Comics, JKAnime, and Project Gutenberg contain adult content. Enable NSFW / 18+ extensions in Mangayomi's settings if you want to use those sources.
+**Note:** ManhwaWeb, MangaOni, Marmota Comics, and Project Gutenberg contain adult content. Enable NSFW / 18+ extensions in Mangayomi's settings if you want to use those sources.
 
 ReadComicsOnline is an English source. Enable English in Mangayomi's extension language settings if it does not appear.
 
@@ -244,7 +244,7 @@ Tested on Mangayomi 0.9.97 for Android and Windows (beta). Also verified with a 
 
 ### JKAnime
 
-**Version:** `0.3.1`  
+**Version:** `0.3.0`  
 **Language:** Spanish (`es`)  
 **Status:** Working / Tested in-app
 
@@ -262,7 +262,6 @@ A JavaScript anime extension for Mangayomi that integrates the JKAnime catalog a
 
 #### Changelog
 
-- `0.3.1`: Marked as NSFW and hid the site's hentai genre.
 - `0.3.0`: Added the full paginated catalog, filters, and sorting.
 - `0.2.0`: Fixed episode lists failing with HTTP 419 (Mangayomi's default client only exposes the last session cookie), added a cookie-free fallback, reduced the number of requests, and added genres and status.
 - `0.1.2`: Fixed the episode-list POST body (form-encoded `_token` with a UTF-8 content type).
@@ -272,7 +271,6 @@ A JavaScript anime extension for Mangayomi that integrates the JKAnime catalog a
 #### Known Limitations
 
 - The site limits how many requests can be made in a short time. If it is exceeded, the extension asks the user to wait.
-- Titles in the site's hentai genre are hidden. Ecchi titles are still listed.
 - The Tengu server is not supported: it disguises its video segments and the player cannot open them.
 - Text search ignores the filters and returns at most 30 results, a limit of the site itself.
 
@@ -282,7 +280,7 @@ A JavaScript anime extension for Mangayomi that integrates the JKAnime catalog a
 
 **Version:** `0.1.1`  
 **Language:** Spanish (`es`) by default; English and other languages through the language filter  
-**Status:** Experimental  
+**Status:** Functional  
 **Content rating:** NSFW / 18+ (a small part of the catalog)
 
 A JavaScript novel extension for reading Project Gutenberg's public-domain books as text.
@@ -307,7 +305,7 @@ A JavaScript novel extension for reading Project Gutenberg's public-domain books
 
 #### Tested Functionality
 
-Verified with a Node.js test harness against the live mirrors: catalog, search, filters, details, chapter splitting (30 varied books), and chapter text. Not yet tested in the app.
+Verified with a Node.js test harness against the live mirrors: catalog, search, filters, details, chapter splitting (30 varied books), and chapter text. Catalog and reading have also been tested in the app.
 
 #### Known Limitations
 
@@ -333,7 +331,7 @@ Verified with a Node.js test harness against the live mirrors: catalog, search, 
 | MangaOni | `0.2.0` |
 | Marmota Comics | `0.1.0` |
 | ReadComicsOnline | `0.1.0` |
-| JKAnime | `0.3.1` |
+| JKAnime | `0.3.0` |
 | Project Gutenberg | `0.1.1` |
 
 ManhwaWeb and WEBTOON Español have been tested on Mangayomi 0.9.8 for Android.

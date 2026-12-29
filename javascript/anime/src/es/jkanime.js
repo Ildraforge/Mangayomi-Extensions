@@ -7,10 +7,10 @@ const mangayomiSources = [
     iconUrl: "https://cdn.jkdesa.com/assets3/css/img/favicon.ico",
     typeSource: "single",
     itemType: 1,
-    version: "0.3.1",
+    version: "0.3.0",
     pkgPath: "anime/src/es/jkanime.js",
     notes: "Anime subtitulado en español. Catálogo completo con filtros y servidor Magi.",
-    isNsfw: true
+    isNsfw: false
   }
 ];
 
@@ -62,25 +62,7 @@ const JKANIME_GENRES = [
   ["Yuri", "yuri"]
 ];
 
-// Titles in the site's "hentai" genre. Lists do not include genres, so they are
-// hidden by slug; getDetail also rejects any title tagged with that genre.
-const JKANIME_HIDDEN = [
-  "araiya-san-ore-to-aitsu-ga-onnayu-de",
-  "green-green-thirteen-erolutions",
-  "jimihen-jimiko-wo-kaechau-jun-isei-kouyuu",
-  "na-bbeun-sang-sa",
-  "ore-no-yubi-de-midarero-heitengo-futarikiri-no-salon",
-  "overflow",
-  "skirt-no-naka-wa-kedamono-deshita"
-];
-
 class DefaultExtension extends MProvider {
-  isHidden(link) {
-    return JKANIME_HIDDEN.includes(
-      String(link).split("/").filter(Boolean).pop()
-    );
-  }
-
   getHeaders(url) {
     return {
       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36",
@@ -307,7 +289,7 @@ class DefaultExtension extends MProvider {
 
   directoryList(items) {
     return items
-      .filter(item => item && item.slug && item.title && !this.isHidden(item.slug))
+      .filter(item => item && item.slug && item.title)
       .map(item => ({
         name: this.decodeHtml(item.title),
         link: "https://jkanime.net/" + item.slug + "/",
@@ -336,7 +318,7 @@ class DefaultExtension extends MProvider {
     if (number === 1) {
       const list = this.parseRecentCards(
         await this.fetchHtml("https://jkanime.net/")
-      ).filter(item => !this.isHidden(item.link));
+      );
 
       this.recentLinks = list.map(item => item.link);
 
@@ -378,7 +360,7 @@ class DefaultExtension extends MProvider {
           await this.fetchHtml(
             "https://jkanime.net/buscar?q=" + encodeURIComponent(text)
           )
-        ).filter(item => !this.isHidden(item.link)),
+        ),
         hasNextPage: false
       };
     }
@@ -551,15 +533,6 @@ class DefaultExtension extends MProvider {
     const page = await this.fetchResponse(link, client);
     const html = page.body || "";
 
-    const genre = this.decodeHtml(this.infoField(html, "Generos"))
-      .split(",")
-      .map(value => value.trim())
-      .filter(Boolean);
-
-    if (genre.some(value => /^hentai$/i.test(value))) {
-      throw new Error("JKAnime: este título no está disponible en la extensión.");
-    }
-
     const titleMatch =
       html.match(/class="anime_info">[\s\S]*?<h3>([\s\S]*?)<\/h3>/i) ||
       html.match(/<meta[^>]*property="og:title"[^>]*content="([^"]+)"/i);
@@ -603,7 +576,10 @@ class DefaultExtension extends MProvider {
         ? this.decodeHtml(descriptionMatch[1])
         : "",
       status: /emisi/i.test(state) ? 0 : /conclu|finaliz/i.test(state) ? 1 : 5,
-      genre,
+      genre: this.decodeHtml(this.infoField(html, "Generos"))
+        .split(",")
+        .map(value => value.trim())
+        .filter(Boolean),
       // Newest first, the order Mangayomi expects.
       episodes: episodes.reverse()
     };

@@ -26,10 +26,9 @@ const GUTENBERG_MIRRORS = [
 ];
 
 // Static catalog generated from Project Gutenberg's official feeds, sorted by
-// downloads. The test branch is only used until the files reach main.
+// downloads.
 const GUTENBERG_CATALOGS = [
-  "https://raw.githubusercontent.com/Ildraforge/Mangayomi-Extensions/main/data/gutenberg",
-  "https://raw.githubusercontent.com/Ildraforge/Mangayomi-Extensions/test/data/gutenberg"
+  "https://raw.githubusercontent.com/Ildraforge/Mangayomi-Extensions/main/data/gutenberg"
 ];
 
 const GUTENBERG_LANGUAGES = [
