@@ -132,6 +132,28 @@
     "notes": "Comics en inglés (Marvel, DC, Image y más) con filtros, búsqueda y lector."
   },
   {
+    "name": "MegaBanana",
+    "id": 627481953,
+    "baseUrl": "https://megabanana.mx",
+    "lang": "es",
+    "typeSource": "single",
+    "iconUrl": "https://megabanana.mx/wp-content/uploads/2022/11/cropped-ico.png",
+    "dateFormat": "",
+    "dateFormatLocale": "",
+    "isNsfw": true,
+    "hasCloudflare": false,
+    "sourceCodeUrl": "https://raw.githubusercontent.com/Ildraforge/Mangayomi-Extensions/main/javascript/manga/src/es/megabanana.js",
+    "apiUrl": "https://megabanana.mx/wp-json",
+    "version": "0.1.0",
+    "isManga": true,
+    "itemType": 0,
+    "isFullData": false,
+    "appMinVerReq": "0.5.0",
+    "additionalParams": "",
+    "sourceCodeLanguage": 1,
+    "notes": "Comics en español (Marvel, DC, Image y más). Solo muestra los que usan el lector nuevo del sitio. Incluye algunos títulos para adultos."
+  },
+  {
     "name": "JKAnime",
     "id": 583927416,
     "baseUrl": "https://jkanime.net",
